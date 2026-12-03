@@ -256,10 +256,6 @@
     "nips": [],
     "category": "relays"
   }, {
-    "gh": "lebrunel/nex",
-    "nips": [1, 2, 4, 9, 11, 12, 13, 15, 16, 20, 22, 26, 28, 33, 40],
-    "category": "relays"
-  }, {
     "gh": "atrifat/nostr-filter-relay",
     "nips": [],
     "category": "relays"
@@ -557,10 +553,6 @@
     "category": "clients"
   }, {
     "gh": "jesterui/jesterui",
-    "nips": [],
-    "category": "clients"
-  }, {
-    "gh": "TimA314/JiYou",
     "nips": [],
     "category": "clients"
   }, {
@@ -1264,10 +1256,6 @@
     "nips": [9, 11],
     "category": "relays"
   }, {
-    "gh": "bezysoftware/netstr",
-    "nips": [1, 2, 4, 9, 11, 13, 17, 40, 42, 45, 70],
-    "category": "relays"
-  }, {
     "gh": "UTXOnly/nost-py",
     "nips": [1, 2, 4, 9, 11, 15, 16, 25, 50, 99],
     "category": "relays"
@@ -1360,10 +1348,6 @@
     "nips": [],
     "category": "clients"
   }, {
-    "gh": "MostroP2P/mostro-web",
-    "nips": [7],
-    "category": "clients"
-  }, {
     "gh": "onekeyhq/app-monorepo",
     "nips": [],
     "category": "tools"
@@ -1447,10 +1431,6 @@
     "gh": "kehiy/persian-nostr-book",
     "nips": [],
     "category": "informations"
-  }, {
-    "gh": "dezh-tech/immortal",
-    "nips": [],
-    "category": "relays"
   }, {
     "gh": "fiatjaf/relay29",
     "nips": [29],
