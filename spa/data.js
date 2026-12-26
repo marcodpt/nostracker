@@ -1,21 +1,21 @@
 var data = [
   {
     "nips": [
-      1,
-      4,
-      8,
-      10,
-      12,
-      19,
-      21,
-      25,
-      42,
-      56
+      "NIP01",
+      "NIP04",
+      "NIP08",
+      "NIP10",
+      "NIP12",
+      "NIP19",
+      "NIP21",
+      "NIP25",
+      "NIP42",
+      "NIP56"
     ],
     "category": "clients",
     "title": "damus",
     "description": "iOS nostr client",
-    "infository": "https://github.com/damus-io/damus",
+    "repository": "https://github.com/damus-io/damus",
     "website": "",
     "stars": 2148,
     "language": "Swift",
@@ -28,79 +28,79 @@ var data = [
       "lightning-network",
       "nostr"
     ],
-    "since": "2022-04-03T00:00:20Z",
-    "last": "2026-09-11T17:11:07Z"
+    "since": "2022-04-03",
+    "last": "2026-09-11"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      8,
-      9,
-      10,
-      11,
-      12,
-      14,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      23,
-      24,
-      25,
-      27,
-      28,
-      30,
-      31,
-      33,
-      34,
-      36,
-      37,
-      38,
-      39,
-      40,
-      42,
-      44,
-      47,
-      49,
-      50,
-      51,
-      53,
-      54,
-      55,
-      56,
-      57,
-      58,
-      59,
-      69,
-      71,
-      72,
-      84,
-      88,
-      89,
-      90,
-      92,
-      94,
-      95,
-      96,
-      98,
-      99
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP12",
+      "NIP14",
+      "NIP16",
+      "NIP17",
+      "NIP18",
+      "NIP19",
+      "NIP20",
+      "NIP21",
+      "NIP23",
+      "NIP24",
+      "NIP25",
+      "NIP27",
+      "NIP28",
+      "NIP30",
+      "NIP31",
+      "NIP33",
+      "NIP34",
+      "NIP36",
+      "NIP37",
+      "NIP38",
+      "NIP39",
+      "NIP40",
+      "NIP42",
+      "NIP44",
+      "NIP47",
+      "NIP49",
+      "NIP50",
+      "NIP51",
+      "NIP53",
+      "NIP54",
+      "NIP55",
+      "NIP56",
+      "NIP57",
+      "NIP58",
+      "NIP59",
+      "NIP69",
+      "NIP71",
+      "NIP72",
+      "NIP84",
+      "NIP88",
+      "NIP89",
+      "NIP90",
+      "NIP92",
+      "NIP94",
+      "NIP95",
+      "NIP96",
+      "NIP98",
+      "NIP99"
     ],
     "category": "clients",
     "title": "amethyst",
     "description": "Nostr client for Android",
-    "infository": "https://github.com/vitorpamplona/amethyst",
+    "repository": "https://github.com/vitorpamplona/amethyst",
     "website": "http://amethyst.social",
     "stars": 1640,
     "language": "Kotlin",
     "forks": 239,
-    "issues": 150,
+    "issues": 149,
     "license": "MIT",
     "tags": [
       "android",
@@ -108,15 +108,15 @@ var data = [
       "nostr",
       "social-network"
     ],
-    "since": "2023-01-11T18:28:30Z",
-    "last": "2026-12-26T14:12:20Z"
+    "since": "2023-01-11",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "primal-web-app",
     "description": "Primal's web app for Nostr, as experienced on primal.net. ",
-    "infository": "https://github.com/PrimalHQ/primal-web-app",
+    "repository": "https://github.com/PrimalHQ/primal-web-app",
     "website": "https://primal.net",
     "stars": 281,
     "language": "TypeScript",
@@ -129,27 +129,27 @@ var data = [
       "nostr-client",
       "solidjs"
     ],
-    "since": "2023-01-27T17:39:25Z",
-    "last": "2026-12-17T13:43:54Z"
+    "since": "2023-01-27",
+    "last": "2026-12-17"
   },
   {
     "nips": [
-      1,
-      7,
-      19,
-      51,
-      23,
-      9,
-      12,
-      21,
-      2,
-      57,
-      65
+      "NIP01",
+      "NIP07",
+      "NIP19",
+      "NIP51",
+      "NIP23",
+      "NIP09",
+      "NIP12",
+      "NIP21",
+      "NIP02",
+      "NIP57",
+      "NIP65"
     ],
     "category": "clients",
     "title": "yakihonne-web-app",
     "description": "YakiHonne web app for Nostr and Bitcoin",
-    "infository": "https://github.com/YakiHonne/yakihonne-web-app",
+    "repository": "https://github.com/YakiHonne/yakihonne-web-app",
     "website": "https://yakihonne.com",
     "stars": 22,
     "language": "JavaScript",
@@ -163,55 +163,55 @@ var data = [
       "social-network",
       "yakihonne"
     ],
-    "since": "2024-07-06T06:27:00Z",
-    "last": "2025-10-09T09:14:34Z"
+    "since": "2024-07-06",
+    "last": "2025-10-09"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      13,
-      18,
-      19,
-      21,
-      23,
-      25,
-      26,
-      27,
-      28,
-      30,
-      31,
-      36,
-      38,
-      42,
-      44,
-      46,
-      47,
-      50,
-      51,
-      53,
-      57,
-      58,
-      59,
-      65,
-      75,
-      78,
-      94,
-      96,
-      98
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP07",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP18",
+      "NIP19",
+      "NIP21",
+      "NIP23",
+      "NIP25",
+      "NIP26",
+      "NIP27",
+      "NIP28",
+      "NIP30",
+      "NIP31",
+      "NIP36",
+      "NIP38",
+      "NIP42",
+      "NIP44",
+      "NIP46",
+      "NIP47",
+      "NIP50",
+      "NIP51",
+      "NIP53",
+      "NIP57",
+      "NIP58",
+      "NIP59",
+      "NIP65",
+      "NIP75",
+      "NIP78",
+      "NIP94",
+      "NIP96",
+      "NIP98"
     ],
     "category": "clients",
     "title": "snort",
     "description": "Feature packed nostr web UI",
-    "infository": "https://github.com/v0l/snort",
+    "repository": "https://github.com/v0l/snort",
     "website": "https://phoenix.social",
     "stars": 351,
     "language": "TypeScript",
@@ -222,32 +222,32 @@ var data = [
       "nostr",
       "react"
     ],
-    "since": "2022-12-18T14:50:49Z",
-    "last": "2026-12-23T14:37:56Z"
+    "since": "2022-12-18",
+    "last": "2026-12-23"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      7,
-      8,
-      9,
-      10,
-      19,
-      20,
-      25,
-      33,
-      42,
-      50,
-      57
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP07",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP19",
+      "NIP20",
+      "NIP25",
+      "NIP33",
+      "NIP42",
+      "NIP50",
+      "NIP57"
     ],
     "category": "clients",
     "title": "iris-messenger",
     "description": "Decentralized messenger",
-    "infository": "https://github.com/irislib/iris-messenger",
+    "repository": "https://github.com/irislib/iris-messenger",
     "website": "https://iris.to",
     "stars": 738,
     "language": "TypeScript",
@@ -257,36 +257,36 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2020-01-13T20:21:19Z",
-    "last": "2024-10-19T08:37:03Z"
+    "since": "2020-01-13",
+    "last": "2024-10-19"
   },
   {
     "nips": [
-      50,
-      5,
-      65,
-      32,
-      89,
-      32,
-      99,
-      52,
-      87,
-      72,
-      89,
-      89,
-      32,
-      17,
-      4,
-      24,
-      96,
-      51,
-      42,
-      51
+      "NIP50",
+      "NIP05",
+      "NIP65",
+      "NIP32",
+      "NIP89",
+      "NIP32",
+      "NIP99",
+      "NIP52",
+      "NIP87",
+      "NIP72",
+      "NIP89",
+      "NIP89",
+      "NIP32",
+      "NIP17",
+      "NIP04",
+      "NIP24",
+      "NIP96",
+      "NIP51",
+      "NIP42",
+      "NIP51"
     ],
     "category": "clients",
     "title": "coracle",
     "description": "An early microblogging nostr client ",
-    "infository": "https://github.com/coracle-social/coracle",
+    "repository": "https://github.com/coracle-social/coracle",
     "website": "https://coracle.social",
     "stars": 371,
     "language": "Svelte",
@@ -297,15 +297,15 @@ var data = [
       "nostr",
       "svelte"
     ],
-    "since": "2022-11-25T16:56:11Z",
-    "last": "2026-12-21T21:42:25Z"
+    "since": "2022-11-25",
+    "last": "2026-12-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "more-speech",
     "description": "A Nostr browser in Clojure.  ",
-    "infository": "https://github.com/unclebob/more-speech",
+    "repository": "https://github.com/unclebob/more-speech",
     "website": "",
     "stars": 312,
     "language": "Clojure",
@@ -318,37 +318,37 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2022-01-18T19:02:02Z",
-    "last": "2024-02-06T18:18:06Z"
+    "since": "2022-01-18",
+    "last": "2024-02-06"
   },
   {
     "nips": [
-      1,
-      2,
-      5,
-      8,
-      9,
-      10,
-      11,
-      18,
-      19,
-      23,
-      25,
-      27,
-      32,
-      40,
-      42,
-      50,
-      51,
-      56,
-      65,
-      96,
-      98
+      "NIP01",
+      "NIP02",
+      "NIP05",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP18",
+      "NIP19",
+      "NIP23",
+      "NIP25",
+      "NIP27",
+      "NIP32",
+      "NIP40",
+      "NIP42",
+      "NIP50",
+      "NIP51",
+      "NIP56",
+      "NIP65",
+      "NIP96",
+      "NIP98"
     ],
     "category": "clients",
     "title": "nos",
     "description": "nos.social social media for all of us, using nostr",
-    "infository": "https://github.com/planetary-social/nos",
+    "repository": "https://github.com/planetary-social/nos",
     "website": "https://nos.social",
     "stars": 149,
     "language": "HTML",
@@ -360,15 +360,15 @@ var data = [
       "nostr",
       "social-media"
     ],
-    "since": "2022-12-28T02:27:41Z",
-    "last": "2025-07-24T22:55:35Z"
+    "since": "2022-12-28",
+    "last": "2025-07-24"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "noscl",
     "description": "Command line client for Nostr.",
-    "infository": "https://github.com/fiatjaf/noscl",
+    "repository": "https://github.com/fiatjaf/noscl",
     "website": "",
     "stars": 277,
     "language": "Go",
@@ -378,15 +378,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2021-01-11T00:52:04Z",
-    "last": "2024-01-27T11:09:08Z"
+    "since": "2021-01-11",
+    "last": "2024-01-27"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "algia",
     "description": "A cli application for nostr",
-    "infository": "https://github.com/mattn/algia",
+    "repository": "https://github.com/mattn/algia",
     "website": "",
     "stars": 234,
     "language": "Go",
@@ -398,15 +398,15 @@ var data = [
       "hacktoberfest-accepted",
       "nostr"
     ],
-    "since": "2023-02-15T00:25:51Z",
-    "last": "2026-11-25T04:16:14Z"
+    "since": "2023-02-15",
+    "last": "2026-11-25"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "astral",
     "description": "Nostr client made with Quasar",
-    "infository": "https://github.com/monlovesmango/astral",
+    "repository": "https://github.com/monlovesmango/astral",
     "website": "https://astral.ninja",
     "stars": 99,
     "language": "Vue",
@@ -416,15 +416,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-04-04T05:10:56Z",
-    "last": "2023-02-20T02:59:31Z"
+    "since": "2022-04-04",
+    "last": "2023-02-20"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "branle",
     "description": "A Twitter-like Nostr client made with Quasar",
-    "infository": "https://github.com/fiatjaf/branle",
+    "repository": "https://github.com/fiatjaf/branle",
     "website": "https://branle.netlify.app/",
     "stars": 111,
     "language": "Vue",
@@ -436,46 +436,46 @@ var data = [
       "nostr",
       "twitter"
     ],
-    "since": "2021-12-10T14:02:28Z",
-    "last": "2023-02-08T20:56:26Z"
+    "since": "2021-12-10",
+    "last": "2023-02-08"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      8,
-      9,
-      10,
-      11,
-      13,
-      14,
-      17,
-      18,
-      19,
-      21,
-      23,
-      24,
-      25,
-      26,
-      27,
-      31,
-      36,
-      42,
-      44,
-      46,
-      48,
-      49,
-      51,
-      57,
-      59,
-      65
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP14",
+      "NIP17",
+      "NIP18",
+      "NIP19",
+      "NIP21",
+      "NIP23",
+      "NIP24",
+      "NIP25",
+      "NIP26",
+      "NIP27",
+      "NIP31",
+      "NIP36",
+      "NIP42",
+      "NIP44",
+      "NIP46",
+      "NIP48",
+      "NIP49",
+      "NIP51",
+      "NIP57",
+      "NIP59",
+      "NIP65"
     ],
     "category": "clients",
     "title": "gossip",
     "description": "Gossip is a nostr client",
-    "infository": "https://github.com/mikedilger/gossip",
+    "repository": "https://github.com/mikedilger/gossip",
     "website": "",
     "stars": 890,
     "language": "Rust",
@@ -487,15 +487,15 @@ var data = [
       "nostr",
       "socialmedia"
     ],
-    "since": "2022-11-19T05:30:07Z",
-    "last": "2026-10-17T02:23:42Z"
+    "since": "2022-11-19",
+    "last": "2026-10-17"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr_console",
     "description": "Nostr console is a RETIRED ( as of early 2026), open-source twitter-like social network, direct chat app and group chat all bundled into one program. Built on the decentralized Nostr protocol.",
-    "infository": "https://github.com/vishalxl/nostr_console",
+    "repository": "https://github.com/vishalxl/nostr_console",
     "website": "",
     "stars": 446,
     "language": "Dart",
@@ -511,18 +511,18 @@ var data = [
       "terminal",
       "web3"
     ],
-    "since": "2022-07-10T16:04:19Z",
-    "last": "2026-02-01T13:01:41Z"
+    "since": "2022-07-10",
+    "last": "2026-02-01"
   },
   {
     "nips": [
-      5,
-      42
+      "NIP05",
+      "NIP42"
     ],
     "category": "clients",
     "title": "nostros",
     "description": "Nostr client on Android",
-    "infository": "https://github.com/KoalaSat/nostros",
+    "repository": "https://github.com/KoalaSat/nostros",
     "website": "",
     "stars": 412,
     "language": "TypeScript",
@@ -539,15 +539,15 @@ var data = [
       "nostr",
       "react-native"
     ],
-    "since": "2022-10-24T17:00:13Z",
-    "last": "2025-02-02T10:53:19Z"
+    "since": "2022-10-24",
+    "last": "2025-02-02"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostrudel",
     "description": "A sandbox for exploring nostr",
-    "infository": "https://github.com/hzrd149/nostrudel",
+    "repository": "https://github.com/hzrd149/nostrudel",
     "website": "https://nostrudel.ninja/",
     "stars": 228,
     "language": "TypeScript",
@@ -558,15 +558,15 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2022-12-23T20:20:42Z",
-    "last": "2026-12-08T16:13:26Z"
+    "since": "2022-12-23",
+    "last": "2026-12-08"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "satellite-web",
     "description": "Satellite nostr client",
-    "infository": "https://github.com/lovvtide/satellite-web",
+    "repository": "https://github.com/lovvtide/satellite-web",
     "website": "https://satellite.earth",
     "stars": 117,
     "language": "JavaScript",
@@ -576,15 +576,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-04-29T04:49:07Z",
-    "last": "2024-02-05T20:36:17Z"
+    "since": "2023-04-29",
+    "last": "2024-02-05"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "sendstr-web",
     "description": "Sendstr is an open source end-to-end encrypted shared clipboard app built on top of Nostr.",
-    "infository": "https://github.com/vilm3r/sendstr-web",
+    "repository": "https://github.com/vilm3r/sendstr-web",
     "website": "",
     "stars": 120,
     "language": "TypeScript",
@@ -594,15 +594,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-06-23T00:00:28Z",
-    "last": "2023-01-12T01:59:33Z"
+    "since": "2022-06-23",
+    "last": "2023-01-12"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "locus",
     "description": "[DISCONTINUED / NO LONGER MAINTAINED] Share your location end-to-end encrypted on decentralized servers using Nostr.",
-    "infository": "https://github.com/Myzel394/locus",
+    "repository": "https://github.com/Myzel394/locus",
     "website": "",
     "stars": 224,
     "language": "Dart",
@@ -626,15 +626,15 @@ var data = [
       "nostr-client",
       "share-location"
     ],
-    "since": "2023-02-12T20:21:51Z",
-    "last": "2024-09-11T18:06:30Z"
+    "since": "2023-02-12",
+    "last": "2024-09-11"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "wherostr_social",
     "description": null,
-    "infository": "https://github.com/mapboss/wherostr_social",
+    "repository": "https://github.com/mapboss/wherostr_social",
     "website": "https://mapboss.co.th/our-products/wherostr/",
     "stars": 10,
     "language": "Dart",
@@ -642,20 +642,20 @@ var data = [
     "issues": 0,
     "license": "BSD-3-Clause",
     "tags": [],
-    "since": "2024-03-01T02:18:45Z",
-    "last": "2025-01-02T10:50:26Z"
+    "since": "2024-03-01",
+    "last": "2025-01-02"
   },
   {
     "nips": [
-      15,
-      33,
-      4,
-      99
+      "NIP15",
+      "NIP33",
+      "NIP04",
+      "NIP99"
     ],
     "category": "clients",
     "title": "nostrmarket",
     "description": "Nostr Market ",
-    "infository": "https://github.com/lnbits/nostrmarket",
+    "repository": "https://github.com/lnbits/nostrmarket",
     "website": null,
     "stars": 145,
     "language": "JavaScript",
@@ -663,18 +663,18 @@ var data = [
     "issues": 15,
     "license": "MIT",
     "tags": [],
-    "since": "2023-02-27T15:40:02Z",
-    "last": "2026-11-16T12:40:45Z"
+    "since": "2023-02-27",
+    "last": "2026-11-16"
   },
   {
     "nips": [
-      15,
-      99
+      "NIP15",
+      "NIP99"
     ],
     "category": "clients",
     "title": "plebeian-market-old",
     "description": "(Old version) The Bitcoin-native self-sovereign marketplace",
-    "infository": "https://github.com/PlebeianApp/plebeian-market-old",
+    "repository": "https://github.com/PlebeianApp/plebeian-market-old",
     "website": "",
     "stars": 88,
     "language": "Svelte",
@@ -691,15 +691,15 @@ var data = [
       "self-hosted",
       "web5"
     ],
-    "since": "2022-06-02T06:21:15Z",
-    "last": "2024-03-30T21:24:18Z"
+    "since": "2022-06-02",
+    "last": "2024-03-30"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "mostro",
     "description": "Lightning Network peer-to-peer exchange platform on Nostr",
-    "infository": "https://github.com/MostroP2P/mostro",
+    "repository": "https://github.com/MostroP2P/mostro",
     "website": "https://mostro.network",
     "stars": 347,
     "language": "Rust",
@@ -715,35 +715,35 @@ var data = [
       "p2p-network",
       "peer-to-peer"
     ],
-    "since": "2022-11-23T19:34:00Z",
-    "last": "2026-12-24T02:04:31Z"
+    "since": "2022-11-23",
+    "last": "2026-12-24"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      13,
-      15,
-      16,
-      20,
-      22,
-      28,
-      33,
-      40
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP13",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP28",
+      "NIP33",
+      "NIP40"
     ],
     "category": "relays",
     "title": "nostream",
     "description": "Own a relay for social network nobody can switch off",
-    "infository": "https://github.com/cameri/nostream",
+    "repository": "https://github.com/cameri/nostream",
     "website": "https://www.nostream.dev",
     "stars": 843,
     "language": "TypeScript",
     "forks": 252,
-    "issues": 173,
+    "issues": 170,
     "license": "MIT",
     "tags": [
       "decentralized-social-network",
@@ -754,29 +754,29 @@ var data = [
       "nostr-relay",
       "tor-network"
     ],
-    "since": "2022-04-16T23:33:58Z",
-    "last": "2026-12-26T14:05:46Z"
+    "since": "2022-04-16",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      15,
-      16,
-      20,
-      22,
-      28,
-      33,
-      40
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP28",
+      "NIP33",
+      "NIP40"
     ],
     "category": "relays",
     "title": "strfry",
     "description": "a nostr relay",
-    "infository": "https://github.com/hoytech/strfry",
+    "repository": "https://github.com/hoytech/strfry",
     "website": "",
     "stars": 745,
     "language": "C++",
@@ -786,15 +786,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-12-19T19:43:44Z",
-    "last": "2026-12-23T16:20:49Z"
+    "since": "2022-12-19",
+    "last": "2026-12-23"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "NNostr",
     "description": "A Nostr Relay and Client written in C#",
-    "infository": "https://github.com/Kukks/NNostr",
+    "repository": "https://github.com/Kukks/NNostr",
     "website": "",
     "stars": 135,
     "language": "C#",
@@ -804,15 +804,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2021-06-04T21:38:43Z",
-    "last": "2026-08-18T17:27:10Z"
+    "since": "2021-06-04",
+    "last": "2026-08-18"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "bostr",
     "description": "A nostr relay bouncer",
-    "infository": "https://github.com/Yonle/bostr",
+    "repository": "https://github.com/Yonle/bostr",
     "website": "",
     "stars": 105,
     "language": "JavaScript",
@@ -825,35 +825,35 @@ var data = [
       "nostr",
       "proxy"
     ],
-    "since": "2023-10-29T20:15:19Z",
-    "last": "2025-09-14T02:40:44Z"
+    "since": "2023-10-29",
+    "last": "2025-09-14"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      13,
-      15,
-      16,
-      20,
-      22,
-      25,
-      26,
-      28,
-      33,
-      40,
-      42,
-      45,
-      50
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP13",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP25",
+      "NIP26",
+      "NIP28",
+      "NIP33",
+      "NIP40",
+      "NIP42",
+      "NIP45",
+      "NIP50"
     ],
     "category": "relays",
     "title": "rnostr",
     "description": "A high-performance and scalable nostr relay written in Rust.",
-    "infository": "https://github.com/rnostr/rnostr",
+    "repository": "https://github.com/rnostr/rnostr",
     "website": "",
     "stars": 127,
     "language": "Rust",
@@ -864,15 +864,15 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2023-05-22T13:56:10Z",
-    "last": "2026-12-23T02:30:51Z"
+    "since": "2023-05-22",
+    "last": "2026-12-23"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "servus",
     "description": "Minimalist social media server",
-    "infository": "https://github.com/ibz/servus",
+    "repository": "https://github.com/ibz/servus",
     "website": "https://servus.social",
     "stars": 102,
     "language": "Rust",
@@ -894,15 +894,15 @@ var data = [
       "web-server",
       "wordpress-alternative"
     ],
-    "since": "2022-10-22T15:55:21Z",
-    "last": "2026-11-18T07:44:35Z"
+    "since": "2022-10-22",
+    "last": "2026-11-18"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "s0str",
     "description": "A private nostr relay",
-    "infository": "https://github.com/metasikander/s0str",
+    "repository": "https://github.com/metasikander/s0str",
     "website": "",
     "stars": 92,
     "language": "Rust",
@@ -912,36 +912,36 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-05-08T12:51:10Z",
-    "last": "2023-01-02T08:40:21Z"
+    "since": "2022-05-08",
+    "last": "2023-01-02"
   },
   {
     "nips": [
-      4,
-      5,
-      6,
-      10,
-      11,
-      13,
-      19,
-      29,
-      31,
-      34,
-      42,
-      44,
-      46,
-      49,
-      52,
-      53,
-      54,
-      86,
-      94,
-      96
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP19",
+      "NIP29",
+      "NIP31",
+      "NIP34",
+      "NIP42",
+      "NIP44",
+      "NIP46",
+      "NIP49",
+      "NIP52",
+      "NIP53",
+      "NIP54",
+      "NIP86",
+      "NIP94",
+      "NIP96"
     ],
     "category": "libraries",
     "title": "go-nostr",
     "description": "Nostr library for Golang",
-    "infository": "https://github.com/nbd-wtf/go-nostr",
+    "repository": "https://github.com/nbd-wtf/go-nostr",
     "website": "",
     "stars": 406,
     "language": "C",
@@ -951,46 +951,46 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2021-01-20T02:41:14Z",
-    "last": "2025-11-15T12:40:35Z"
+    "since": "2021-01-20",
+    "last": "2025-11-15"
   },
   {
     "nips": [
-      4,
-      5,
-      6,
-      7,
-      10,
-      11,
-      13,
-      18,
-      19,
-      49,
-      21,
-      25,
-      27,
-      28,
-      29,
-      30,
-      39,
-      40,
-      42,
-      44,
-      46,
-      47,
-      49,
-      57,
-      58,
-      75,
-      94,
-      96,
-      98,
-      99
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP07",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP18",
+      "NIP19",
+      "NIP49",
+      "NIP21",
+      "NIP25",
+      "NIP27",
+      "NIP28",
+      "NIP29",
+      "NIP30",
+      "NIP39",
+      "NIP40",
+      "NIP42",
+      "NIP44",
+      "NIP46",
+      "NIP47",
+      "NIP49",
+      "NIP57",
+      "NIP58",
+      "NIP75",
+      "NIP94",
+      "NIP96",
+      "NIP98",
+      "NIP99"
     ],
     "category": "libraries",
     "title": "nostr-tools",
     "description": "Tools for developing Nostr clients.",
-    "infository": "https://github.com/nbd-wtf/nostr-tools",
+    "repository": "https://github.com/nbd-wtf/nostr-tools",
     "website": "",
     "stars": 858,
     "language": "TypeScript",
@@ -1000,15 +1000,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2021-01-04T17:15:39Z",
-    "last": "2026-12-24T18:23:33Z"
+    "since": "2021-01-04",
+    "last": "2026-12-24"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "python-nostr",
     "description": "A Python library for Nostr",
-    "infository": "https://github.com/jeffthibault/python-nostr",
+    "repository": "https://github.com/jeffthibault/python-nostr",
     "website": "",
     "stars": 281,
     "language": "Python",
@@ -1019,15 +1019,15 @@ var data = [
       "nostr",
       "python"
     ],
-    "since": "2022-07-20T12:37:09Z",
-    "last": "2024-08-14T20:57:37Z"
+    "since": "2022-07-20",
+    "last": "2024-08-14"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "relayer",
     "description": "A Nostr relay server framework.",
-    "infository": "https://github.com/fiatjaf/relayer",
+    "repository": "https://github.com/fiatjaf/relayer",
     "website": "",
     "stars": 346,
     "language": "Go",
@@ -1038,20 +1038,20 @@ var data = [
       "nostr",
       "relay"
     ],
-    "since": "2021-11-08T21:16:02Z",
-    "last": "2026-12-17T06:50:01Z"
+    "since": "2021-11-08",
+    "last": "2026-12-17"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr",
     "description": "Rust implementation of the nostr protocol, high-level client library, Nostr Wallet Connect and more.",
-    "infository": "https://github.com/nostrdevkit/nostr",
+    "repository": "https://github.com/nostrdevkit/nostr",
     "website": "https://nostrdevkit.org",
     "stars": 690,
     "language": "Rust",
     "forks": 184,
-    "issues": 22,
+    "issues": 23,
     "license": "MIT",
     "tags": [
       "freedom",
@@ -1068,17 +1068,17 @@ var data = [
       "swift",
       "typescript"
     ],
-    "since": "2022-11-08T08:57:33Z",
-    "last": "2026-12-26T11:57:32Z"
+    "since": "2022-11-08",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      13
+      "NIP13"
     ],
     "category": "tools",
     "title": "notemine",
     "description": "⛏️ wasm nostr note miner written in rust, with JS bindings, easy-to-use wrapper and demos.",
-    "infository": "https://github.com/sandwichfarm/notemine",
+    "repository": "https://github.com/sandwichfarm/notemine",
     "website": "https://notemine.io",
     "stars": 7,
     "language": "Go",
@@ -1092,17 +1092,17 @@ var data = [
       "pow",
       "proof-of-work"
     ],
-    "since": "2024-09-14T00:17:30Z",
-    "last": "2025-11-17T16:33:29Z"
+    "since": "2024-09-14",
+    "last": "2025-11-17"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "nos2x",
     "description": "nostr signer extension",
-    "infository": "https://github.com/fiatjaf/nos2x",
+    "repository": "https://github.com/fiatjaf/nos2x",
     "website": "",
     "stars": 408,
     "language": "JavaScript",
@@ -1114,17 +1114,17 @@ var data = [
       "chrome-extension",
       "nostr"
     ],
-    "since": "2022-01-10T00:29:10Z",
-    "last": "2026-03-21T23:20:09Z"
+    "since": "2022-01-10",
+    "last": "2026-03-21"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "lightning-browser-extension",
     "description": "The Bitcoin Lightning Browser Extension that brings deep Lightning & Nostr integration to the web. Wallet interface to multiple lightning nodes and key signer for Nostr, Liquid and onchain use.",
-    "infository": "https://github.com/getAlby/lightning-browser-extension",
+    "repository": "https://github.com/getAlby/lightning-browser-extension",
     "website": "https://getalby.com/#extension",
     "stars": 587,
     "language": "TypeScript",
@@ -1145,22 +1145,22 @@ var data = [
       "wallet",
       "webln"
     ],
-    "since": "2020-12-27T11:11:43Z",
-    "last": "2026-12-23T17:47:46Z"
+    "since": "2020-12-27",
+    "last": "2026-12-23"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "app-monorepo",
     "description": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.",
-    "infository": "https://github.com/OneKeyHQ/app-monorepo",
+    "repository": "https://github.com/OneKeyHQ/app-monorepo",
     "website": "https://onekey.so",
     "stars": 2495,
     "language": "TypeScript",
     "forks": 552,
-    "issues": 201,
+    "issues": 202,
     "license": "NOASSERTION",
     "tags": [
       "android",
@@ -1183,17 +1183,17 @@ var data = [
       "wallet",
       "web"
     ],
-    "since": "2021-11-22T14:54:51Z",
-    "last": "2026-12-26T04:49:49Z"
+    "since": "2021-11-22",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "nos2x-fox",
     "description": "nostr signer extension for Firefox",
-    "infository": "https://github.com/diegogurpegui/nos2x-fox",
+    "repository": "https://github.com/diegogurpegui/nos2x-fox",
     "website": "https://diegogurpegui.com/nos2x-fox/",
     "stars": 120,
     "language": "TypeScript",
@@ -1205,30 +1205,30 @@ var data = [
       "firefox-addon",
       "nostr"
     ],
-    "since": "2022-12-27T20:57:26Z",
-    "last": "2026-12-09T01:44:21Z"
+    "since": "2022-12-27",
+    "last": "2026-12-09"
   },
   {
     "nips": [
-      1,
-      2,
-      5,
-      9,
-      11,
-      12,
-      15,
-      16,
-      20,
-      22,
-      28,
-      33,
-      40,
-      42
+      "NIP01",
+      "NIP02",
+      "NIP05",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP28",
+      "NIP33",
+      "NIP40",
+      "NIP42"
     ],
     "category": "relays",
     "title": "nostr-rs-relay",
     "description": "Mirror of https://sr.ht/~gheartsfield/nostr-rs-relay/",
-    "infository": "https://github.com/scsibug/nostr-rs-relay",
+    "repository": "https://github.com/scsibug/nostr-rs-relay",
     "website": "",
     "stars": 728,
     "language": "Rust",
@@ -1239,15 +1239,15 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2021-11-25T04:39:04Z",
-    "last": "2026-11-20T16:57:12Z"
+    "since": "2021-11-25",
+    "last": "2026-11-20"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "matrix-nostr-bridge",
     "description": "Bridge between Matrix and Nostr communication protocols",
-    "infository": "https://github.com/8go/matrix-nostr-bridge",
+    "repository": "https://github.com/8go/matrix-nostr-bridge",
     "website": "",
     "stars": 50,
     "language": null,
@@ -1265,15 +1265,15 @@ var data = [
       "terminal",
       "tool"
     ],
-    "since": "2022-12-12T14:37:41Z",
-    "last": "2022-12-15T12:58:28Z"
+    "since": "2022-12-12",
+    "last": "2022-12-15"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "nostrss",
     "description": "Stream rss feeds onto nostr protocol",
-    "infository": "https://github.com/Asone/nostrss",
+    "repository": "https://github.com/Asone/nostrss",
     "website": "",
     "stars": 38,
     "language": "Rust",
@@ -1286,15 +1286,15 @@ var data = [
       "rss",
       "rss-feed-parser"
     ],
-    "since": "2023-03-01T19:29:25Z",
-    "last": "2026-04-23T00:55:52Z"
+    "since": "2023-03-01",
+    "last": "2026-04-23"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "rsslay",
     "description": "A Nostr relay that creates profiles from RSS or Atom feeds and emits items as Nostr events",
-    "infository": "https://github.com/piraces/rsslay",
+    "repository": "https://github.com/piraces/rsslay",
     "website": "https://rsslay.nostr.moe",
     "stars": 40,
     "language": "Go",
@@ -1308,15 +1308,15 @@ var data = [
       "rss",
       "rss-feed-scraper"
     ],
-    "since": "2023-01-12T17:09:49Z",
-    "last": "2023-12-15T00:28:15Z"
+    "since": "2023-01-12",
+    "last": "2023-12-15"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "smtp-nostr-gateway",
     "description": "SMTP to Nostr NIP-04 Gateway",
-    "infository": "https://github.com/cameri/smtp-nostr-gateway",
+    "repository": "https://github.com/cameri/smtp-nostr-gateway",
     "website": "",
     "stars": 40,
     "language": "JavaScript",
@@ -1328,15 +1328,15 @@ var data = [
       "nostr-protocol",
       "nostr-tools"
     ],
-    "since": "2022-09-04T18:24:53Z",
-    "last": "2024-06-19T17:31:44Z"
+    "since": "2022-09-04",
+    "last": "2024-06-19"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "meshtastic-bridge",
     "description": null,
-    "infository": "https://github.com/geoffwhittington/meshtastic-bridge",
+    "repository": "https://github.com/geoffwhittington/meshtastic-bridge",
     "website": null,
     "stars": 53,
     "language": "Python",
@@ -1344,15 +1344,15 @@ var data = [
     "issues": 6,
     "license": "MIT",
     "tags": [],
-    "since": "2022-08-18T01:10:22Z",
-    "last": "2024-09-24T14:54:50Z"
+    "since": "2022-08-18",
+    "last": "2024-09-24"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "nostrpy",
     "description": "python code and utilities for the nostr protocol WIP",
-    "infository": "https://github.com/monty888/nostrpy",
+    "repository": "https://github.com/monty888/nostrpy",
     "website": "",
     "stars": 57,
     "language": "JavaScript",
@@ -1363,32 +1363,32 @@ var data = [
       "nostr",
       "python"
     ],
-    "since": "2022-02-20T10:17:42Z",
-    "last": "2023-01-25T12:14:54Z"
+    "since": "2022-02-20",
+    "last": "2023-01-25"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      13,
-      15,
-      16,
-      20,
-      22,
-      26,
-      28,
-      33,
-      38,
-      40
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP13",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP26",
+      "NIP28",
+      "NIP33",
+      "NIP38",
+      "NIP40"
     ],
     "category": "relays",
     "title": "denostr",
     "description": "💪🏻 Rust-based, cloud-native Nostr relay derived from nostr-rs-relay.",
-    "infository": "https://github.com/denostr-lab/denostr",
+    "repository": "https://github.com/denostr-lab/denostr",
     "website": "https://denostr.com",
     "stars": 58,
     "language": "TypeScript",
@@ -1400,30 +1400,30 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2023-03-15T08:42:51Z",
-    "last": "2024-01-24T06:15:36Z"
+    "since": "2023-03-15",
+    "last": "2024-01-24"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      9,
-      11,
-      12,
-      15,
-      16,
-      17,
-      20,
-      22,
-      33,
-      40
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16",
+      "NIP17",
+      "NIP20",
+      "NIP22",
+      "NIP33",
+      "NIP40"
     ],
     "category": "relays",
     "title": "nosflare",
     "description": "A serverless Nostr relay through Cloudflare Workers and Durable Objects",
-    "infository": "https://github.com/Spl0itable/nosflare",
+    "repository": "https://github.com/Spl0itable/nosflare",
     "website": "wss://relay.nosflare.com",
     "stars": 117,
     "language": "JavaScript",
@@ -1435,26 +1435,26 @@ var data = [
       "nostr-protocol",
       "nostr-relay"
     ],
-    "since": "2024-03-25T01:59:10Z",
-    "last": "2026-06-18T09:03:46Z"
+    "since": "2024-03-25",
+    "last": "2026-06-18"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      6,
-      7,
-      9,
-      12,
-      15,
-      20
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP07",
+      "NIP09",
+      "NIP12",
+      "NIP15",
+      "NIP20"
     ],
     "category": "relays",
     "title": "pyrelay",
     "description": "PyRelay is a python implementation of a NOSTR Relay, using asyncio",
-    "infository": "https://github.com/johnny423/pyrelay",
+    "repository": "https://github.com/johnny423/pyrelay",
     "website": "",
     "stars": 45,
     "language": "Python",
@@ -1468,27 +1468,27 @@ var data = [
       "relay",
       "websockets"
     ],
-    "since": "2023-01-06T07:11:42Z",
-    "last": "2023-04-08T17:52:11Z"
+    "since": "2023-01-06",
+    "last": "2023-04-08"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      11,
-      13,
-      22,
-      26,
-      28,
-      40,
-      42,
-      50
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP11",
+      "NIP13",
+      "NIP22",
+      "NIP26",
+      "NIP28",
+      "NIP40",
+      "NIP42",
+      "NIP50"
     ],
     "category": "relays",
     "title": "nostr-relay-nestjs",
     "description": "A high-performance nostr relay, using PostgreSQL",
-    "infository": "https://github.com/CodyTseng/nostr-relay-nestjs",
+    "repository": "https://github.com/CodyTseng/nostr-relay-nestjs",
     "website": "",
     "stars": 56,
     "language": "TypeScript",
@@ -1504,26 +1504,26 @@ var data = [
       "typescript",
       "wot"
     ],
-    "since": "2023-03-19T16:22:55Z",
-    "last": "2025-01-05T14:50:24Z"
+    "since": "2023-03-19",
+    "last": "2025-01-05"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      11,
-      12,
-      15,
-      16,
-      20,
-      22,
-      42
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP42"
     ],
     "category": "relays",
     "title": "me.untethr.nostr-relay",
     "description": "A fast nostr relay, written in Clojure.",
-    "infository": "https://github.com/atdixon/me.untethr.nostr-relay",
+    "repository": "https://github.com/atdixon/me.untethr.nostr-relay",
     "website": "",
     "stars": 50,
     "language": "Clojure",
@@ -1533,28 +1533,28 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-01-26T02:56:56Z",
-    "last": "2024-08-18T12:08:54Z"
+    "since": "2022-01-26",
+    "last": "2024-08-18"
   },
   {
     "nips": [
-      1,
-      9,
-      11,
-      12,
-      15,
-      16,
-      20,
-      26,
-      28,
-      33,
-      40,
-      42
+      "NIP01",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP26",
+      "NIP28",
+      "NIP33",
+      "NIP40",
+      "NIP42"
     ],
     "category": "relays",
     "title": "gnost-relay",
     "description": "nostr relay written in go",
-    "infository": "https://github.com/barkyq/gnost-relay",
+    "repository": "https://github.com/barkyq/gnost-relay",
     "website": "",
     "stars": 46,
     "language": "Go",
@@ -1564,24 +1564,24 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-02T01:36:04Z",
-    "last": "2023-09-06T00:48:25Z"
+    "since": "2023-02-02",
+    "last": "2023-09-06"
   },
   {
     "nips": [
-      1,
-      2,
-      5,
-      7,
-      27,
-      47,
-      57,
-      72
+      "NIP01",
+      "NIP02",
+      "NIP05",
+      "NIP07",
+      "NIP27",
+      "NIP47",
+      "NIP57",
+      "NIP72"
     ],
     "category": "clients",
     "title": "zapddit",
     "description": "reddit-style client for nostr",
-    "infository": "https://github.com/vivganes/zapddit",
+    "repository": "https://github.com/vivganes/zapddit",
     "website": "http://zapddit.com/",
     "stars": 44,
     "language": "TypeScript",
@@ -1592,21 +1592,21 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2023-05-07T08:03:37Z",
-    "last": "2025-07-06T04:45:48Z"
+    "since": "2023-05-07",
+    "last": "2025-07-06"
   },
   {
     "nips": [
-      1,
-      11,
-      15,
-      16,
-      20
+      "NIP01",
+      "NIP11",
+      "NIP15",
+      "NIP16",
+      "NIP20"
     ],
     "category": "relays",
     "title": "astro",
     "description": "An Elixir based Nostr relay.",
-    "infository": "https://github.com/Nostrology/astro",
+    "repository": "https://github.com/Nostrology/astro",
     "website": null,
     "stars": 30,
     "language": "Elixir",
@@ -1614,15 +1614,15 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2023-02-05T01:45:24Z",
-    "last": "2023-02-21T11:37:01Z"
+    "since": "2023-02-05",
+    "last": "2023-02-21"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "bostr2",
     "description": "bostr next generation",
-    "infository": "https://github.com/Yonle/bostr2",
+    "repository": "https://github.com/Yonle/bostr2",
     "website": "",
     "stars": 22,
     "language": "Go",
@@ -1635,15 +1635,15 @@ var data = [
       "nostr",
       "proxy"
     ],
-    "since": "2024-06-18T14:14:24Z",
-    "last": "2026-04-11T01:02:53Z"
+    "since": "2024-06-18",
+    "last": "2026-04-11"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "bucket",
     "description": "A very simple relay for testing nostr clients",
-    "infository": "https://github.com/coracle-social/bucket",
+    "repository": "https://github.com/coracle-social/bucket",
     "website": "wss://bucket.coracle.social",
     "stars": 30,
     "language": "JavaScript",
@@ -1651,15 +1651,15 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-08-10T19:07:48Z",
-    "last": "2026-12-08T18:52:20Z"
+    "since": "2023-08-10",
+    "last": "2026-12-08"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "cagliostr",
     "description": "nostr relay written in C++",
-    "infository": "https://github.com/mattn/cagliostr",
+    "repository": "https://github.com/mattn/cagliostr",
     "website": "",
     "stars": 41,
     "language": "C++",
@@ -1675,29 +1675,29 @@ var data = [
       "sqlite",
       "websocket"
     ],
-    "since": "2024-01-21T15:00:36Z",
-    "last": "2026-12-21T08:06:50Z"
+    "since": "2024-01-21",
+    "last": "2026-12-21"
   },
   {
     "nips": [
-      1,
-      2,
-      5,
-      9,
-      11,
-      12,
-      33,
-      42,
-      45,
-      50,
-      95,
-      96,
-      98
+      "NIP01",
+      "NIP02",
+      "NIP05",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP33",
+      "NIP42",
+      "NIP45",
+      "NIP50",
+      "NIP95",
+      "NIP96",
+      "NIP98"
     ],
     "category": "relays",
     "title": "cfrelay",
     "description": "A nostr relay base on cloudflare wokers.",
-    "infository": "https://github.com/haorendashu/cfrelay",
+    "repository": "https://github.com/haorendashu/cfrelay",
     "website": "",
     "stars": 24,
     "language": "JavaScript",
@@ -1709,15 +1709,15 @@ var data = [
       "nostr-relay",
       "nostrmo"
     ],
-    "since": "2024-04-11T15:55:28Z",
-    "last": "2026-09-22T09:39:45Z"
+    "since": "2024-04-11",
+    "last": "2026-09-22"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "ditto",
     "description": "Your content. Your vibe. Your rules.",
-    "infository": "https://github.com/soapbox-pub/ditto",
+    "repository": "https://github.com/soapbox-pub/ditto",
     "website": "https://ditto.pub",
     "stars": 79,
     "language": "TypeScript",
@@ -1727,27 +1727,27 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2024-05-09T01:14:33Z",
-    "last": "2026-12-23T04:33:17Z"
+    "since": "2024-05-09",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      15,
-      16,
-      20,
-      28,
-      50
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP28",
+      "NIP50"
     ],
     "category": "relays",
     "title": "knostr",
     "description": "Nostr Relay Implementation on Kotlin",
-    "infository": "https://github.com/lpicanco/knostr",
+    "repository": "https://github.com/lpicanco/knostr",
     "website": "https://knostr.neutrine.com",
     "stars": 29,
     "language": "Kotlin",
@@ -1760,15 +1760,15 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2023-01-05T13:14:45Z",
-    "last": "2023-03-08T17:12:51Z"
+    "since": "2023-01-05",
+    "last": "2023-03-08"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "monstr",
     "description": "python library for nostr WIP",
-    "infository": "https://github.com/monty888/monstr",
+    "repository": "https://github.com/monty888/monstr",
     "website": "",
     "stars": 50,
     "language": "Python",
@@ -1779,15 +1779,15 @@ var data = [
       "nostr",
       "python"
     ],
-    "since": "2022-12-19T18:50:04Z",
-    "last": "2024-07-16T18:22:44Z"
+    "since": "2022-12-19",
+    "last": "2024-07-16"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "multiplextr",
     "description": "A dynamic relay proxy for nostr",
-    "infository": "https://github.com/coracle-social/multiplextr",
+    "repository": "https://github.com/coracle-social/multiplextr",
     "website": "https://coracle.social",
     "stars": 22,
     "language": "JavaScript",
@@ -1799,15 +1799,15 @@ var data = [
       "proxy",
       "relay"
     ],
-    "since": "2023-03-29T14:55:43Z",
-    "last": "2023-12-13T17:32:52Z"
+    "since": "2023-03-29",
+    "last": "2023-12-13"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "nostr-filter-relay",
     "description": "A Nostr relay docker image package which filter content based on content type (SFW/NSFW), user type, language, hate speech (toxic comment), sentiment, topic, and various rules.",
-    "infository": "https://github.com/atrifat/nostr-filter-relay",
+    "repository": "https://github.com/atrifat/nostr-filter-relay",
     "website": "",
     "stars": 31,
     "language": "Dockerfile",
@@ -1824,15 +1824,15 @@ var data = [
       "sentiment-analysis",
       "topic-classification"
     ],
-    "since": "2023-10-23T01:45:03Z",
-    "last": "2024-09-12T01:47:39Z"
+    "since": "2023-10-23",
+    "last": "2024-09-12"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "nostr-relay",
     "description": "nostr relay",
-    "infository": "https://github.com/mattn/nostr-relay",
+    "repository": "https://github.com/mattn/nostr-relay",
     "website": "",
     "stars": 64,
     "language": "Go",
@@ -1848,53 +1848,53 @@ var data = [
       "sqlite",
       "websocket"
     ],
-    "since": "2023-03-02T06:27:28Z",
-    "last": "2026-12-17T06:58:21Z"
+    "since": "2023-03-02",
+    "last": "2026-12-17"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      10,
-      11,
-      12,
-      14,
-      16,
-      18,
-      19,
-      20,
-      21,
-      22,
-      25,
-      27,
-      28,
-      30,
-      31,
-      33,
-      36,
-      38,
-      39,
-      42,
-      46,
-      48,
-      52,
-      53,
-      56,
-      57,
-      58,
-      89,
-      99
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP07",
+      "NIP08",
+      "NIP10",
+      "NIP11",
+      "NIP12",
+      "NIP14",
+      "NIP16",
+      "NIP18",
+      "NIP19",
+      "NIP20",
+      "NIP21",
+      "NIP22",
+      "NIP25",
+      "NIP27",
+      "NIP28",
+      "NIP30",
+      "NIP31",
+      "NIP33",
+      "NIP36",
+      "NIP38",
+      "NIP39",
+      "NIP42",
+      "NIP46",
+      "NIP48",
+      "NIP52",
+      "NIP53",
+      "NIP56",
+      "NIP57",
+      "NIP58",
+      "NIP89",
+      "NIP99"
     ],
     "category": "relays",
     "title": "superconductor",
     "description": "Java Nostr-Relay, Relay Framework & WebSocket Application Server",
-    "infository": "https://github.com/avlo/superconductor",
+    "repository": "https://github.com/avlo/superconductor",
     "website": "",
     "stars": 14,
     "language": "Java",
@@ -1902,26 +1902,26 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-11-21T17:29:56Z",
-    "last": "2026-12-25T16:24:27Z"
+    "since": "2023-11-21",
+    "last": "2026-12-25"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      15,
-      16,
-      25,
-      50,
-      99
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP15",
+      "NIP16",
+      "NIP25",
+      "NIP50",
+      "NIP99"
     ],
     "category": "relays",
     "title": "nostpy-relay",
     "description": "A nostr relay backed by a postgresql database, run with docker-compose",
-    "infository": "https://github.com/UTXOnly/nostpy-relay",
+    "repository": "https://github.com/UTXOnly/nostpy-relay",
     "website": "",
     "stars": 25,
     "language": "Python",
@@ -1932,24 +1932,24 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2023-01-15T01:14:02Z",
-    "last": "2025-05-26T11:34:50Z"
+    "since": "2023-01-15",
+    "last": "2025-05-26"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      15,
-      16
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP15",
+      "NIP16"
     ],
     "category": "relays",
     "title": "NostrPostr",
     "description": "A Nostr Library and Relay",
-    "infository": "https://github.com/Giszmo/NostrPostr",
+    "repository": "https://github.com/Giszmo/NostrPostr",
     "website": "",
     "stars": 45,
     "language": "JavaScript",
@@ -1959,15 +1959,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-06-03T22:20:06Z",
-    "last": "2023-10-13T18:26:45Z"
+    "since": "2022-06-03",
+    "last": "2023-10-13"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "nostring",
     "description": "A Nostr relay library written in Deno",
-    "infository": "https://github.com/xbol0/nostring",
+    "repository": "https://github.com/xbol0/nostring",
     "website": "https://nostring.deno.dev",
     "stars": 7,
     "language": "TypeScript",
@@ -1981,15 +1981,15 @@ var data = [
       "relay",
       "typescript"
     ],
-    "since": "2023-02-14T07:14:50Z",
-    "last": "2023-04-06T05:18:01Z"
+    "since": "2023-02-14",
+    "last": "2023-04-06"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "QNostr",
     "description": "Nostr module for Qt",
-    "infository": "https://github.com/Aseman-Land/QNostr",
+    "repository": "https://github.com/Aseman-Land/QNostr",
     "website": null,
     "stars": 10,
     "language": "C++",
@@ -1997,15 +1997,15 @@ var data = [
     "issues": 1,
     "license": "LGPL-2.1",
     "tags": [],
-    "since": "2023-07-20T10:45:33Z",
-    "last": "2023-07-24T13:48:25Z"
+    "since": "2023-07-20",
+    "last": "2023-07-24"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "nostr_client_relay",
     "description": "Nostr client and relay is a C++ engine that allows to build Nostr applications for command line, desktop or web.",
-    "infository": "https://github.com/pedro-vicente/nostr_client_relay",
+    "repository": "https://github.com/pedro-vicente/nostr_client_relay",
     "website": "https://nostro.cloud/",
     "stars": 27,
     "language": "C",
@@ -2015,15 +2015,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-05-14T00:17:54Z",
-    "last": "2025-11-04T22:54:40Z"
+    "since": "2023-05-14",
+    "last": "2025-11-04"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "wot-relay",
     "description": "archiving every note in your web of trust",
-    "infository": "https://github.com/barrydeen/wot-relay",
+    "repository": "https://github.com/barrydeen/wot-relay",
     "website": null,
     "stars": 89,
     "language": "Go",
@@ -2031,18 +2031,18 @@ var data = [
     "issues": 11,
     "license": "",
     "tags": [],
-    "since": "2024-09-06T15:13:05Z",
-    "last": "2026-11-14T19:34:46Z"
+    "since": "2024-09-06",
+    "last": "2026-11-14"
   },
   {
     "nips": [
-      1,
-      4
+      "NIP01",
+      "NIP04"
     ],
     "category": "libraries",
     "title": "arduino-nostr",
     "description": null,
-    "infository": "https://github.com/lnbits/arduino-nostr",
+    "repository": "https://github.com/lnbits/arduino-nostr",
     "website": "",
     "stars": 57,
     "language": "C++",
@@ -2054,62 +2054,62 @@ var data = [
       "microcontroller",
       "nostr"
     ],
-    "since": "2023-03-15T16:19:15Z",
-    "last": "2026-12-19T20:48:20Z"
+    "since": "2023-03-15",
+    "last": "2026-12-19"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      8,
-      9,
-      10,
-      11,
-      13,
-      14,
-      15,
-      18,
-      19,
-      21,
-      23,
-      24,
-      25,
-      27,
-      28,
-      30,
-      31,
-      32,
-      36,
-      38,
-      39,
-      40,
-      45,
-      47,
-      48,
-      50,
-      51,
-      52,
-      53,
-      56,
-      57,
-      58,
-      72,
-      75,
-      78,
-      84,
-      89,
-      94,
-      98,
-      99
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP06",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP14",
+      "NIP15",
+      "NIP18",
+      "NIP19",
+      "NIP21",
+      "NIP23",
+      "NIP24",
+      "NIP25",
+      "NIP27",
+      "NIP28",
+      "NIP30",
+      "NIP31",
+      "NIP32",
+      "NIP36",
+      "NIP38",
+      "NIP39",
+      "NIP40",
+      "NIP45",
+      "NIP47",
+      "NIP48",
+      "NIP50",
+      "NIP51",
+      "NIP52",
+      "NIP53",
+      "NIP56",
+      "NIP57",
+      "NIP58",
+      "NIP72",
+      "NIP75",
+      "NIP78",
+      "NIP84",
+      "NIP89",
+      "NIP94",
+      "NIP98",
+      "NIP99"
     ],
     "category": "libraries",
     "title": "nostr",
     "description": "A pure Dart SDK for Nostr apps: relays, signing, subscriptions, encrypted messages, zaps, and media. Built for Dart and Flutter.",
-    "infository": "https://github.com/anasfik/nostr",
+    "repository": "https://github.com/anasfik/nostr",
     "website": "https://nostr.gwhyyy.com/",
     "stars": 51,
     "language": "Dart",
@@ -2138,27 +2138,27 @@ var data = [
       "websockets",
       "zaps"
     ],
-    "since": "2023-04-10T21:13:29Z",
-    "last": "2026-12-25T19:55:20Z"
+    "since": "2023-04-10",
+    "last": "2026-12-25"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      10,
-      15,
-      19,
-      20,
-      28,
-      50,
-      51
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP10",
+      "NIP15",
+      "NIP19",
+      "NIP20",
+      "NIP28",
+      "NIP50",
+      "NIP51"
     ],
     "category": "libraries",
     "title": "dart-nostr",
     "description": "nostr library in dart",
-    "infository": "https://github.com/ethicnology/dart-nostr",
+    "repository": "https://github.com/ethicnology/dart-nostr",
     "website": "",
     "stars": 74,
     "language": "Dart",
@@ -2170,15 +2170,15 @@ var data = [
       "flutter",
       "nostr"
     ],
-    "since": "2022-12-27T07:37:16Z",
-    "last": "2026-08-10T03:27:58Z"
+    "since": "2022-12-27",
+    "last": "2026-08-10"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "navigatr",
     "description": "A utility for scraping the nostr network",
-    "infository": "https://github.com/coracle-social/navigatr",
+    "repository": "https://github.com/coracle-social/navigatr",
     "website": null,
     "stars": 4,
     "language": "TypeScript",
@@ -2186,17 +2186,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-09-20T21:02:50Z",
-    "last": "2023-12-19T00:56:20Z"
+    "since": "2023-09-20",
+    "last": "2023-12-19"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "libraries",
     "title": "nip07-awaiter",
     "description": null,
-    "infository": "https://github.com/penpenpng/nip07-awaiter",
+    "repository": "https://github.com/penpenpng/nip07-awaiter",
     "website": "",
     "stars": 11,
     "language": "TypeScript",
@@ -2207,17 +2207,17 @@ var data = [
       "nip-07",
       "nostr"
     ],
-    "since": "2023-10-03T13:14:54Z",
-    "last": "2025-02-12T11:07:22Z"
+    "since": "2023-10-03",
+    "last": "2025-02-12"
   },
   {
     "nips": [
-      44
+      "NIP44"
     ],
     "category": "libraries",
     "title": "nip44",
     "description": "NIP44 encrypted messages for nostr. Spec and implementations",
-    "infository": "https://github.com/paulmillr/nip44",
+    "repository": "https://github.com/paulmillr/nip44",
     "website": "https://nostr.com",
     "stars": 37,
     "language": "C",
@@ -2237,15 +2237,15 @@ var data = [
       "secure",
       "typescript"
     ],
-    "since": "2023-10-05T08:39:54Z",
-    "last": "2024-12-04T19:17:19Z"
+    "since": "2023-10-05",
+    "last": "2024-12-04"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nmostr",
     "description": "Nim library for Nostr",
-    "infository": "https://github.com/Gruruya/nmostr",
+    "repository": "https://github.com/Gruruya/nmostr",
     "website": "https://gruruya.github.io/nmostr/",
     "stars": 14,
     "language": "Nim",
@@ -2257,25 +2257,25 @@ var data = [
       "nim",
       "nostr"
     ],
-    "since": "2023-03-30T08:23:41Z",
-    "last": "2024-04-04T02:12:22Z"
+    "since": "2023-03-30",
+    "last": "2024-04-04"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      9,
-      11,
-      13,
-      16,
-      25
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP09",
+      "NIP11",
+      "NIP13",
+      "NIP16",
+      "NIP25"
     ],
     "category": "libraries",
     "title": "nostr_rust",
     "description": "Functional Rust implementation of the nostr protocol",
-    "infository": "https://github.com/0xtlt/nostr_rust",
+    "repository": "https://github.com/0xtlt/nostr_rust",
     "website": "",
     "stars": 63,
     "language": "Rust",
@@ -2286,15 +2286,15 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2022-11-03T20:10:58Z",
-    "last": "2026-11-22T15:25:10Z"
+    "since": "2022-11-03",
+    "last": "2026-11-22"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-bot",
     "description": "Nostr bot library for Rust",
-    "infository": "https://github.com/slaninas/nostr-bot",
+    "repository": "https://github.com/slaninas/nostr-bot",
     "website": "",
     "stars": 50,
     "language": "Rust",
@@ -2306,15 +2306,15 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2022-08-07T14:45:17Z",
-    "last": "2023-06-03T20:50:05Z"
+    "since": "2022-08-07",
+    "last": "2023-06-03"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "connect",
     "description": "Nostr Connect SDK for TypeScript is a library that allows you to easily integrate Nostr Connect into your web application",
-    "infository": "https://github.com/nostr-connect/connect",
+    "repository": "https://github.com/nostr-connect/connect",
     "website": "https://nostr-connect.github.io/connect",
     "stars": 59,
     "language": "TypeScript",
@@ -2326,24 +2326,24 @@ var data = [
       "nostr",
       "typescript"
     ],
-    "since": "2022-12-27T21:11:33Z",
-    "last": "2023-12-17T02:22:42Z"
+    "since": "2022-12-27",
+    "last": "2023-12-17"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      8,
-      10,
-      19,
-      20
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP08",
+      "NIP10",
+      "NIP19",
+      "NIP20"
     ],
     "category": "libraries",
     "title": "nostr-deno",
     "description": "Nostr protocol client library for deno runtime.",
-    "infository": "https://github.com/KiPSOFT/nostr-deno",
+    "repository": "https://github.com/KiPSOFT/nostr-deno",
     "website": "",
     "stars": 23,
     "language": "TypeScript",
@@ -2358,15 +2358,15 @@ var data = [
       "nostr",
       "typescript"
     ],
-    "since": "2022-12-24T11:28:35Z",
-    "last": "2023-02-05T02:57:21Z"
+    "since": "2022-12-24",
+    "last": "2023-02-05"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-fetch",
     "description": "A utility library that allows JS/TS apps to effortlessly fetch past events from Nostr relays.",
-    "infository": "https://github.com/jiftechnify/nostr-fetch",
+    "repository": "https://github.com/jiftechnify/nostr-fetch",
     "website": "",
     "stars": 54,
     "language": "TypeScript",
@@ -2378,15 +2378,15 @@ var data = [
       "nostr",
       "typescript"
     ],
-    "since": "2023-03-09T09:38:43Z",
-    "last": "2025-01-06T05:01:26Z"
+    "since": "2023-03-09",
+    "last": "2025-01-06"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostrawl",
     "description": "Systematically and persistently coalesce all events from a set of relays based on user-defined criteria. ",
-    "infository": "https://github.com/sandwichfarm/nostrawl",
+    "repository": "https://github.com/sandwichfarm/nostrawl",
     "website": "",
     "stars": 5,
     "language": "TypeScript",
@@ -2398,38 +2398,38 @@ var data = [
       "nostr-trawl",
       "nostrawl"
     ],
-    "since": "2023-11-26T22:05:09Z",
-    "last": "2025-06-02T03:44:36Z"
+    "since": "2023-11-26",
+    "last": "2025-06-02"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      8,
-      9,
-      12,
-      14,
-      15,
-      20,
-      23,
-      25,
-      28,
-      30,
-      32,
-      40,
-      42,
-      44,
-      46,
-      57,
-      99
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP08",
+      "NIP09",
+      "NIP12",
+      "NIP14",
+      "NIP15",
+      "NIP20",
+      "NIP23",
+      "NIP25",
+      "NIP28",
+      "NIP30",
+      "NIP32",
+      "NIP40",
+      "NIP42",
+      "NIP44",
+      "NIP46",
+      "NIP57",
+      "NIP99"
     ],
     "category": "libraries",
     "title": "nostr-java",
     "description": "A nostr library, written in java, for generating, signing and publishing events.",
-    "infository": "https://github.com/tcheeric/nostr-java",
+    "repository": "https://github.com/tcheeric/nostr-java",
     "website": "",
     "stars": 90,
     "language": "Java",
@@ -2440,15 +2440,15 @@ var data = [
       "java",
       "nostr"
     ],
-    "since": "2022-12-18T13:51:35Z",
-    "last": "2026-11-27T23:48:56Z"
+    "since": "2022-12-18",
+    "last": "2026-11-27"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-js",
     "description": "nodejs nostr library",
-    "infository": "https://github.com/jb55/nostr-js",
+    "repository": "https://github.com/jb55/nostr-js",
     "website": "",
     "stars": 79,
     "language": "JavaScript",
@@ -2458,35 +2458,35 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-08-22T21:19:10Z",
-    "last": "2026-03-03T20:11:32Z"
+    "since": "2022-08-22",
+    "last": "2026-03-03"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      10,
-      11,
-      13,
-      14,
-      18,
-      23,
-      25,
-      36,
-      39,
-      40,
-      42,
-      45,
-      56,
-      19,
-      32,
-      57
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP14",
+      "NIP18",
+      "NIP23",
+      "NIP25",
+      "NIP36",
+      "NIP39",
+      "NIP40",
+      "NIP42",
+      "NIP45",
+      "NIP56",
+      "NIP19",
+      "NIP32",
+      "NIP57"
     ],
     "category": "libraries",
     "title": "nostr-ts",
     "description": "Nostr Libraries (Web / Node) and Client (React / Node)",
-    "infository": "https://github.com/franzos/nostr-ts",
+    "repository": "https://github.com/franzos/nostr-ts",
     "website": "https://d2okqj4v2u9fts.cloudfront.net",
     "stars": 29,
     "language": "TypeScript",
@@ -2499,19 +2499,19 @@ var data = [
       "nostr-protocol",
       "react"
     ],
-    "since": "2023-08-01T18:49:10Z",
-    "last": "2026-04-02T21:30:25Z"
+    "since": "2023-08-01",
+    "last": "2026-04-02"
   },
   {
     "nips": [
-      4,
-      19,
-      44
+      "NIP04",
+      "NIP19",
+      "NIP44"
     ],
     "category": "libraries",
     "title": "amberflutter",
     "description": "Flutter wrapper for Amber (Nostr Signer)",
-    "infository": "https://github.com/sebdeveloper6952/amberflutter",
+    "repository": "https://github.com/sebdeveloper6952/amberflutter",
     "website": null,
     "stars": 10,
     "language": "Dart",
@@ -2519,15 +2519,15 @@ var data = [
     "issues": 4,
     "license": "MIT",
     "tags": [],
-    "since": "2023-12-01T07:25:49Z",
-    "last": "2024-01-01T16:11:50Z"
+    "since": "2023-12-01",
+    "last": "2024-01-01"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-hooks",
     "description": "React hooks for developing Nostr clients. It's simple yet intelligent.",
-    "infository": "https://github.com/ostyjs/nostr-hooks",
+    "repository": "https://github.com/ostyjs/nostr-hooks",
     "website": "https://www.npmjs.com/package/nostr-hooks",
     "stars": 57,
     "language": "TypeScript",
@@ -2545,15 +2545,15 @@ var data = [
       "react",
       "react-hooks"
     ],
-    "since": "2023-04-18T11:20:18Z",
-    "last": "2025-03-06T12:23:48Z"
+    "since": "2023-04-18",
+    "last": "2025-03-06"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-one",
     "description": null,
-    "infository": "https://github.com/Dolu89/nostr-one",
+    "repository": "https://github.com/Dolu89/nostr-one",
     "website": "https://nostr-one.dolu.dev",
     "stars": 12,
     "language": "Vue",
@@ -2561,17 +2561,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-07-17T17:25:27Z",
-    "last": "2023-07-18T17:08:27Z"
+    "since": "2023-07-17",
+    "last": "2023-07-18"
   },
   {
     "nips": [
-      1
+      "NIP01"
     ],
     "category": "libraries",
     "title": "nostr-php",
     "description": "PHP helper library for Nostr https://nostr-php.dev",
-    "infository": "https://github.com/nostrver-se/nostr-php",
+    "repository": "https://github.com/nostrver-se/nostr-php",
     "website": "https://nostr-php.dev",
     "stars": 72,
     "language": "PHP",
@@ -2582,15 +2582,15 @@ var data = [
       "nostr",
       "php"
     ],
-    "since": "2023-02-26T10:48:12Z",
-    "last": "2026-12-16T15:41:13Z"
+    "since": "2023-02-26",
+    "last": "2026-12-16"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-react",
     "description": "React hooks for the Nostr protocol",
-    "infository": "https://github.com/t4t5/nostr-react",
+    "repository": "https://github.com/t4t5/nostr-react",
     "website": "",
     "stars": 85,
     "language": "TypeScript",
@@ -2602,15 +2602,15 @@ var data = [
       "nostr",
       "react"
     ],
-    "since": "2022-12-20T05:37:47Z",
-    "last": "2024-02-20T22:13:24Z"
+    "since": "2022-12-20",
+    "last": "2024-02-20"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-relay",
     "description": "A framework for developing a Nostr relay. (WIP) ",
-    "infository": "https://github.com/CodyTseng/nostr-relay",
+    "repository": "https://github.com/CodyTseng/nostr-relay",
     "website": "",
     "stars": 17,
     "language": "TypeScript",
@@ -2622,15 +2622,15 @@ var data = [
       "nostr-relay",
       "relay"
     ],
-    "since": "2023-12-03T15:03:47Z",
-    "last": "2026-10-10T10:20:02Z"
+    "since": "2023-12-03",
+    "last": "2026-10-10"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostrwatch-js",
     "description": "Library for inspecting nostr relays",
-    "infository": "https://github.com/dskvr/nostrwatch-js",
+    "repository": "https://github.com/dskvr/nostrwatch-js",
     "website": "",
     "stars": 11,
     "language": "JavaScript",
@@ -2640,15 +2640,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-11-23T15:18:31Z",
-    "last": "2024-07-22T02:56:06Z"
+    "since": "2022-11-23",
+    "last": "2024-07-22"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-relaypool-ts",
     "description": "A Nostr RelayPool implementation in TypeScript using only nostr-tools library as a dependency ",
-    "infository": "https://github.com/adamritter/nostr-relaypool-ts",
+    "repository": "https://github.com/adamritter/nostr-relaypool-ts",
     "website": "https://www.npmjs.com/package/nostr-relaypool",
     "stars": 58,
     "language": "TypeScript",
@@ -2660,15 +2660,15 @@ var data = [
       "nostr",
       "typescript"
     ],
-    "since": "2023-01-03T21:10:53Z",
-    "last": "2026-08-02T03:06:21Z"
+    "since": "2023-01-03",
+    "last": "2026-08-02"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-ruby",
     "description": "A ruby library to interact with the Nostr Protocol",
-    "infository": "https://github.com/dtonon/nostr-ruby",
+    "repository": "https://github.com/dtonon/nostr-ruby",
     "website": "",
     "stars": 48,
     "language": "Ruby",
@@ -2680,15 +2680,15 @@ var data = [
       "nostr-protocol",
       "ruby"
     ],
-    "since": "2022-12-18T23:03:30Z",
-    "last": "2026-08-10T14:28:24Z"
+    "since": "2022-12-18",
+    "last": "2026-08-10"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-types",
     "description": "nostr protocol types for rust language development",
-    "infository": "https://github.com/mikedilger/nostr-types",
+    "repository": "https://github.com/mikedilger/nostr-types",
     "website": "",
     "stars": 39,
     "language": "Rust",
@@ -2698,18 +2698,18 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-11-16T05:18:39Z",
-    "last": "2026-06-14T20:28:32Z"
+    "since": "2022-11-16",
+    "last": "2026-06-14"
   },
   {
     "nips": [
-      7,
-      11
+      "NIP07",
+      "NIP11"
     ],
     "category": "libraries",
     "title": "nostr-typedef",
     "description": "Type definitions for Nostr applications made with TypeScript",
-    "infository": "https://github.com/penpenpng/nostr-typedef",
+    "repository": "https://github.com/penpenpng/nostr-typedef",
     "website": "https://www.npmjs.com/package/nostr-typedef",
     "stars": 13,
     "language": null,
@@ -2722,15 +2722,15 @@ var data = [
       "typedefs",
       "types"
     ],
-    "since": "2023-06-25T19:06:02Z",
-    "last": "2026-01-27T05:53:29Z"
+    "since": "2023-06-25",
+    "last": "2026-01-27"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "NostrKit",
     "description": "A simple Swift library providing data types for interacting with Nostr relays.",
-    "infository": "https://github.com/cnixbtc/NostrKit",
+    "repository": "https://github.com/cnixbtc/NostrKit",
     "website": "https://github.com/cnixbtc/NostrKit",
     "stars": 18,
     "language": "Swift",
@@ -2743,15 +2743,15 @@ var data = [
       "nostr",
       "swift"
     ],
-    "since": "2022-08-25T14:05:40Z",
-    "last": "2024-01-25T13:49:45Z"
+    "since": "2022-08-25",
+    "last": "2024-01-25"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "schnorr_snap",
     "description": "A schnorr plugin for metamask snap, nostr supported",
-    "infository": "https://github.com/neeboo/schnorr_snap",
+    "repository": "https://github.com/neeboo/schnorr_snap",
     "website": "",
     "stars": 7,
     "language": "TypeScript",
@@ -2759,15 +2759,15 @@ var data = [
     "issues": 2,
     "license": "",
     "tags": [],
-    "since": "2022-12-20T15:06:42Z",
-    "last": "2022-12-21T03:54:13Z"
+    "since": "2022-12-20",
+    "last": "2022-12-21"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "Nostra",
     "description": "A F# library for Nostr",
-    "infository": "https://github.com/lontivero/Nostra",
+    "repository": "https://github.com/lontivero/Nostra",
     "website": "",
     "stars": 23,
     "language": "F#",
@@ -2782,15 +2782,15 @@ var data = [
       "nostr",
       "relay"
     ],
-    "since": "2023-01-13T04:45:34Z",
-    "last": "2026-12-26T04:35:15Z"
+    "since": "2023-01-13",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "nostr-geotags",
     "description": "Given some geodata, will generate an array of standardized geo ['g'] tags for inclusion in nostr event.tags",
-    "infository": "https://github.com/sandwichfarm/nostr-geotags",
+    "repository": "https://github.com/sandwichfarm/nostr-geotags",
     "website": "https://sandwichfarm.github.io/nostr-geotags",
     "stars": 8,
     "language": "TypeScript",
@@ -2810,15 +2810,15 @@ var data = [
       "nostr-tags",
       "transform"
     ],
-    "since": "2023-12-14T15:01:01Z",
-    "last": "2025-01-14T03:20:46Z"
+    "since": "2023-12-14",
+    "last": "2025-01-14"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "noscrypt",
     "description": "A nostr specific cryptography library written in C",
-    "infository": "https://github.com/VnUgE/noscrypt",
+    "repository": "https://github.com/VnUgE/noscrypt",
     "website": "https://www.vaughnnugent.com/resources/software/modules/noscrypt",
     "stars": 17,
     "language": "C",
@@ -2830,15 +2830,15 @@ var data = [
       "noscrypt",
       "nostr"
     ],
-    "since": "2024-01-29T00:30:32Z",
-    "last": "2026-11-05T20:04:19Z"
+    "since": "2024-01-29",
+    "last": "2026-11-05"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "create-osty",
     "description": "Framework for building Nostr web applications.",
-    "infository": "https://github.com/ostyjs/create-osty",
+    "repository": "https://github.com/ostyjs/create-osty",
     "website": "",
     "stars": 48,
     "language": "TypeScript",
@@ -2850,15 +2850,15 @@ var data = [
       "decentralized",
       "nostr"
     ],
-    "since": "2024-01-24T11:08:17Z",
-    "last": "2025-05-07T13:25:23Z"
+    "since": "2024-01-24",
+    "last": "2025-05-07"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "rx-nostr",
     "description": "A library based on RxJS, which allows Nostr applications to easily communicate with relays.",
-    "infository": "https://github.com/penpenpng/rx-nostr",
+    "repository": "https://github.com/penpenpng/rx-nostr",
     "website": "https://penpenpng.github.io/rx-nostr/",
     "stars": 58,
     "language": "TypeScript",
@@ -2870,24 +2870,24 @@ var data = [
       "rxjs",
       "rxjs7"
     ],
-    "since": "2023-03-26T18:53:17Z",
-    "last": "2026-10-12T10:05:04Z"
+    "since": "2023-03-26",
+    "last": "2026-10-12"
   },
   {
     "nips": [
-      1,
-      6,
-      9,
-      10,
-      13,
-      24,
-      40,
-      50
+      "NIP01",
+      "NIP06",
+      "NIP09",
+      "NIP10",
+      "NIP13",
+      "NIP24",
+      "NIP40",
+      "NIP50"
     ],
     "category": "libraries",
     "title": "nostr-spring-boot-starter",
     "description": "Write Nostr applications with Spring Boot.",
-    "infository": "https://github.com/theborakompanioni/nostr-spring-boot-starter",
+    "repository": "https://github.com/theborakompanioni/nostr-spring-boot-starter",
     "website": "",
     "stars": 10,
     "language": "Java",
@@ -2900,15 +2900,15 @@ var data = [
       "spring",
       "spring-boot"
     ],
-    "since": "2024-02-04T19:05:34Z",
-    "last": "2026-12-19T09:06:41Z"
+    "since": "2024-02-04",
+    "last": "2026-12-19"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "mostro-core",
     "description": "common types used by mostro and clients",
-    "infository": "https://github.com/MostroP2P/mostro-core",
+    "repository": "https://github.com/MostroP2P/mostro-core",
     "website": "https://mostro.network",
     "stars": 13,
     "language": "Rust",
@@ -2922,15 +2922,15 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2023-03-28T13:52:39Z",
-    "last": "2026-12-16T12:48:09Z"
+    "since": "2023-03-28",
+    "last": "2026-12-16"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "welshman",
     "description": "Tools by the guy who built Coracle",
-    "infository": "https://github.com/coracle-social/welshman",
+    "repository": "https://github.com/coracle-social/welshman",
     "website": "https://welshman.coracle.social",
     "stars": 27,
     "language": "TypeScript",
@@ -2941,29 +2941,29 @@ var data = [
       "nostr",
       "utility"
     ],
-    "since": "2023-03-25T16:58:20Z",
-    "last": "2026-11-03T21:23:38Z"
+    "since": "2023-03-25",
+    "last": "2026-11-03"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      10,
-      11,
-      13,
-      15,
-      19,
-      26,
-      56,
-      65
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP10",
+      "NIP11",
+      "NIP13",
+      "NIP15",
+      "NIP19",
+      "NIP26",
+      "NIP56",
+      "NIP65"
     ],
     "category": "libraries",
     "title": "pynostr",
     "description": "Python library for nostr",
-    "infository": "https://github.com/holgern/pynostr",
+    "repository": "https://github.com/holgern/pynostr",
     "website": "",
     "stars": 79,
     "language": "Python",
@@ -2974,15 +2974,15 @@ var data = [
       "nostr",
       "python"
     ],
-    "since": "2023-01-29T19:33:05Z",
-    "last": "2025-08-07T05:56:41Z"
+    "since": "2023-01-29",
+    "last": "2025-08-07"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "algia-web",
     "description": "PoC of A small resource consumption oriented Nostr Web client",
-    "infository": "https://github.com/ryogrid/algia-web",
+    "repository": "https://github.com/ryogrid/algia-web",
     "website": "",
     "stars": 13,
     "language": "HTML",
@@ -2997,20 +2997,20 @@ var data = [
       "sns",
       "twitter"
     ],
-    "since": "2023-02-19T13:22:51Z",
-    "last": "2023-10-26T02:02:13Z"
+    "since": "2023-02-19",
+    "last": "2023-10-26"
   },
   {
     "nips": [
-      50,
-      5,
-      51,
-      42
+      "NIP50",
+      "NIP05",
+      "NIP51",
+      "NIP42"
     ],
     "category": "clients",
     "title": "Agora-nostr",
     "description": "Follow your favorite topics across the Nostr-verse, Bluesky, Mastodon, and Twitter.",
-    "infository": "https://github.com/ghobs91/Agora-nostr",
+    "repository": "https://github.com/ghobs91/Agora-nostr",
     "website": "https://agorasocial.app",
     "stars": 5,
     "language": "Svelte",
@@ -3021,15 +3021,15 @@ var data = [
       "nostr",
       "social-network"
     ],
-    "since": "2023-01-15T09:54:33Z",
-    "last": "2023-10-21T08:33:45Z"
+    "since": "2023-01-15",
+    "last": "2023-10-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "arcade",
     "description": "Arcade City v6 monorepo",
-    "infository": "https://github.com/ArcadeCity/arcade",
+    "repository": "https://github.com/ArcadeCity/arcade",
     "website": "https://arcade.city",
     "stars": 21,
     "language": "TypeScript",
@@ -3045,15 +3045,15 @@ var data = [
       "react-native",
       "ridesharing"
     ],
-    "since": "2022-07-20T17:56:24Z",
-    "last": "2022-08-17T20:36:57Z"
+    "since": "2022-07-20",
+    "last": "2022-08-17"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-attached",
     "description": "Open-source mobile client for the nostr-protocol",
-    "infository": "https://github.com/dyegolara/nostr-attached",
+    "repository": "https://github.com/dyegolara/nostr-attached",
     "website": "",
     "stars": 27,
     "language": "TypeScript",
@@ -3067,15 +3067,15 @@ var data = [
       "react-native",
       "typescript"
     ],
-    "since": "2022-12-24T22:32:55Z",
-    "last": "2023-01-07T21:15:08Z"
+    "since": "2022-12-24",
+    "last": "2023-01-07"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "beagle.chat",
     "description": "website",
-    "infository": "https://github.com/0xli/beagle.chat",
+    "repository": "https://github.com/0xli/beagle.chat",
     "website": null,
     "stars": 30,
     "language": "HTML",
@@ -3083,15 +3083,15 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-03-08T12:22:03Z",
-    "last": "2026-06-28T20:02:27Z"
+    "since": "2023-03-08",
+    "last": "2026-06-28"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "bija",
     "description": null,
-    "infository": "https://github.com/BrightonBTC/bija",
+    "repository": "https://github.com/BrightonBTC/bija",
     "website": "",
     "stars": 68,
     "language": "Python",
@@ -3101,15 +3101,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-11-07T18:27:17Z",
-    "last": "2023-08-27T12:43:33Z"
+    "since": "2022-11-07",
+    "last": "2023-08-27"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "BlazeJump",
     "description": null,
-    "infository": "https://github.com/drmikesamy/BlazeJump",
+    "repository": "https://github.com/drmikesamy/BlazeJump",
     "website": null,
     "stars": 5,
     "language": "C#",
@@ -3117,31 +3117,31 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2023-09-05T13:27:23Z",
-    "last": "2025-11-09T15:15:05Z"
+    "since": "2023-09-05",
+    "last": "2025-11-09"
   },
   {
     "nips": [
-      1,
-      2,
-      5,
-      6,
-      7,
-      10,
-      11,
-      19,
-      21,
-      23,
-      25,
-      27,
-      57,
-      58,
-      65
+      "NIP01",
+      "NIP02",
+      "NIP05",
+      "NIP06",
+      "NIP07",
+      "NIP10",
+      "NIP11",
+      "NIP19",
+      "NIP21",
+      "NIP23",
+      "NIP25",
+      "NIP27",
+      "NIP57",
+      "NIP58",
+      "NIP65"
     ],
     "category": "clients",
     "title": "blockcore-notes",
     "description": "Notes app for decentralized infrastructures (Nostr)",
-    "infository": "https://github.com/block-core/blockcore-notes",
+    "repository": "https://github.com/block-core/blockcore-notes",
     "website": "https://notes.blockcore.net",
     "stars": 70,
     "language": "TypeScript",
@@ -3152,15 +3152,15 @@ var data = [
       "nostr",
       "web5"
     ],
-    "since": "2022-12-20T21:14:31Z",
-    "last": "2025-04-20T16:45:36Z"
+    "since": "2022-12-20",
+    "last": "2025-04-20"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "notestack",
     "description": "📓 Decentralized blogging platform using Nostr relays w/ ⚡ lightning tips",
-    "infository": "https://github.com/nodetec/notestack",
+    "repository": "https://github.com/nodetec/notestack",
     "website": "https://notestack.com",
     "stars": 99,
     "language": "TypeScript",
@@ -3175,20 +3175,20 @@ var data = [
       "nostr",
       "tailwindcss"
     ],
-    "since": "2023-01-26T07:51:37Z",
-    "last": "2026-03-01T04:17:20Z"
+    "since": "2023-01-26",
+    "last": "2026-03-01"
   },
   {
     "nips": [
-      7,
-      52,
-      9,
-      53
+      "NIP07",
+      "NIP52",
+      "NIP09",
+      "NIP53"
     ],
     "category": "clients",
     "title": "cornychat",
     "description": "🌽 Corny Chat is an open source audio space built on Jam that integrates Nostr and Lightning",
-    "infository": "https://github.com/vicariousdrama/cornychat",
+    "repository": "https://github.com/vicariousdrama/cornychat",
     "website": "https://cornychat.com",
     "stars": 37,
     "language": "JavaScript",
@@ -3204,15 +3204,15 @@ var data = [
       "nostr",
       "voice"
     ],
-    "since": "2024-01-09T15:56:36Z",
-    "last": "2026-11-13T01:55:35Z"
+    "since": "2024-01-09",
+    "last": "2026-11-13"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "daisy",
     "description": "nostr react-native mobile client ",
-    "infository": "https://github.com/neb-b/daisy",
+    "repository": "https://github.com/neb-b/daisy",
     "website": "https://neb.lol/nostr",
     "stars": 43,
     "language": "TypeScript",
@@ -3222,15 +3222,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-01-05T05:16:50Z",
-    "last": "2023-02-07T04:12:38Z"
+    "since": "2023-01-05",
+    "last": "2023-02-07"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "danmakustr",
     "description": "一款去中心化的弹幕插件，支持 YouTube (A decentralized danmaku extension, supporting YouTube)",
-    "infository": "https://github.com/CodyTseng/danmakustr",
+    "repository": "https://github.com/CodyTseng/danmakustr",
     "website": "https://danmaku.nostr-relay.app/",
     "stars": 48,
     "language": "TypeScript",
@@ -3244,15 +3244,15 @@ var data = [
       "decentralized",
       "nostr"
     ],
-    "since": "2024-04-18T15:23:54Z",
-    "last": "2026-04-30T10:29:02Z"
+    "since": "2024-04-18",
+    "last": "2026-04-30"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "denny",
     "description": "a nostr client for encrypted group chat",
-    "infository": "https://github.com/denostr-lab/denny",
+    "repository": "https://github.com/denostr-lab/denny",
     "website": "https://denostr-lab.github.io/denny/",
     "stars": 25,
     "language": "TypeScript",
@@ -3263,17 +3263,17 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2023-04-11T03:43:35Z",
-    "last": "2024-01-16T10:49:55Z"
+    "since": "2023-04-11",
+    "last": "2024-01-16"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "clients",
     "title": "disgus",
     "description": "Embeddable comments for your website, backed by Nostr. Like Disqus but Nostr.",
-    "infository": "https://github.com/carlitoplatanito/disgus",
+    "repository": "https://github.com/carlitoplatanito/disgus",
     "website": "http://disgus.it/",
     "stars": 54,
     "language": "JavaScript",
@@ -3289,15 +3289,15 @@ var data = [
       "nostr",
       "nostr-pro"
     ],
-    "since": "2023-01-05T16:25:29Z",
-    "last": "2026-12-16T20:24:42Z"
+    "since": "2023-01-05",
+    "last": "2026-12-16"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "dispute",
     "description": "A cross-platform client for Nostr",
-    "infository": "https://github.com/ethicnology/dispute",
+    "repository": "https://github.com/ethicnology/dispute",
     "website": "https://ethicnology.github.io/dispute/",
     "stars": 47,
     "language": "Dart",
@@ -3309,15 +3309,15 @@ var data = [
       "flutter",
       "nostr"
     ],
-    "since": "2022-12-29T09:01:10Z",
-    "last": "2026-04-21T15:00:12Z"
+    "since": "2022-12-29",
+    "last": "2026-04-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "docstr",
     "description": "Nostr-based alternative to Google Docs with Bitcoin (Lightning) micro-payments",
-    "infository": "https://github.com/sepehr-safari/docstr",
+    "repository": "https://github.com/sepehr-safari/docstr",
     "website": "https://docstr.vercel.app",
     "stars": 11,
     "language": "TypeScript",
@@ -3330,15 +3330,15 @@ var data = [
       "docs",
       "nostr"
     ],
-    "since": "2024-02-27T22:01:04Z",
-    "last": "2024-07-04T13:44:07Z"
+    "since": "2024-02-27",
+    "last": "2024-07-04"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "earthly",
     "description": "Collaborative GeoJSON map editor, atlases, field sightings, and geographic stories built on Nostr (Web & Android)",
-    "infository": "https://github.com/zeSchlausKwab/earthly",
+    "repository": "https://github.com/zeSchlausKwab/earthly",
     "website": "https://earthly.city",
     "stars": 15,
     "language": "TypeScript",
@@ -3362,15 +3362,15 @@ var data = [
       "pmtiles",
       "social-network"
     ],
-    "since": "2023-12-12T07:43:44Z",
-    "last": "2026-12-22T08:21:14Z"
+    "since": "2023-12-12",
+    "last": "2026-12-22"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "electron-react-boilerplate-nostr",
     "description": "Building a nostr desktop client using electron-react-boilerplate. I hope this will be useful for others who wish to try out new ideas for decentralized ratings, reputation, and web of trust.",
-    "infository": "https://github.com/wds4/electron-react-boilerplate-nostr",
+    "repository": "https://github.com/wds4/electron-react-boilerplate-nostr",
     "website": "",
     "stars": 13,
     "language": "JavaScript",
@@ -3386,15 +3386,15 @@ var data = [
       "sqlite3",
       "web-of-trust"
     ],
-    "since": "2022-12-20T02:16:01Z",
-    "last": "2023-06-07T00:18:31Z"
+    "since": "2022-12-20",
+    "last": "2023-06-07"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "emon",
     "description": "encrypted messages over nostr",
-    "infository": "https://github.com/SebastiaanWouters/emon",
+    "repository": "https://github.com/SebastiaanWouters/emon",
     "website": "https://emon.chat",
     "stars": 28,
     "language": "JavaScript",
@@ -3405,15 +3405,15 @@ var data = [
       "e2e",
       "nostr"
     ],
-    "since": "2023-01-16T23:42:36Z",
-    "last": "2023-02-03T16:25:33Z"
+    "since": "2023-01-16",
+    "last": "2023-02-03"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "flycat-web",
     "description": "nostr client to Exit Toxic Internet",
-    "infository": "https://github.com/digi-monkey/flycat-web",
+    "repository": "https://github.com/digi-monkey/flycat-web",
     "website": "http://flycat.club/",
     "stars": 73,
     "language": "TypeScript",
@@ -3426,17 +3426,17 @@ var data = [
       "nostr",
       "social-network"
     ],
-    "since": "2023-01-11T13:01:52Z",
-    "last": "2024-02-27T08:37:51Z"
+    "since": "2023-01-11",
+    "last": "2024-02-27"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "clients",
     "title": "nostr-forms",
     "description": "A forms application, built on top of nostr",
-    "infository": "https://github.com/formstr-hq/nostr-forms",
+    "repository": "https://github.com/formstr-hq/nostr-forms",
     "website": "https://formstr.app",
     "stars": 82,
     "language": "TypeScript",
@@ -3444,15 +3444,15 @@ var data = [
     "issues": 107,
     "license": "MIT",
     "tags": [],
-    "since": "2023-08-29T12:09:02Z",
-    "last": "2026-12-21T20:47:30Z"
+    "since": "2023-08-29",
+    "last": "2026-12-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "futr",
     "description": "nostr client app written in haskell and qt5",
-    "infository": "https://github.com/futrnostr/futr",
+    "repository": "https://github.com/futrnostr/futr",
     "website": "",
     "stars": 66,
     "language": "Haskell",
@@ -3465,17 +3465,17 @@ var data = [
       "qt5",
       "qt5-qml"
     ],
-    "since": "2022-02-01T19:41:36Z",
-    "last": "2026-09-21T09:28:30Z"
+    "since": "2022-02-01",
+    "last": "2026-09-21"
   },
   {
     "nips": [
-      29
+      "NIP29"
     ],
     "category": "clients",
     "title": "groups",
     "description": "Groups – A NIP-29 Group Chat Client",
-    "infository": "https://github.com/max21dev/groups",
+    "repository": "https://github.com/max21dev/groups",
     "website": "https://groups.nip29.com",
     "stars": 35,
     "language": "TypeScript",
@@ -3490,17 +3490,17 @@ var data = [
       "nip29",
       "nostr"
     ],
-    "since": "2024-08-14T16:21:11Z",
-    "last": "2026-08-07T22:22:35Z"
+    "since": "2024-08-14",
+    "last": "2026-08-07"
   },
   {
     "nips": [
-      34
+      "NIP34"
     ],
     "category": "clients",
     "title": "gitstr",
     "description": null,
-    "infository": "https://github.com/fiatjaf/gitstr",
+    "repository": "https://github.com/fiatjaf/gitstr",
     "website": null,
     "stars": 121,
     "language": "Go",
@@ -3508,15 +3508,15 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2024-01-20T01:35:30Z",
-    "last": "2025-11-21T15:42:21Z"
+    "since": "2024-01-20",
+    "last": "2025-11-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "gnost-deflate-client",
     "description": "go nostr client implementing permessage-deflate websocket compression",
-    "infository": "https://github.com/barkyq/gnost-deflate-client",
+    "repository": "https://github.com/barkyq/gnost-deflate-client",
     "website": "",
     "stars": 9,
     "language": "Go",
@@ -3526,15 +3526,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-18T03:46:12Z",
-    "last": "2023-02-22T03:49:58Z"
+    "since": "2023-02-18",
+    "last": "2023-02-22"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "Wired",
     "description": "The Wired- unstoppable free speech",
-    "infository": "https://github.com/smolgrrr/Wired",
+    "repository": "https://github.com/smolgrrr/Wired",
     "website": "https://wiredsignal.online",
     "stars": 29,
     "language": "TypeScript",
@@ -3542,15 +3542,15 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-08-28T01:13:00Z",
-    "last": "2026-08-08T09:02:53Z"
+    "since": "2023-08-28",
+    "last": "2026-08-08"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "hivetalksfu",
     "description": "Vanilla HiveTalk - Nostr + Lightning Enabled Browser based Real-time video calls.",
-    "infository": "https://github.com/HiveTalk/hivetalksfu",
+    "repository": "https://github.com/HiveTalk/hivetalksfu",
     "website": "https://vanilla.hivetalk.org",
     "stars": 61,
     "language": "JavaScript",
@@ -3565,15 +3565,15 @@ var data = [
       "webrtc",
       "webrtc-video"
     ],
-    "since": "2024-05-12T23:56:24Z",
-    "last": "2026-09-24T23:11:34Z"
+    "since": "2024-05-12",
+    "last": "2026-09-24"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "jesterui",
     "description": "Chess over nostr · https://jesterui.github.io",
-    "infository": "https://github.com/jesterui/jesterui",
+    "repository": "https://github.com/jesterui/jesterui",
     "website": "https://jesterui.github.io",
     "stars": 64,
     "language": "TypeScript",
@@ -3584,15 +3584,15 @@ var data = [
       "chess",
       "nostr"
     ],
-    "since": "2022-05-15T18:53:35Z",
-    "last": "2024-05-24T10:30:38Z"
+    "since": "2022-05-15",
+    "last": "2024-05-24"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "Lightning.Pub",
     "description": "The Nostr Native Lightning node, share your node with nostr accounts and connect easily to webapps.",
-    "infository": "https://github.com/shocknet/Lightning.Pub",
+    "repository": "https://github.com/shocknet/Lightning.Pub",
     "website": "https://shock.network",
     "stars": 97,
     "language": "TypeScript",
@@ -3607,15 +3607,15 @@ var data = [
       "payments",
       "wallet"
     ],
-    "since": "2019-10-17T12:51:39Z",
-    "last": "2026-12-19T03:33:09Z"
+    "since": "2019-10-17",
+    "last": "2026-12-19"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "listr",
     "description": "Listr is the best way to create, manage, and browse Nostr lists.",
-    "infository": "https://github.com/erskingardner/listr",
+    "repository": "https://github.com/erskingardner/listr",
     "website": "https://listr.lol",
     "stars": 48,
     "language": "Svelte",
@@ -3623,15 +3623,15 @@ var data = [
     "issues": 6,
     "license": "MIT",
     "tags": [],
-    "since": "2023-04-03T10:15:02Z",
-    "last": "2026-10-27T09:22:39Z"
+    "since": "2023-04-03",
+    "last": "2026-10-27"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "loquaz",
     "description": "A simple desktop app for encrypted direct messages on Nostr protocol",
-    "infository": "https://github.com/emeceve/loquaz",
+    "repository": "https://github.com/emeceve/loquaz",
     "website": null,
     "stars": 35,
     "language": "Rust",
@@ -3639,15 +3639,15 @@ var data = [
     "issues": 8,
     "license": "MIT",
     "tags": [],
-    "since": "2021-09-23T23:37:11Z",
-    "last": "2022-06-16T20:08:45Z"
+    "since": "2021-09-23",
+    "last": "2022-06-16"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "lumina-rocks-website",
     "description": "Lumina is a nostr client for images!",
-    "infository": "https://github.com/mroxso/lumina-rocks-website",
+    "repository": "https://github.com/mroxso/lumina-rocks-website",
     "website": "https://lumina.rocks",
     "stars": 2,
     "language": "TypeScript",
@@ -3657,15 +3657,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2024-01-19T09:09:04Z",
-    "last": "2024-08-04T12:26:59Z"
+    "since": "2024-01-19",
+    "last": "2024-08-04"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "memberapp.github.io",
     "description": "Member (Peer-To-Peer Public Platform for Uncensorable Discussion)",
-    "infository": "https://github.com/memberapp/memberapp.github.io",
+    "repository": "https://github.com/memberapp/memberapp.github.io",
     "website": "",
     "stars": 50,
     "language": "JavaScript",
@@ -3673,15 +3673,15 @@ var data = [
     "issues": 122,
     "license": "AGPL-3.0",
     "tags": [],
-    "since": "2018-06-07T07:09:29Z",
-    "last": "2024-09-04T09:08:59Z"
+    "since": "2018-06-07",
+    "last": "2024-09-04"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "memestr",
     "description": "Nostr based Meme App",
-    "infository": "https://github.com/AaruBama/memestr",
+    "repository": "https://github.com/AaruBama/memestr",
     "website": null,
     "stars": 7,
     "language": "JavaScript",
@@ -3689,15 +3689,15 @@ var data = [
     "issues": 15,
     "license": "Apache-2.0",
     "tags": [],
-    "since": "2023-08-02T18:13:35Z",
-    "last": "2025-06-16T20:29:44Z"
+    "since": "2023-08-02",
+    "last": "2025-06-16"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "MeShell_Nodejs",
     "description": "Nostr client for research publication",
-    "infository": "https://github.com/BEEBSDONE/MeShell_Nodejs",
+    "repository": "https://github.com/BEEBSDONE/MeShell_Nodejs",
     "website": "https://www.meshell.io",
     "stars": 6,
     "language": "HTML",
@@ -3711,15 +3711,15 @@ var data = [
       "nostr-protocol",
       "twitter"
     ],
-    "since": "2023-02-09T14:53:21Z",
-    "last": "2024-05-27T19:20:33Z"
+    "since": "2023-02-09",
+    "last": "2024-05-27"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "minds",
     "description": "mirror of https://gitlab.com/minds/minds",
-    "infository": "https://github.com/Minds/minds",
+    "repository": "https://github.com/Minds/minds",
     "website": "https://www.minds.com",
     "stars": 730,
     "language": "PHP",
@@ -3748,15 +3748,15 @@ var data = [
       "video",
       "websockets"
     ],
-    "since": "2016-07-29T12:13:17Z",
-    "last": "2024-10-31T15:44:13Z"
+    "since": "2016-07-29",
+    "last": "2024-10-31"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nblog",
     "description": "self-host nostr ghost blog",
-    "infository": "https://github.com/chakany/nblog",
+    "repository": "https://github.com/chakany/nblog",
     "website": "https://hello-nblog.vercel.app",
     "stars": 68,
     "language": "Svelte",
@@ -3768,15 +3768,15 @@ var data = [
       "decentralized",
       "nostr"
     ],
-    "since": "2023-03-19T17:53:27Z",
-    "last": "2023-11-02T16:25:27Z"
+    "since": "2023-03-19",
+    "last": "2023-11-02"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nipy",
     "description": "A post only Python client for Nostr, Activity Pub, and BlueSky (AT)",
-    "infository": "https://github.com/0n4t3/nipy",
+    "repository": "https://github.com/0n4t3/nipy",
     "website": "",
     "stars": 3,
     "language": "Python",
@@ -3784,15 +3784,15 @@ var data = [
     "issues": 0,
     "license": "GPL-3.0",
     "tags": [],
-    "since": "2024-02-16T21:28:48Z",
-    "last": "2024-05-06T01:15:25Z"
+    "since": "2024-02-16",
+    "last": "2024-05-06"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nosbin",
     "description": "nostr pastebin",
-    "infository": "https://github.com/chakany/nosbin",
+    "repository": "https://github.com/chakany/nosbin",
     "website": "https://nosbin.com",
     "stars": 47,
     "language": "Svelte",
@@ -3804,15 +3804,15 @@ var data = [
       "markdown",
       "nostr"
     ],
-    "since": "2023-01-05T22:01:00Z",
-    "last": "2024-02-07T22:19:29Z"
+    "since": "2023-01-05",
+    "last": "2024-02-07"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "Nosky",
     "description": "A native Android client for Nostr",
-    "infository": "https://github.com/KotlinGeekDev/Nosky",
+    "repository": "https://github.com/KotlinGeekDev/Nosky",
     "website": "",
     "stars": 89,
     "language": "Kotlin",
@@ -3825,15 +3825,15 @@ var data = [
       "kotlin",
       "nostr"
     ],
-    "since": "2022-10-07T18:47:51Z",
-    "last": "2024-11-05T20:28:00Z"
+    "since": "2022-10-07",
+    "last": "2024-11-05"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "NostrChat",
     "description": "NostrChat is one of the most decentralized chat apps ever built.",
-    "infository": "https://github.com/NostrChat/NostrChat",
+    "repository": "https://github.com/NostrChat/NostrChat",
     "website": "https://www.nostrchat.io",
     "stars": 164,
     "language": "TypeScript",
@@ -3846,19 +3846,19 @@ var data = [
       "nostr",
       "social-network"
     ],
-    "since": "2023-03-23T07:51:09Z",
-    "last": "2024-05-25T16:34:46Z"
+    "since": "2023-03-23",
+    "last": "2024-05-25"
   },
   {
     "nips": [
-      53,
-      98,
-      57
+      "NIP53",
+      "NIP98",
+      "NIP57"
     ],
     "category": "clients",
     "title": "nests",
     "description": "Nostr Nests is an audio space for chatting, jamming, micro-conferences, live podcast recordings, etc. that's powered by Nostr.",
-    "infository": "https://github.com/nostrnests/nests",
+    "repository": "https://github.com/nostrnests/nests",
     "website": "https://nostrnests.com",
     "stars": 40,
     "language": "TypeScript",
@@ -3869,15 +3869,15 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2023-12-19T22:17:19Z",
-    "last": "2026-11-17T03:04:11Z"
+    "since": "2023-12-19",
+    "last": "2026-11-17"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-chat-widget-react",
     "description": null,
-    "infository": "https://github.com/leesalminen/nostr-chat-widget-react",
+    "repository": "https://github.com/leesalminen/nostr-chat-widget-react",
     "website": "https://leesalminen.com",
     "stars": 13,
     "language": "SCSS",
@@ -3885,15 +3885,15 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-01-14T19:27:15Z",
-    "last": "2023-02-06T15:14:53Z"
+    "since": "2023-01-14",
+    "last": "2023-02-06"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-emitter",
     "description": "An end-to-end group encrypted event emitter, built on the Nostr protocol.",
-    "infository": "https://github.com/cmdruid/nostr-emitter",
+    "repository": "https://github.com/cmdruid/nostr-emitter",
     "website": "https://cmdruid.github.io/nostr-emitter/examples/nostr-chat",
     "stars": 47,
     "language": "JavaScript",
@@ -3910,15 +3910,15 @@ var data = [
       "realtime",
       "websockets"
     ],
-    "since": "2022-08-21T19:50:14Z",
-    "last": "2023-02-05T00:54:51Z"
+    "since": "2022-08-21",
+    "last": "2023-02-05"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostribe",
     "description": "Nostribe: Vibe with your tribe",
-    "infository": "https://github.com/sepehr-safari/nostribe",
+    "repository": "https://github.com/sepehr-safari/nostribe",
     "website": "",
     "stars": 34,
     "language": "TypeScript",
@@ -3935,15 +3935,15 @@ var data = [
       "nostr-client",
       "nostr-protocol"
     ],
-    "since": "2023-03-12T16:16:57Z",
-    "last": "2025-05-06T22:19:40Z"
+    "since": "2023-03-12",
+    "last": "2025-05-06"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-playground",
     "description": "Simple and user-friendly playground for Nostr.",
-    "infository": "https://github.com/sepehr-safari/nostr-playground",
+    "repository": "https://github.com/sepehr-safari/nostr-playground",
     "website": "https://playground.nostr.com",
     "stars": 13,
     "language": "TypeScript",
@@ -3957,37 +3957,37 @@ var data = [
       "nostr",
       "playground"
     ],
-    "since": "2023-09-30T11:16:30Z",
-    "last": "2023-11-25T12:31:22Z"
+    "since": "2023-09-30",
+    "last": "2023-11-25"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      15,
-      16,
-      19,
-      23,
-      25,
-      28,
-      33,
-      50,
-      51,
-      57
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP07",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP12",
+      "NIP13",
+      "NIP15",
+      "NIP16",
+      "NIP19",
+      "NIP23",
+      "NIP25",
+      "NIP28",
+      "NIP33",
+      "NIP50",
+      "NIP51",
+      "NIP57"
     ],
     "category": "clients",
     "title": "Nostrid",
     "description": "Multi-platform Nostr client",
-    "infository": "https://github.com/lapulpeta/Nostrid",
+    "repository": "https://github.com/lapulpeta/Nostrid",
     "website": "https://web.nostrid.app",
     "stars": 88,
     "language": "C#",
@@ -3997,15 +3997,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-01-09T11:56:38Z",
-    "last": "2023-06-22T16:39:59Z"
+    "since": "2023-01-09",
+    "last": "2023-06-22"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostromat",
     "description": null,
-    "infository": "https://github.com/ekimber/nostromat",
+    "repository": "https://github.com/ekimber/nostromat",
     "website": "",
     "stars": 8,
     "language": "CSS",
@@ -4015,57 +4015,57 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-01-25T19:08:29Z",
-    "last": "2023-02-02T04:36:56Z"
+    "since": "2023-01-25",
+    "last": "2023-02-02"
   },
   {
     "nips": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      7,
-      8,
-      9,
-      10,
-      11,
-      14,
-      18,
-      19,
-      21,
-      23,
-      25,
-      27,
-      29,
-      30,
-      35,
-      36,
-      42,
-      44,
-      46,
-      47,
-      50,
-      51,
-      55,
-      57,
-      58,
-      59,
-      65,
-      69,
-      71,
-      72,
-      75,
-      92,
-      94,
-      95,
-      96,
-      98
+      "NIP01",
+      "NIP02",
+      "NIP03",
+      "NIP04",
+      "NIP05",
+      "NIP07",
+      "NIP08",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP14",
+      "NIP18",
+      "NIP19",
+      "NIP21",
+      "NIP23",
+      "NIP25",
+      "NIP27",
+      "NIP29",
+      "NIP30",
+      "NIP35",
+      "NIP36",
+      "NIP42",
+      "NIP44",
+      "NIP46",
+      "NIP47",
+      "NIP50",
+      "NIP51",
+      "NIP55",
+      "NIP57",
+      "NIP58",
+      "NIP59",
+      "NIP65",
+      "NIP69",
+      "NIP71",
+      "NIP72",
+      "NIP75",
+      "NIP92",
+      "NIP94",
+      "NIP95",
+      "NIP96",
+      "NIP98"
     ],
     "category": "clients",
     "title": "nostrmo",
     "description": "A flutter nostr client for Android, IOS, MacOS, Windows, Web and Linux.",
-    "infository": "https://github.com/haorendashu/nostrmo",
+    "repository": "https://github.com/haorendashu/nostrmo",
     "website": "",
     "stars": 123,
     "language": "Dart",
@@ -4077,15 +4077,15 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2023-03-07T04:30:59Z",
-    "last": "2026-05-27T06:18:25Z"
+    "since": "2023-03-07",
+    "last": "2026-05-27"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "linktr-nostr",
     "description": "A Nostr-based application to create, manage and discover link lists, show notes and other stuff.",
-    "infository": "https://github.com/gzuuus/linktr-nostr",
+    "repository": "https://github.com/gzuuus/linktr-nostr",
     "website": "https://nostree.me",
     "stars": 56,
     "language": "Svelte",
@@ -4098,15 +4098,15 @@ var data = [
       "nostr-protocol",
       "svelte"
     ],
-    "since": "2023-07-11T15:40:28Z",
-    "last": "2026-11-02T10:44:25Z"
+    "since": "2023-07-11",
+    "last": "2026-11-02"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostrtime",
     "description": "A calendar app built on nostr",
-    "infository": "https://github.com/coracle-social/nostrtime",
+    "repository": "https://github.com/coracle-social/nostrtime",
     "website": null,
     "stars": 9,
     "language": "Svelte",
@@ -4114,17 +4114,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-07-19T16:42:42Z",
-    "last": "2023-09-13T23:23:58Z"
+    "since": "2023-07-19",
+    "last": "2023-09-13"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "clients",
     "title": "nostrtium",
     "description": "Post to Nostr from WordPress.",
-    "infository": "https://github.com/pjv/nostrtium",
+    "repository": "https://github.com/pjv/nostrtium",
     "website": "",
     "stars": 21,
     "language": "PHP",
@@ -4134,15 +4134,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-03-31T13:17:32Z",
-    "last": "2023-10-20T11:08:52Z"
+    "since": "2023-03-31",
+    "last": "2023-10-20"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-relay-tray",
     "description": "A nostr relay for desktop, available on macOS, Windows, and Linux.",
-    "infository": "https://github.com/CodyTseng/nostr-relay-tray",
+    "repository": "https://github.com/CodyTseng/nostr-relay-tray",
     "website": "",
     "stars": 111,
     "language": "TypeScript",
@@ -4155,35 +4155,35 @@ var data = [
       "relay",
       "sqlite3"
     ],
-    "since": "2024-01-27T07:47:07Z",
-    "last": "2026-08-30T07:58:41Z"
+    "since": "2024-01-27",
+    "last": "2026-08-30"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "clients",
     "title": "nostter",
     "description": "Nostr client for web.",
-    "infository": "https://github.com/SnowCait/nostter",
+    "repository": "https://github.com/SnowCait/nostter",
     "website": "https://nostter.app",
     "stars": 187,
     "language": "TypeScript",
     "forks": 33,
-    "issues": 110,
+    "issues": 109,
     "license": "AGPL-3.0",
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-23T04:33:17Z",
-    "last": "2026-12-26T13:55:44Z"
+    "since": "2023-02-23",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostur-ios-public",
     "description": "A nostr client for iOS",
-    "infository": "https://github.com/nostur-com/nostur-ios-public",
+    "repository": "https://github.com/nostur-com/nostur-ios-public",
     "website": "https://nostur.com",
     "stars": 102,
     "language": "Swift",
@@ -4191,20 +4191,20 @@ var data = [
     "issues": 32,
     "license": "GPL-3.0",
     "tags": [],
-    "since": "2023-07-13T16:46:53Z",
-    "last": "2026-12-24T12:33:25Z"
+    "since": "2023-07-13",
+    "last": "2026-12-24"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostui",
     "description": "A TUI client for Nostr",
-    "infository": "https://github.com/akiomik/nostui",
+    "repository": "https://github.com/akiomik/nostui",
     "website": "",
     "stars": 72,
     "language": "Rust",
     "forks": 7,
-    "issues": 31,
+    "issues": 33,
     "license": "MIT",
     "tags": [
       "nostr",
@@ -4212,15 +4212,15 @@ var data = [
       "social-media-app",
       "tui"
     ],
-    "since": "2023-12-30T00:53:04Z",
-    "last": "2026-12-21T07:13:09Z"
+    "since": "2023-12-30",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "notebin",
     "description": "✂️ Decentralized code snippets w/ ⚡ lightning tips",
-    "infository": "https://github.com/nodetec/notebin",
+    "repository": "https://github.com/nodetec/notebin",
     "website": "https://notebin.io",
     "stars": 58,
     "language": "TypeScript",
@@ -4235,19 +4235,19 @@ var data = [
       "relay",
       "tailwindcss"
     ],
-    "since": "2023-01-11T23:50:55Z",
-    "last": "2025-12-14T18:13:16Z"
+    "since": "2023-01-11",
+    "last": "2025-12-14"
   },
   {
     "nips": [
-      7,
-      46,
-      19
+      "NIP07",
+      "NIP46",
+      "NIP19"
     ],
     "category": "clients",
     "title": "nuxstr",
     "description": "Starter template for building a Nostr client with the Nuxt Vue framework and Nostr Dev Kit",
-    "infository": "https://github.com/nostrver-se/nuxstr",
+    "repository": "https://github.com/nostrver-se/nuxstr",
     "website": "https://nuxstr.nostrver.se",
     "stars": 20,
     "language": "Vue",
@@ -4264,15 +4264,15 @@ var data = [
       "starter-kit",
       "vue"
     ],
-    "since": "2023-11-07T14:56:40Z",
-    "last": "2026-12-04T12:38:40Z"
+    "since": "2023-11-07",
+    "last": "2026-12-04"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "OstrichGram",
     "description": "Chat Software for Nostr",
-    "infository": "https://github.com/OstrichGram/OstrichGram",
+    "repository": "https://github.com/OstrichGram/OstrichGram",
     "website": null,
     "stars": 29,
     "language": "Dart",
@@ -4280,15 +4280,15 @@ var data = [
     "issues": 6,
     "license": "NOASSERTION",
     "tags": [],
-    "since": "2023-05-01T03:24:07Z",
-    "last": "2025-09-09T21:05:50Z"
+    "since": "2023-05-01",
+    "last": "2025-09-09"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "pinstr",
     "description": "Decentralized, free, and open-source social network built on top of the Nostr Protocol for curating and sharing interests with the world.",
-    "infository": "https://github.com/sepehr-safari/pinstr",
+    "repository": "https://github.com/sepehr-safari/pinstr",
     "website": "",
     "stars": 72,
     "language": "TypeScript",
@@ -4301,15 +4301,15 @@ var data = [
       "decentralized",
       "nostr"
     ],
-    "since": "2023-05-03T20:32:09Z",
-    "last": "2024-06-21T12:11:53Z"
+    "since": "2023-05-03",
+    "last": "2024-06-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "postr-for-nostr",
     "description": "Share your WordPress Posts to Nostr with Nostr Postr 🫂",
-    "infository": "https://github.com/joel-st/postr-for-nostr",
+    "repository": "https://github.com/joel-st/postr-for-nostr",
     "website": null,
     "stars": 5,
     "language": "JavaScript",
@@ -4317,23 +4317,23 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-07-10T08:43:53Z",
-    "last": "2026-01-12T13:30:15Z"
+    "since": "2023-07-10",
+    "last": "2026-01-12"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      18,
-      25,
-      32,
-      33
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP18",
+      "NIP25",
+      "NIP32",
+      "NIP33"
     ],
     "category": "clients",
     "title": "pretty-good",
     "description": "a nostr desktop client for mac, windows and linux, motivated by the desire to build a decentralized web of trust",
-    "infository": "https://github.com/wds4/pretty-good",
+    "repository": "https://github.com/wds4/pretty-good",
     "website": "",
     "stars": 28,
     "language": "TypeScript",
@@ -4347,15 +4347,15 @@ var data = [
       "reputation-system",
       "web-of-trust"
     ],
-    "since": "2023-01-25T00:19:45Z",
-    "last": "2024-01-29T23:28:30Z"
+    "since": "2023-01-25",
+    "last": "2024-01-29"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "pollstr",
     "description": "A Poll Website for Nostr",
-    "infository": "https://github.com/mroxso/pollstr",
+    "repository": "https://github.com/mroxso/pollstr",
     "website": "https://pollstr.online",
     "stars": 3,
     "language": "HTML",
@@ -4366,15 +4366,15 @@ var data = [
       "nostr",
       "web"
     ],
-    "since": "2023-05-02T06:07:40Z",
-    "last": "2023-06-16T20:30:16Z"
+    "since": "2023-05-02",
+    "last": "2023-06-16"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "rabbit",
     "description": "🐰 A nostr client like TweetDeck",
-    "infository": "https://github.com/syusui-s/rabbit",
+    "repository": "https://github.com/syusui-s/rabbit",
     "website": "https://rabbit.syusui.net",
     "stars": 89,
     "language": "TypeScript",
@@ -4384,17 +4384,17 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-25T18:05:45Z",
-    "last": "2026-11-29T12:02:17Z"
+    "since": "2023-02-25",
+    "last": "2026-11-29"
   },
   {
     "nips": [
-      5
+      "NIP05"
     ],
     "category": "clients",
     "title": "scalastr",
     "description": "A barebones implementation of nostr in scala",
-    "infository": "https://github.com/benthecarman/scalastr",
+    "repository": "https://github.com/benthecarman/scalastr",
     "website": "",
     "stars": 14,
     "language": "Scala",
@@ -4405,15 +4405,15 @@ var data = [
       "nostr",
       "scala"
     ],
-    "since": "2022-08-28T22:39:58Z",
-    "last": "2026-08-22T08:05:01Z"
+    "since": "2022-08-28",
+    "last": "2026-08-22"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "second.exchange",
     "description": "This is the social media platform owned by users and governed by users",
-    "infository": "https://github.com/Cynsar-Foundation/second.exchange",
+    "repository": "https://github.com/Cynsar-Foundation/second.exchange",
     "website": "http://2nd.exchange",
     "stars": 16,
     "language": "TypeScript",
@@ -4424,15 +4424,15 @@ var data = [
       "nostr",
       "nostr-protocol"
     ],
-    "since": "2021-11-29T06:29:27Z",
-    "last": "2024-04-01T13:48:57Z"
+    "since": "2021-11-29",
+    "last": "2024-04-01"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "shipyard",
     "description": "A simple client to work with Shipyard DVM",
-    "infository": "https://github.com/dextryz/shipyard",
+    "repository": "https://github.com/dextryz/shipyard",
     "website": "",
     "stars": 2,
     "language": "Go",
@@ -4444,15 +4444,15 @@ var data = [
       "dvm",
       "nostr"
     ],
-    "since": "2024-02-08T13:19:29Z",
-    "last": "2024-02-08T15:13:55Z"
+    "since": "2024-02-08",
+    "last": "2024-02-08"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "wallet2",
     "description": "Connect to Lightning Nodes via NOSTR",
-    "infository": "https://github.com/shocknet/wallet2",
+    "repository": "https://github.com/shocknet/wallet2",
     "website": "https://shockwallet.app",
     "stars": 47,
     "language": "TypeScript",
@@ -4465,15 +4465,15 @@ var data = [
       "nostr",
       "wallet"
     ],
-    "since": "2022-11-17T14:46:44Z",
-    "last": "2026-12-20T16:44:18Z"
+    "since": "2022-11-17",
+    "last": "2026-12-20"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "mindmachine",
     "description": "A \"Layer 2\" replicated state machine built with Bitcoin and Nostr, used to track the state of Stackerstan",
-    "infository": "https://github.com/Stackerstan/mindmachine",
+    "repository": "https://github.com/Stackerstan/mindmachine",
     "website": "https://stackerstan.org",
     "stars": 12,
     "language": "Go",
@@ -4481,18 +4481,18 @@ var data = [
     "issues": 3,
     "license": "MPL-2.0",
     "tags": [],
-    "since": "2022-12-16T06:12:02Z",
-    "last": "2023-03-08T20:20:46Z"
+    "since": "2022-12-16",
+    "last": "2023-03-08"
   },
   {
     "nips": [
-      1,
-      2
+      "NIP01",
+      "NIP02"
     ],
     "category": "clients",
     "title": "tamga",
     "description": "An offline first nostr contact & profile manager for iOS!",
-    "infository": "https://github.com/erdaltoprak/tamga",
+    "repository": "https://github.com/erdaltoprak/tamga",
     "website": "https://tamga.pages.dev",
     "stars": 25,
     "language": "Swift",
@@ -4503,15 +4503,15 @@ var data = [
       "nostr",
       "swiftui"
     ],
-    "since": "2023-01-22T21:10:20Z",
-    "last": "2023-03-10T21:19:27Z"
+    "since": "2023-01-22",
+    "last": "2023-03-10"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "ublog",
     "description": "A minimalist blog on nostr that allows anyone to easily create their own personal micro-blog.",
-    "infository": "https://github.com/nodetec/ublog",
+    "repository": "https://github.com/nodetec/ublog",
     "website": "https://u-blog.vercel.app",
     "stars": 33,
     "language": "TypeScript",
@@ -4522,15 +4522,15 @@ var data = [
       "blog",
       "nostr"
     ],
-    "since": "2023-02-26T00:26:27Z",
-    "last": "2024-03-10T14:56:17Z"
+    "since": "2023-02-26",
+    "last": "2024-03-10"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "votestr",
     "description": "Vote in polls using nostr and blind signatures",
-    "infository": "https://github.com/vilm3r/votestr",
+    "repository": "https://github.com/vilm3r/votestr",
     "website": "",
     "stars": 8,
     "language": "TypeScript",
@@ -4545,15 +4545,15 @@ var data = [
       "prisma",
       "self-hosted"
     ],
-    "since": "2023-02-02T20:26:54Z",
-    "last": "2023-03-11T05:07:35Z"
+    "since": "2023-02-02",
+    "last": "2023-03-11"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "wikinostr",
     "description": "A \"wikipedia\" client for nostr",
-    "infository": "https://github.com/github-tijlxyz/wikinostr",
+    "repository": "https://github.com/github-tijlxyz/wikinostr",
     "website": "https://wikinostr.tijl.xyz",
     "stars": 14,
     "language": "Svelte",
@@ -4561,15 +4561,15 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-08-31T21:34:30Z",
-    "last": "2023-09-25T14:12:46Z"
+    "since": "2023-08-31",
+    "last": "2023-09-25"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "wikistr",
     "description": "A \"wikipedia\" client for nostr",
-    "infository": "https://github.com/fiatjaf/wikistr",
+    "repository": "https://github.com/fiatjaf/wikistr",
     "website": "https://wikistr.com/",
     "stars": 17,
     "language": "Svelte",
@@ -4577,15 +4577,15 @@ var data = [
     "issues": 1,
     "license": "",
     "tags": [],
-    "since": "2023-09-01T15:24:19Z",
-    "last": "2025-05-01T15:45:06Z"
+    "since": "2023-09-01",
+    "last": "2025-05-01"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "written",
     "description": "Blog application using nostr.",
-    "infository": "https://github.com/silencesoft/written",
+    "repository": "https://github.com/silencesoft/written",
     "website": "https://written-weld.vercel.app",
     "stars": 18,
     "language": "TypeScript",
@@ -4597,46 +4597,46 @@ var data = [
       "nostr",
       "reactjs"
     ],
-    "since": "2023-03-08T18:38:05Z",
-    "last": "2023-07-05T04:33:59Z"
+    "since": "2023-03-08",
+    "last": "2023-07-05"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      5,
-      9,
-      10,
-      13,
-      17,
-      18,
-      19,
-      21,
-      23,
-      25,
-      27,
-      28,
-      29,
-      30,
-      33,
-      40,
-      42,
-      44,
-      47,
-      51,
-      57,
-      58,
-      59,
-      65,
-      78,
-      96,
-      98
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP05",
+      "NIP09",
+      "NIP10",
+      "NIP13",
+      "NIP17",
+      "NIP18",
+      "NIP19",
+      "NIP21",
+      "NIP23",
+      "NIP25",
+      "NIP27",
+      "NIP28",
+      "NIP29",
+      "NIP30",
+      "NIP33",
+      "NIP40",
+      "NIP42",
+      "NIP44",
+      "NIP47",
+      "NIP51",
+      "NIP57",
+      "NIP58",
+      "NIP59",
+      "NIP65",
+      "NIP78",
+      "NIP96",
+      "NIP98"
     ],
     "category": "clients",
     "title": "0xchat-core",
     "description": "0xchat-core, built on Nostr",
-    "infository": "https://github.com/0xchat-app/0xchat-core",
+    "repository": "https://github.com/0xchat-app/0xchat-core",
     "website": "",
     "stars": 62,
     "language": "Dart",
@@ -4644,18 +4644,18 @@ var data = [
     "issues": 11,
     "license": "LGPL-3.0",
     "tags": [],
-    "since": "2023-04-10T03:17:49Z",
-    "last": "2026-12-02T03:44:22Z"
+    "since": "2023-04-10",
+    "last": "2026-12-02"
   },
   {
     "nips": [
-      29,
-      88
+      "NIP29",
+      "NIP88"
     ],
     "category": "clients",
     "title": "highlighter",
     "description": "Highlighter.com repo",
-    "infository": "https://github.com/pablof7z/highlighter",
+    "repository": "https://github.com/pablof7z/highlighter",
     "website": "https://highlighter.com",
     "stars": 16,
     "language": "Svelte",
@@ -4667,15 +4667,15 @@ var data = [
       "nip-88",
       "nostr"
     ],
-    "since": "2024-04-05T08:46:07Z",
-    "last": "2025-08-06T09:07:57Z"
+    "since": "2024-04-05",
+    "last": "2025-08-06"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "habla.news",
     "description": null,
-    "infository": "https://github.com/verbiricha/habla.news",
+    "repository": "https://github.com/verbiricha/habla.news",
     "website": "",
     "stars": 62,
     "language": "TypeScript",
@@ -4686,15 +4686,15 @@ var data = [
       "blogging",
       "nostr"
     ],
-    "since": "2023-04-26T16:23:27Z",
-    "last": "2025-07-17T18:39:05Z"
+    "since": "2023-04-26",
+    "last": "2025-07-17"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "swarmstr.com",
     "description": "Swarmstr is a free and open source q&a nostr client",
-    "infository": "https://github.com/ptrio42/swarmstr.com",
+    "repository": "https://github.com/ptrio42/swarmstr.com",
     "website": "https://swarmstr.com",
     "stars": 14,
     "language": "TypeScript",
@@ -4702,15 +4702,15 @@ var data = [
     "issues": 10,
     "license": "MIT",
     "tags": [],
-    "since": "2023-08-11T11:38:22Z",
-    "last": "2024-08-28T01:28:00Z"
+    "since": "2023-08-11",
+    "last": "2024-08-28"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "zephyr",
     "description": "A calming place to read nostr",
-    "infository": "https://github.com/coracle-social/zephyr",
+    "repository": "https://github.com/coracle-social/zephyr",
     "website": "https://zephyr.coracle.social",
     "stars": 4,
     "language": "Svelte",
@@ -4720,33 +4720,33 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-09-21T17:32:51Z",
-    "last": "2023-10-09T16:56:06Z"
+    "since": "2023-09-21",
+    "last": "2023-10-09"
   },
   {
     "nips": [
-      1,
-      2,
-      6,
-      9,
-      10,
-      11,
-      14,
-      18,
-      19,
-      24,
-      25,
-      27,
-      34,
-      42,
-      51,
-      55,
-      65
+      "NIP01",
+      "NIP02",
+      "NIP06",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP14",
+      "NIP18",
+      "NIP19",
+      "NIP24",
+      "NIP25",
+      "NIP27",
+      "NIP34",
+      "NIP42",
+      "NIP51",
+      "NIP55",
+      "NIP65"
     ],
     "category": "clients",
     "title": "voyage",
     "description": "Lightweight nostr client for Android",
-    "infository": "https://github.com/dluvian/voyage",
+    "repository": "https://github.com/dluvian/voyage",
     "website": "",
     "stars": 61,
     "language": "Kotlin",
@@ -4758,33 +4758,33 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2024-03-03T03:02:51Z",
-    "last": "2025-09-21T02:37:34Z"
+    "since": "2024-03-03",
+    "last": "2025-09-21"
   },
   {
     "nips": [
-      2,
-      4,
-      7,
-      9,
-      19,
-      24,
-      31,
-      60,
-      65,
-      89,
-      98,
-      99
+      "NIP02",
+      "NIP04",
+      "NIP07",
+      "NIP09",
+      "NIP19",
+      "NIP24",
+      "NIP31",
+      "NIP60",
+      "NIP65",
+      "NIP89",
+      "NIP98",
+      "NIP99"
     ],
     "category": "clients",
     "title": "shopstr",
     "description": "A global, permissionless Nostr marketplace for Bitcoin commerce",
-    "infository": "https://github.com/shopstr-eng/shopstr",
+    "repository": "https://github.com/shopstr-eng/shopstr",
     "website": "https://shopstr.market",
     "stars": 109,
     "language": "TypeScript",
-    "forks": 109,
-    "issues": 107,
+    "forks": 110,
+    "issues": 98,
     "license": "GPL-3.0",
     "tags": [
       "bitcoin",
@@ -4793,15 +4793,15 @@ var data = [
       "marketplace",
       "nostr"
     ],
-    "since": "2023-04-15T05:36:53Z",
-    "last": "2026-12-26T12:55:37Z"
+    "since": "2023-04-15",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "anonroom",
     "description": "Anonymous chat room inside Nostr",
-    "infository": "https://github.com/vinliao/anonroom",
+    "repository": "https://github.com/vinliao/anonroom",
     "website": null,
     "stars": 7,
     "language": "CSS",
@@ -4809,15 +4809,15 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2022-02-19T19:25:03Z",
-    "last": "2022-03-05T16:37:41Z"
+    "since": "2022-02-19",
+    "last": "2022-03-05"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "blastr",
     "description": "A nostr cloudflare workers proxy relay that publishes to all known relays",
-    "infository": "https://github.com/MutinyWallet/blastr",
+    "repository": "https://github.com/MutinyWallet/blastr",
     "website": "wss://nostr.mutinywallet.com",
     "stars": 156,
     "language": "Rust",
@@ -4832,17 +4832,17 @@ var data = [
       "rust",
       "wasm"
     ],
-    "since": "2023-02-18T01:26:09Z",
-    "last": "2024-01-26T00:09:56Z"
+    "since": "2023-02-18",
+    "last": "2024-01-26"
   },
   {
     "nips": [
-      23
+      "NIP23"
     ],
     "category": "tools",
     "title": "blogsync",
     "description": "Sync long-form Nostr notes to a local folder.",
-    "infository": "https://github.com/canostrical/blogsync",
+    "repository": "https://github.com/canostrical/blogsync",
     "website": "",
     "stars": 18,
     "language": "Go",
@@ -4852,15 +4852,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-26T07:59:28Z",
-    "last": "2023-03-10T17:36:47Z"
+    "since": "2023-02-26",
+    "last": "2023-03-10"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "cafe-society.news",
     "description": "machine learning model training tool",
-    "infository": "https://github.com/colealbon/cafe-society.news",
+    "repository": "https://github.com/colealbon/cafe-society.news",
     "website": "https://cafe-society.news",
     "stars": 2,
     "language": "TypeScript",
@@ -4872,15 +4872,15 @@ var data = [
       "nostr",
       "rss-reader"
     ],
-    "since": "2023-08-15T00:27:27Z",
-    "last": "2024-09-05T00:50:24Z"
+    "since": "2023-08-15",
+    "last": "2024-09-05"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "cloudseeder",
     "description": "One-click install internet appliances that operate on your terms. Transform your home computer into a sovereign and secure cloud.",
-    "infository": "https://github.com/ipv6rslimited/cloudseeder",
+    "repository": "https://github.com/ipv6rslimited/cloudseeder",
     "website": "https://ipv6.rs/cloudseeder",
     "stars": 200,
     "language": "Shell",
@@ -4892,15 +4892,15 @@ var data = [
       "selfhosting",
       "wizard"
     ],
-    "since": "2024-04-27T15:45:12Z",
-    "last": "2025-06-10T03:25:37Z"
+    "since": "2024-04-27",
+    "last": "2025-06-10"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "contact_cloud",
     "description": null,
-    "infository": "https://github.com/canostrical/contact_cloud",
+    "repository": "https://github.com/canostrical/contact_cloud",
     "website": null,
     "stars": 6,
     "language": "JavaScript",
@@ -4908,20 +4908,20 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-07-27T14:11:41Z",
-    "last": "2023-11-08T21:52:10Z"
+    "since": "2023-07-27",
+    "last": "2023-11-08"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "granary",
     "description": "💬 The social web translator",
-    "infository": "https://github.com/snarfed/granary",
+    "repository": "https://github.com/snarfed/granary",
     "website": "https://granary.io",
     "stars": 521,
     "language": "Python",
     "forks": 65,
-    "issues": 39,
+    "issues": 37,
     "license": "CC0-1.0",
     "tags": [
       "activitypub",
@@ -4941,17 +4941,17 @@ var data = [
       "rest-api",
       "rss"
     ],
-    "since": "2012-02-27T05:30:53Z",
-    "last": "2026-12-26T05:21:08Z"
+    "since": "2012-02-27",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      17
+      "NIP17"
     ],
     "category": "tools",
     "title": "git-nostr",
     "description": null,
-    "infository": "https://github.com/colealbon/git-nostr",
+    "repository": "https://github.com/colealbon/git-nostr",
     "website": "",
     "stars": 33,
     "language": "Shell",
@@ -4961,17 +4961,17 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-01T14:21:40Z",
-    "last": "2023-10-10T18:10:45Z"
+    "since": "2023-02-01",
+    "last": "2023-10-10"
   },
   {
     "nips": [
-      5
+      "NIP05"
     ],
     "category": "tools",
     "title": "hexynip5",
     "description": "A helper for converting nostr npub's to their hex format for NIP-05 verification.",
-    "infository": "https://github.com/bennyhodl/hexynip5",
+    "repository": "https://github.com/bennyhodl/hexynip5",
     "website": null,
     "stars": 4,
     "language": "JavaScript",
@@ -4979,15 +4979,15 @@ var data = [
     "issues": 1,
     "license": "",
     "tags": [],
-    "since": "2023-02-10T16:53:07Z",
-    "last": "2023-02-10T16:53:16Z"
+    "since": "2023-02-10",
+    "last": "2023-02-10"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "homebrew-nostr",
     "description": "Homebrew tap for nostr",
-    "infository": "https://github.com/nostorg/homebrew-nostr",
+    "repository": "https://github.com/nostorg/homebrew-nostr",
     "website": "https://brew.sh",
     "stars": 12,
     "language": "Ruby",
@@ -4998,15 +4998,15 @@ var data = [
       "homebrew-tap",
       "nostr"
     ],
-    "since": "2023-02-16T22:06:06Z",
-    "last": "2026-11-05T21:14:32Z"
+    "since": "2023-02-16",
+    "last": "2026-11-05"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "http-nostr-publisher",
     "description": "A Cloudflare worker to publish Nostr events to relays through a non-blocking HTTP interface",
-    "infository": "https://github.com/getAlby/http-nostr-publisher",
+    "repository": "https://github.com/getAlby/http-nostr-publisher",
     "website": "",
     "stars": 18,
     "language": "JavaScript",
@@ -5020,15 +5020,15 @@ var data = [
       "nostr",
       "nostr-protocol"
     ],
-    "since": "2023-02-21T10:45:20Z",
-    "last": "2023-05-16T08:13:10Z"
+    "since": "2023-02-21",
+    "last": "2023-05-16"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "knob",
     "description": "command line tool to post text files to nostr",
-    "infository": "https://github.com/plantimals/knob",
+    "repository": "https://github.com/plantimals/knob",
     "website": "",
     "stars": 4,
     "language": "Go",
@@ -5038,18 +5038,18 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-08-03T03:56:19Z",
-    "last": "2023-07-31T17:02:54Z"
+    "since": "2022-08-03",
+    "last": "2023-07-31"
   },
   {
     "nips": [
-      26,
-      46
+      "NIP26",
+      "NIP46"
     ],
     "category": "tools",
     "title": "keystr-rs",
     "description": "Nostr Keystore",
-    "infository": "https://github.com/keystr/keystr-rs",
+    "repository": "https://github.com/keystr/keystr-rs",
     "website": "",
     "stars": 44,
     "language": "Rust",
@@ -5062,18 +5062,18 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2023-02-08T10:40:28Z",
-    "last": "2023-06-15T20:49:22Z"
+    "since": "2023-02-08",
+    "last": "2023-06-15"
   },
   {
     "nips": [
-      6,
-      19
+      "NIP06",
+      "NIP19"
     ],
     "category": "tools",
     "title": "lnpass-web",
     "description": "A key manager for Lightning and nostr ⚡ https://lnpass.github.io",
-    "infository": "https://github.com/lnpass/lnpass-web",
+    "repository": "https://github.com/lnpass/lnpass-web",
     "website": "https://lnpass.github.io",
     "stars": 7,
     "language": "TypeScript",
@@ -5085,15 +5085,15 @@ var data = [
       "lnurl-auth",
       "nostr"
     ],
-    "since": "2022-12-04T18:08:06Z",
-    "last": "2025-03-29T17:47:53Z"
+    "since": "2022-12-04",
+    "last": "2025-03-29"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-profile-manager",
     "description": "Lightweight typescript micro app for basic nostr profile management",
-    "infository": "https://github.com/DanConwayDev/nostr-profile-manager",
+    "repository": "https://github.com/DanConwayDev/nostr-profile-manager",
     "website": null,
     "stars": 45,
     "language": "TypeScript",
@@ -5101,15 +5101,15 @@ var data = [
     "issues": 4,
     "license": "MIT",
     "tags": [],
-    "since": "2023-03-06T15:32:48Z",
-    "last": "2025-08-27T03:03:55Z"
+    "since": "2023-03-06",
+    "last": "2025-08-27"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nashboard",
     "description": "A Nostr network dashboard",
-    "infository": "https://github.com/vinliao/nashboard",
+    "repository": "https://github.com/vinliao/nashboard",
     "website": "https://nashboard.space",
     "stars": 44,
     "language": "Svelte",
@@ -5119,15 +5119,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-08-05T06:34:03Z",
-    "last": "2023-08-14T01:50:51Z"
+    "since": "2022-08-05",
+    "last": "2023-08-14"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "ndxstr-nodejs",
     "description": "Nostr indexing node proof-of-concept in NodeJS",
-    "infository": "https://github.com/OpenAgentsInc/ndxstr-nodejs",
+    "repository": "https://github.com/OpenAgentsInc/ndxstr-nodejs",
     "website": "",
     "stars": 23,
     "language": "JavaScript",
@@ -5139,25 +5139,25 @@ var data = [
       "nodejs",
       "nostr"
     ],
-    "since": "2022-09-03T16:48:56Z",
-    "last": "2023-01-29T16:41:01Z"
+    "since": "2022-09-03",
+    "last": "2023-01-29"
   },
   {
     "nips": [
-      1,
-      18,
-      94,
-      53,
-      23,
-      54,
-      52,
-      19,
-      5
+      "NIP01",
+      "NIP18",
+      "NIP94",
+      "NIP53",
+      "NIP23",
+      "NIP54",
+      "NIP52",
+      "NIP19",
+      "NIP05"
     ],
     "category": "tools",
     "title": "njump",
     "description": "a Nostr-to-web HTML and OpenGraph gateway",
-    "infository": "https://github.com/fiatjaf/njump",
+    "repository": "https://github.com/fiatjaf/njump",
     "website": "https://njump.me",
     "stars": 168,
     "language": "Go",
@@ -5165,15 +5165,15 @@ var data = [
     "issues": 41,
     "license": "MIT",
     "tags": [],
-    "since": "2023-05-26T23:35:22Z",
-    "last": "2026-12-24T13:45:31Z"
+    "since": "2023-05-26",
+    "last": "2026-12-24"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nipf",
     "description": "NOSTR facilities downloader",
-    "infository": "https://github.com/ionextdebug/nipf",
+    "repository": "https://github.com/ionextdebug/nipf",
     "website": null,
     "stars": 2,
     "language": "Python",
@@ -5181,17 +5181,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-12-31T12:08:39Z",
-    "last": "2023-12-31T12:22:35Z"
+    "since": "2023-12-31",
+    "last": "2023-12-31"
   },
   {
     "nips": [
-      6
+      "NIP06"
     ],
     "category": "tools",
     "title": "nip06-cli",
     "description": "NodeJS CLI to generate or restore Nostr NIP-06",
-    "infository": "https://github.com/jaonoctus/nip06-cli",
+    "repository": "https://github.com/jaonoctus/nip06-cli",
     "website": "https://www.npmjs.com/package/nip06-cli",
     "stars": 20,
     "language": "JavaScript",
@@ -5207,17 +5207,17 @@ var data = [
       "nip06",
       "nostr"
     ],
-    "since": "2023-01-17T08:07:24Z",
-    "last": "2024-05-12T02:32:13Z"
+    "since": "2023-01-17",
+    "last": "2024-05-12"
   },
   {
     "nips": [
-      6
+      "NIP06"
     ],
     "category": "tools",
     "title": "nip06-web",
     "description": null,
-    "infository": "https://github.com/jaonoctus/nip06-web",
+    "repository": "https://github.com/jaonoctus/nip06-web",
     "website": "https://nip06.jaonoctus.dev",
     "stars": 14,
     "language": "Vue",
@@ -5232,18 +5232,18 @@ var data = [
       "nip06",
       "nostr"
     ],
-    "since": "2023-01-17T08:07:39Z",
-    "last": "2026-12-17T06:55:20Z"
+    "since": "2023-01-17",
+    "last": "2026-12-17"
   },
   {
     "nips": [
-      6,
-      46
+      "NIP06",
+      "NIP46"
     ],
     "category": "tools",
     "title": "nkcli",
     "description": "A Nostr cli key manager, support serve NIP-46",
-    "infository": "https://github.com/mdzz-club/nkcli",
+    "repository": "https://github.com/mdzz-club/nkcli",
     "website": "",
     "stars": 7,
     "language": "Go",
@@ -5260,15 +5260,15 @@ var data = [
       "nostr",
       "nostrconnect"
     ],
-    "since": "2023-03-15T13:37:30Z",
-    "last": "2023-04-11T08:00:09Z"
+    "since": "2023-03-15",
+    "last": "2023-04-11"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nosdump",
     "description": "A command line tool which dumps events stored in Nostr relays",
-    "infository": "https://github.com/jiftechnify/nosdump",
+    "repository": "https://github.com/jiftechnify/nosdump",
     "website": "",
     "stars": 21,
     "language": "TypeScript",
@@ -5279,15 +5279,15 @@ var data = [
       "cli",
       "nostr"
     ],
-    "since": "2023-07-19T14:06:16Z",
-    "last": "2026-12-13T00:59:29Z"
+    "since": "2023-07-19",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrame",
     "description": "Nostrame - Nostr Signer & Account Management Extension",
-    "infository": "https://github.com/getnostrame/nostrame",
+    "repository": "https://github.com/getnostrame/nostrame",
     "website": "https://chromewebstore.google.com/detail/nostrame/phfdiknibomfgpefcicfckkklimoniej",
     "stars": 18,
     "language": "JavaScript",
@@ -5295,15 +5295,15 @@ var data = [
     "issues": 9,
     "license": "Unlicense",
     "tags": [],
-    "since": "2024-04-25T16:25:36Z",
-    "last": "2026-06-02T22:57:21Z"
+    "since": "2024-04-25",
+    "last": "2026-06-02"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "NostrAirTracker",
     "description": "Aka elonjet | The application allows users to monitor the position, speed, and altitude of  specified aircraft, then determine his status and publish accordingly to the Nostr Network.",
-    "infository": "https://github.com/gourcetools/NostrAirTracker",
+    "repository": "https://github.com/gourcetools/NostrAirTracker",
     "website": "https://nostr.band/npub1qqqqpza762tx3vjrxt7f94eyxej6z4h5yx4hlvy0mnq7r085hsfqtfyr5n",
     "stars": 19,
     "language": "JavaScript",
@@ -5324,15 +5324,15 @@ var data = [
       "plane",
       "takeoff"
     ],
-    "since": "2023-03-16T15:35:20Z",
-    "last": "2023-05-19T16:26:23Z"
+    "since": "2023-03-16",
+    "last": "2023-05-19"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr",
     "description": "Send EVENT to Nostr",
-    "infository": "https://github.com/snow-actions/nostr",
+    "repository": "https://github.com/snow-actions/nostr",
     "website": "",
     "stars": 21,
     "language": "JavaScript",
@@ -5342,15 +5342,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-17T17:35:14Z",
-    "last": "2026-11-01T09:14:43Z"
+    "since": "2023-02-17",
+    "last": "2026-11-01"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nak",
     "description": "a command line tool for doing all things nostr",
-    "infository": "https://github.com/fiatjaf/nak",
+    "repository": "https://github.com/fiatjaf/nak",
     "website": "",
     "stars": 437,
     "language": "Go",
@@ -5361,15 +5361,15 @@ var data = [
       "cli",
       "nostr"
     ],
-    "since": "2022-02-09T22:41:24Z",
-    "last": "2026-12-15T22:16:37Z"
+    "since": "2022-02-09",
+    "last": "2026-12-15"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-crdt",
     "description": "Use nostr for collaborative, decentralized, local-first applications with the Nostr-CRDT Yjs provider.",
-    "infository": "https://github.com/YousefED/nostr-crdt",
+    "repository": "https://github.com/YousefED/nostr-crdt",
     "website": "https://nostr-crdt-yousefed.vercel.app",
     "stars": 78,
     "language": "TypeScript",
@@ -5377,18 +5377,18 @@ var data = [
     "issues": 0,
     "license": "MPL-2.0",
     "tags": [],
-    "since": "2023-02-04T21:06:02Z",
-    "last": "2023-03-27T18:19:24Z"
+    "since": "2023-02-04",
+    "last": "2023-03-27"
   },
   {
     "nips": [
-      5,
-      50
+      "NIP05",
+      "NIP50"
     ],
     "category": "tools",
     "title": "nostreply",
     "description": "🤖 Bot that reply to specified text on nostr global feed using NIP50  ↩️",
-    "infository": "https://github.com/gourcetools/nostreply",
+    "repository": "https://github.com/gourcetools/nostreply",
     "website": "",
     "stars": 11,
     "language": "Shell",
@@ -5402,15 +5402,15 @@ var data = [
       "nostr-bot",
       "reply"
     ],
-    "since": "2023-01-21T18:19:56Z",
-    "last": "2023-04-05T13:09:56Z"
+    "since": "2023-01-21",
+    "last": "2023-04-05"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-action",
     "description": "Send Nostr Events from GitHub Workflows",
-    "infository": "https://github.com/theborakompanioni/nostr-action",
+    "repository": "https://github.com/theborakompanioni/nostr-action",
     "website": "https://github.com/marketplace/actions/nostr-send-event-action",
     "stars": 12,
     "language": "JavaScript",
@@ -5421,15 +5421,15 @@ var data = [
       "github-actions",
       "nostr"
     ],
-    "since": "2022-01-28T18:04:42Z",
-    "last": "2025-06-06T10:44:55Z"
+    "since": "2022-01-28",
+    "last": "2025-06-06"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-broadcast",
     "description": null,
-    "infository": "https://github.com/leesalminen/nostr-broadcast",
+    "repository": "https://github.com/leesalminen/nostr-broadcast",
     "website": null,
     "stars": 30,
     "language": "JavaScript",
@@ -5437,15 +5437,15 @@ var data = [
     "issues": 4,
     "license": "MIT",
     "tags": [],
-    "since": "2023-02-06T14:44:01Z",
-    "last": "2024-06-10T15:13:41Z"
+    "since": "2023-02-06",
+    "last": "2024-06-10"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-bulk-dm",
     "description": null,
-    "infository": "https://github.com/leesalminen/nostr-bulk-dm",
+    "repository": "https://github.com/leesalminen/nostr-bulk-dm",
     "website": null,
     "stars": 1,
     "language": "JavaScript",
@@ -5453,15 +5453,15 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2023-01-26T15:30:30Z",
-    "last": "2023-07-21T23:41:20Z"
+    "since": "2023-01-26",
+    "last": "2023-07-21"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-commander-rs",
     "description": "simple but convenient CLI-based Nostr client app for following users and sending DMs",
-    "infository": "https://github.com/8go/nostr-commander-rs",
+    "repository": "https://github.com/8go/nostr-commander-rs",
     "website": "",
     "stars": 80,
     "language": "Rust",
@@ -5479,15 +5479,15 @@ var data = [
       "rust-lang",
       "subscription"
     ],
-    "since": "2022-12-02T13:38:32Z",
-    "last": "2024-10-01T11:10:05Z"
+    "since": "2022-12-02",
+    "last": "2024-10-01"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-follow-bundler",
     "description": null,
-    "infository": "https://github.com/leesalminen/nostr-follow-bundler",
+    "repository": "https://github.com/leesalminen/nostr-follow-bundler",
     "website": null,
     "stars": 4,
     "language": "JavaScript",
@@ -5495,15 +5495,15 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2023-02-05T21:10:34Z",
-    "last": "2023-02-06T03:31:32Z"
+    "since": "2023-02-05",
+    "last": "2023-02-06"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostril",
     "description": "A cli util for generating nostr events",
-    "infository": "https://github.com/jb55/nostril",
+    "repository": "https://github.com/jb55/nostril",
     "website": "",
     "stars": 114,
     "language": "C",
@@ -5513,15 +5513,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-04-14T14:56:43Z",
-    "last": "2025-12-14T13:54:29Z"
+    "since": "2022-04-14",
+    "last": "2025-12-14"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-fzf",
     "description": "Nostr Directory - Search for usernames and channels",
-    "infository": "https://github.com/cameri/nostr-fzf",
+    "repository": "https://github.com/cameri/nostr-fzf",
     "website": "",
     "stars": 17,
     "language": "HTML",
@@ -5531,15 +5531,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-09-11T22:04:22Z",
-    "last": "2025-10-26T20:35:08Z"
+    "since": "2022-09-11",
+    "last": "2025-10-26"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-json-generator",
     "description": "Generate nostr.json from NIP-65 or NIP-07",
-    "infository": "https://github.com/SnowCait/nostr-json-generator",
+    "repository": "https://github.com/SnowCait/nostr-json-generator",
     "website": "https://snowcait.github.io/nostr-json-generator/",
     "stars": 4,
     "language": "Svelte",
@@ -5549,15 +5549,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-08-22T13:35:45Z",
-    "last": "2023-10-05T21:53:42Z"
+    "since": "2023-08-22",
+    "last": "2023-10-05"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-notify",
     "description": "nostr libnotify desktop notifications",
-    "infository": "https://github.com/jb55/nostr-notify",
+    "repository": "https://github.com/jb55/nostr-notify",
     "website": "",
     "stars": 16,
     "language": "JavaScript",
@@ -5568,15 +5568,15 @@ var data = [
       "libnotify",
       "nostr"
     ],
-    "since": "2022-11-26T05:34:38Z",
-    "last": "2022-11-27T17:27:26Z"
+    "since": "2022-11-26",
+    "last": "2022-11-27"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-proxy",
     "description": "Nostr proxy: save you WS connections",
-    "infository": "https://github.com/Dolu89/nostr-proxy",
+    "repository": "https://github.com/Dolu89/nostr-proxy",
     "website": "https://nproxy.cc",
     "stars": 58,
     "language": "TypeScript",
@@ -5586,15 +5586,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-10T20:36:32Z",
-    "last": "2024-06-01T10:22:11Z"
+    "since": "2023-02-10",
+    "last": "2024-06-01"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-post-checker",
     "description": "nostr-post-checker",
-    "infository": "https://github.com/koteitan/nostr-post-checker",
+    "repository": "https://github.com/koteitan/nostr-post-checker",
     "website": "https://koteitan.github.io/nostr-post-checker/",
     "stars": 13,
     "language": "TypeScript",
@@ -5604,15 +5604,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-12T20:56:39Z",
-    "last": "2026-10-24T13:52:22Z"
+    "since": "2023-02-12",
+    "last": "2026-10-24"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrp2p",
     "description": "Pure Peer-to-Peer Distributed Microblogging System on NAT Transparent Overlay Network",
-    "infository": "https://github.com/ryogrid/nostrp2p",
+    "repository": "https://github.com/ryogrid/nostrp2p",
     "website": "",
     "stars": 46,
     "language": "Go",
@@ -5631,15 +5631,15 @@ var data = [
       "peer-to-peer",
       "sns"
     ],
-    "since": "2024-02-06T13:03:56Z",
-    "last": "2025-12-17T12:53:34Z"
+    "since": "2024-02-06",
+    "last": "2025-12-17"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-rs-relay-compose",
     "description": "Docker compose deployment for nostr",
-    "infository": "https://github.com/vdo/nostr-rs-relay-compose",
+    "repository": "https://github.com/vdo/nostr-rs-relay-compose",
     "website": "",
     "stars": 15,
     "language": "Shell",
@@ -5651,15 +5651,15 @@ var data = [
       "nostr",
       "relay"
     ],
-    "since": "2022-02-17T11:44:08Z",
-    "last": "2023-02-03T08:24:16Z"
+    "since": "2022-02-17",
+    "last": "2023-02-03"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-terminal",
     "description": "Connect to your computer terminal remotely from the browser. Powered by Nostr.",
-    "infository": "https://github.com/cmdruid/nostr-terminal",
+    "repository": "https://github.com/cmdruid/nostr-terminal",
     "website": "https://cmdruid.github.io/nostr-terminal/web",
     "stars": 33,
     "language": "HTML",
@@ -5671,15 +5671,15 @@ var data = [
       "remote-access",
       "terminal"
     ],
-    "since": "2022-10-31T22:53:34Z",
-    "last": "2023-02-05T02:14:53Z"
+    "since": "2022-10-31",
+    "last": "2023-02-05"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-tool",
     "description": "A simple CLI to send nostr events",
-    "infository": "https://github.com/0xtrr/nostr-tool",
+    "repository": "https://github.com/0xtrr/nostr-tool",
     "website": "",
     "stars": 77,
     "language": "Rust",
@@ -5693,15 +5693,15 @@ var data = [
       "rust",
       "tool"
     ],
-    "since": "2022-11-08T18:48:13Z",
-    "last": "2024-09-22T17:07:08Z"
+    "since": "2022-11-08",
+    "last": "2024-09-22"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-wtf",
     "description": null,
-    "infository": "https://github.com/LightningK0ala/nostr-wtf",
+    "repository": "https://github.com/LightningK0ala/nostr-wtf",
     "website": "https://lightningk0ala.github.io/nostr-wtf/",
     "stars": 5,
     "language": "Svelte",
@@ -5711,15 +5711,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-03-16T08:50:18Z",
-    "last": "2023-06-06T02:31:26Z"
+    "since": "2023-03-16",
+    "last": "2023-06-06"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr.directory",
     "description": "Find people you know from other social media sites on nostr",
-    "infository": "https://github.com/pseudozach/nostr.directory",
+    "repository": "https://github.com/pseudozach/nostr.directory",
     "website": "https://nostr.directory",
     "stars": 147,
     "language": "TypeScript",
@@ -5729,15 +5729,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-12-15T20:30:27Z",
-    "last": "2026-11-01T21:40:03Z"
+    "since": "2022-12-15",
+    "last": "2026-11-01"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrefresh",
     "description": "nostrefresh",
-    "infository": "https://github.com/melvincarvalho/nostrefresh",
+    "repository": "https://github.com/melvincarvalho/nostrefresh",
     "website": "",
     "stars": 2,
     "language": "JavaScript",
@@ -5747,15 +5747,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-02-17T17:17:41Z",
-    "last": "2024-05-28T19:01:39Z"
+    "since": "2022-02-17",
+    "last": "2024-05-28"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrends",
     "description": "What's trending on nostr?",
-    "infository": "https://github.com/akiomik/nostrends",
+    "repository": "https://github.com/akiomik/nostrends",
     "website": "https://nostrends.vercel.app",
     "stars": 26,
     "language": "TypeScript",
@@ -5767,15 +5767,15 @@ var data = [
       "trend-analysis",
       "trends"
     ],
-    "since": "2023-02-07T23:07:42Z",
-    "last": "2026-10-31T17:06:04Z"
+    "since": "2023-02-07",
+    "last": "2026-10-31"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-following-list-util",
     "description": "NostrFlu: A tool to collect and resend following lists from relays",
-    "infository": "https://github.com/heguro/nostr-following-list-util",
+    "repository": "https://github.com/heguro/nostr-following-list-util",
     "website": "https://heguro.github.io/nostr-following-list-util/",
     "stars": 16,
     "language": "TypeScript",
@@ -5785,15 +5785,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-15T06:36:18Z",
-    "last": "2024-04-08T12:14:58Z"
+    "since": "2023-02-15",
+    "last": "2024-04-08"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "lightningnetworkstores.github.io",
     "description": "Repository of lightning network stores",
-    "infository": "https://github.com/lightningnetworkstores/lightningnetworkstores.github.io",
+    "repository": "https://github.com/lightningnetworkstores/lightningnetworkstores.github.io",
     "website": "http://lightningnetworkstores.com",
     "stars": 49,
     "language": "Vue",
@@ -5804,15 +5804,15 @@ var data = [
       "bitcoin",
       "lightning-network"
     ],
-    "since": "2018-02-22T20:33:06Z",
-    "last": "2023-03-07T22:43:40Z"
+    "since": "2018-02-22",
+    "last": "2023-03-07"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrify",
     "description": "Core Lightning plugin that sends events to Nostr",
-    "infository": "https://github.com/joelklabo/nostrify",
+    "repository": "https://github.com/joelklabo/nostrify",
     "website": "",
     "stars": 15,
     "language": "Python",
@@ -5826,15 +5826,15 @@ var data = [
       "lightning",
       "nostr"
     ],
-    "since": "2023-01-22T23:17:10Z",
-    "last": "2026-03-02T23:28:35Z"
+    "since": "2023-01-22",
+    "last": "2026-03-02"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrillery",
     "description": "A wrapper around Artillery to run performance tests on Nostr Relays",
-    "infository": "https://github.com/cameri/nostrillery",
+    "repository": "https://github.com/cameri/nostrillery",
     "website": "",
     "stars": 8,
     "language": "JavaScript",
@@ -5844,15 +5844,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-09-16T01:47:54Z",
-    "last": "2022-09-16T03:34:31Z"
+    "since": "2022-09-16",
+    "last": "2022-09-16"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostro",
     "description": "Nostr Osint Tool 🔎 𓅦",
-    "infository": "https://github.com/R3DRUN3/nostro",
+    "repository": "https://github.com/R3DRUN3/nostro",
     "website": "",
     "stars": 26,
     "language": "Go",
@@ -5867,15 +5867,15 @@ var data = [
       "osint",
       "osint-tool"
     ],
-    "since": "2023-10-05T07:42:33Z",
-    "last": "2023-12-11T08:30:09Z"
+    "since": "2023-10-05",
+    "last": "2023-12-11"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "osint-user-discovery",
     "description": "Scripts created by AI Agents to use as tools for data collection. These are examples of Inforensics JITT (Just-In-Time Tool) Agent.",
-    "infository": "https://github.com/Inforensics/osint-user-discovery",
+    "repository": "https://github.com/Inforensics/osint-user-discovery",
     "website": "https://inforensics.ai",
     "stars": 16,
     "language": "Python",
@@ -5893,15 +5893,15 @@ var data = [
       "osint-resources",
       "osint-tool"
     ],
-    "since": "2024-07-01T20:23:23Z",
-    "last": "2024-07-07T16:38:03Z"
+    "since": "2024-07-01",
+    "last": "2024-07-07"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-control",
     "description": "A CLN Plugin you can interact with over Nostr DM",
-    "infository": "https://github.com/joelklabo/nostr-control",
+    "repository": "https://github.com/joelklabo/nostr-control",
     "website": "",
     "stars": 22,
     "language": "JavaScript",
@@ -5914,15 +5914,15 @@ var data = [
       "corelightning",
       "nostr"
     ],
-    "since": "2023-04-18T04:03:03Z",
-    "last": "2023-05-28T16:26:47Z"
+    "since": "2023-04-18",
+    "last": "2023-05-28"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-webhost",
     "description": "Web hosting solution using nostr. ",
-    "infository": "https://github.com/studiokaiji/nostr-webhost",
+    "repository": "https://github.com/studiokaiji/nostr-webhost",
     "website": "https://hostr.cc",
     "stars": 97,
     "language": "Go",
@@ -5930,15 +5930,15 @@ var data = [
     "issues": 8,
     "license": "MIT",
     "tags": [],
-    "since": "2023-08-21T01:20:36Z",
-    "last": "2025-12-03T13:38:01Z"
+    "since": "2023-08-21",
+    "last": "2025-12-03"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nsecbunkerd",
     "description": "Coinbase for nostr",
-    "infository": "https://github.com/kind-0/nsecbunkerd",
+    "repository": "https://github.com/kind-0/nsecbunkerd",
     "website": "",
     "stars": 146,
     "language": null,
@@ -5948,15 +5948,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-05-15T18:06:29Z",
-    "last": "2026-06-02T16:50:48Z"
+    "since": "2023-05-15",
+    "last": "2026-06-02"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-writer",
     "description": "Publish seamlessly from Obsidian to Nostr",
-    "infository": "https://github.com/jamesmagoo/nostr-writer",
+    "repository": "https://github.com/jamesmagoo/nostr-writer",
     "website": "",
     "stars": 93,
     "language": "TypeScript",
@@ -5967,15 +5967,15 @@ var data = [
       "nostr",
       "obsidian-plugin"
     ],
-    "since": "2023-07-29T23:07:42Z",
-    "last": "2025-08-07T21:42:24Z"
+    "since": "2023-07-29",
+    "last": "2025-08-07"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "scoop-nostr",
     "description": "Scoop bucket for nostr",
-    "infository": "https://github.com/nostorg/scoop-nostr",
+    "repository": "https://github.com/nostorg/scoop-nostr",
     "website": "https://scoop.sh",
     "stars": 2,
     "language": "PowerShell",
@@ -5986,15 +5986,15 @@ var data = [
       "nostr",
       "scoop-bucket"
     ],
-    "since": "2023-09-16T23:47:57Z",
-    "last": "2026-12-16T09:13:55Z"
+    "since": "2023-09-16",
+    "last": "2026-12-16"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "secret-border",
     "description": "A safe Nostr identity generator.",
-    "infository": "https://github.com/guilhermegps/secret-border",
+    "repository": "https://github.com/guilhermegps/secret-border",
     "website": "",
     "stars": 14,
     "language": "Java",
@@ -6002,17 +6002,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-06-12T12:05:22Z",
-    "last": "2025-02-28T12:52:30Z"
+    "since": "2023-06-12",
+    "last": "2025-02-28"
   },
   {
     "nips": [
-      5
+      "NIP05"
     ],
     "category": "tools",
     "title": "spamster",
     "description": "🤖 Spam tools for NOSTR protocol  🤖 Spamster is a bash toolbox made for nostr spamming. Spamster is for testing relays and spam filters.",
-    "infository": "https://github.com/gourcetools/spamster",
+    "repository": "https://github.com/gourcetools/spamster",
     "website": "https://nostr.com",
     "stars": 35,
     "language": "Shell",
@@ -6036,15 +6036,15 @@ var data = [
       "spam",
       "tor"
     ],
-    "since": "2023-01-09T09:53:10Z",
-    "last": "2023-05-17T20:48:57Z"
+    "since": "2023-01-09",
+    "last": "2023-05-17"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "tostr",
     "description": "Bot that forwards tweets to nostr",
-    "infository": "https://github.com/slaninas/tostr",
+    "repository": "https://github.com/slaninas/tostr",
     "website": "",
     "stars": 24,
     "language": "Rust",
@@ -6057,15 +6057,15 @@ var data = [
       "rust",
       "twitter"
     ],
-    "since": "2022-06-30T11:47:39Z",
-    "last": "2023-07-06T14:22:46Z"
+    "since": "2022-06-30",
+    "last": "2023-07-06"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "undelete-my-nostr",
     "description": "Undelete my Nostr account!",
-    "infository": "https://github.com/Yonle/undelete-my-nostr",
+    "repository": "https://github.com/Yonle/undelete-my-nostr",
     "website": "https://yonle.github.io/undelete-my-nostr/",
     "stars": 2,
     "language": "JavaScript",
@@ -6077,17 +6077,17 @@ var data = [
       "nsec",
       "undelete"
     ],
-    "since": "2023-06-13T07:41:56Z",
-    "last": "2024-01-09T15:41:12Z"
+    "since": "2023-06-13",
+    "last": "2024-01-09"
   },
   {
     "nips": [
-      36
+      "NIP36"
     ],
     "category": "tools",
     "title": "NostrNIP36ImageRedirector",
     "description": "Reverse proxy server which blocks accesses to NIP-36 marked image files from NOT NIP-36 compliant clients",
-    "infository": "https://github.com/ryogrid/NostrNIP36ImageRedirector",
+    "repository": "https://github.com/ryogrid/NostrNIP36ImageRedirector",
     "website": "https://i.ryogrid.net/",
     "stars": 4,
     "language": "Python",
@@ -6103,15 +6103,15 @@ var data = [
       "python",
       "sns"
     ],
-    "since": "2023-07-17T01:33:10Z",
-    "last": "2023-08-26T11:10:03Z"
+    "since": "2023-07-17",
+    "last": "2023-08-26"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "likzap",
     "description": "Nostr bot",
-    "infository": "https://github.com/silencesoft/likzap",
+    "repository": "https://github.com/silencesoft/likzap",
     "website": "",
     "stars": 6,
     "language": "TypeScript",
@@ -6124,15 +6124,15 @@ var data = [
       "nostr",
       "typescript"
     ],
-    "since": "2023-07-19T21:38:44Z",
-    "last": "2023-07-23T04:16:57Z"
+    "since": "2023-07-19",
+    "last": "2023-07-23"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "chief",
     "description": "A writepolicy plugin for Strfry relays",
-    "infository": "https://github.com/0xtrr/chief",
+    "repository": "https://github.com/0xtrr/chief",
     "website": "",
     "stars": 19,
     "language": "Rust",
@@ -6145,15 +6145,15 @@ var data = [
       "plugin",
       "strfry"
     ],
-    "since": "2023-10-28T11:39:40Z",
-    "last": "2024-09-17T19:30:27Z"
+    "since": "2023-10-28",
+    "last": "2024-09-17"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-badges",
     "description": "Nostr Badge microservice for self-awarded badges.",
-    "infository": "https://github.com/neilck/nostr-badges",
+    "repository": "https://github.com/neilck/nostr-badges",
     "website": "https://app.akaprofiles.com",
     "stars": 5,
     "language": "TypeScript",
@@ -6167,15 +6167,15 @@ var data = [
       "nip-58",
       "nostr"
     ],
-    "since": "2024-02-05T17:02:14Z",
-    "last": "2024-08-29T21:06:29Z"
+    "since": "2024-02-05",
+    "last": "2024-08-29"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostpy-cli",
     "description": "Command line nostr client",
-    "infository": "https://github.com/UTXOnly/nostpy-cli",
+    "repository": "https://github.com/UTXOnly/nostpy-cli",
     "website": "",
     "stars": 3,
     "language": "Python",
@@ -6186,15 +6186,15 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2024-04-30T02:27:14Z",
-    "last": "2025-07-19T18:32:32Z"
+    "since": "2024-04-30",
+    "last": "2025-07-19"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "replies",
     "description": null,
-    "infository": "https://github.com/nostrband/replies",
+    "repository": "https://github.com/nostrband/replies",
     "website": "https://replies-mu.vercel.app",
     "stars": 2,
     "language": "TypeScript",
@@ -6202,15 +6202,15 @@ var data = [
     "issues": 1,
     "license": "",
     "tags": [],
-    "since": "2023-10-03T10:58:00Z",
-    "last": "2024-01-30T06:29:47Z"
+    "since": "2023-10-03",
+    "last": "2024-01-30"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrtool",
     "description": null,
-    "infository": "https://github.com/kdmukai/nostrtool",
+    "repository": "https://github.com/kdmukai/nostrtool",
     "website": "https://nostrtool.com",
     "stars": 55,
     "language": "HTML",
@@ -6222,15 +6222,15 @@ var data = [
       "nip26",
       "nostr"
     ],
-    "since": "2023-02-03T01:16:15Z",
-    "last": "2023-08-27T02:23:33Z"
+    "since": "2023-02-03",
+    "last": "2023-08-27"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-embed",
     "description": "Nostr embed widget for websites",
-    "infository": "https://github.com/nostrband/nostr-embed",
+    "repository": "https://github.com/nostrband/nostr-embed",
     "website": null,
     "stars": 33,
     "language": "JavaScript",
@@ -6238,17 +6238,17 @@ var data = [
     "issues": 12,
     "license": "MIT",
     "tags": [],
-    "since": "2023-02-05T11:05:25Z",
-    "last": "2024-08-19T16:36:06Z"
+    "since": "2023-02-05",
+    "last": "2024-08-19"
   },
   {
     "nips": [
-      46
+      "NIP46"
     ],
     "category": "tools",
     "title": "keechain",
     "description": "Bitcoin PSBT signer, descriptor exporter and more.",
-    "infository": "https://github.com/yukibtc/keechain",
+    "repository": "https://github.com/yukibtc/keechain",
     "website": "",
     "stars": 28,
     "language": "Rust",
@@ -6266,17 +6266,17 @@ var data = [
       "signer",
       "wallet"
     ],
-    "since": "2022-11-25T16:44:42Z",
-    "last": "2024-11-15T19:25:58Z"
+    "since": "2022-11-25",
+    "last": "2024-11-15"
   },
   {
     "nips": [
-      46
+      "NIP46"
     ],
     "category": "tools",
     "title": "nostr-signing-device",
     "description": "Signing device for Nostr",
-    "infository": "https://github.com/lnbits/nostr-signing-device",
+    "repository": "https://github.com/lnbits/nostr-signing-device",
     "website": "https://nsd.lnbits.com/",
     "stars": 150,
     "language": "C",
@@ -6286,17 +6286,17 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-03-09T10:32:07Z",
-    "last": "2025-10-15T08:15:01Z"
+    "since": "2023-03-09",
+    "last": "2025-10-15"
   },
   {
     "nips": [
-      46
+      "NIP46"
     ],
     "category": "tools",
     "title": "nostrum",
     "description": "iOS & Android reference implementation of a Nostr Connect NIP-46 remote signer. Written with React Native Expo",
-    "infository": "https://github.com/nostr-connect/nostrum",
+    "repository": "https://github.com/nostr-connect/nostrum",
     "website": "",
     "stars": 66,
     "language": "TypeScript",
@@ -6310,36 +6310,36 @@ var data = [
       "nostr-connect",
       "react-native"
     ],
-    "since": "2023-01-06T00:02:03Z",
-    "last": "2023-12-06T22:35:09Z"
+    "since": "2023-01-06",
+    "last": "2023-12-06"
   },
   {
     "nips": [
-      46
+      "NIP46"
     ],
     "category": "tools",
     "title": "Amber",
     "description": null,
-    "infository": "https://github.com/greenart7c3/Amber",
+    "repository": "https://github.com/greenart7c3/Amber",
     "website": "",
     "stars": 374,
     "language": "Kotlin",
     "forks": 41,
-    "issues": 4,
+    "issues": 5,
     "license": "MIT",
     "tags": [
       "fdroid",
       "nostr"
     ],
-    "since": "2023-07-26T19:36:23Z",
-    "last": "2026-12-26T10:54:55Z"
+    "since": "2023-07-26",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "glasnostr",
     "description": "Mine a vanity prefix for your Nostr npub",
-    "infository": "https://github.com/eyelight/glasnostr",
+    "repository": "https://github.com/eyelight/glasnostr",
     "website": "",
     "stars": 19,
     "language": "Go",
@@ -6350,15 +6350,15 @@ var data = [
       "nostr",
       "nostr-protocol"
     ],
-    "since": "2022-12-27T01:35:15Z",
-    "last": "2023-06-04T22:13:32Z"
+    "since": "2022-12-27",
+    "last": "2023-06-04"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "go-pubmine",
     "description": "Generator of key pairs which have pretty (vanity) public keys containing your favorite words. The whole process is locally done, so feel it easy to use!",
-    "infository": "https://github.com/tenkoh/go-pubmine",
+    "repository": "https://github.com/tenkoh/go-pubmine",
     "website": "",
     "stars": 3,
     "language": "Go",
@@ -6370,15 +6370,15 @@ var data = [
       "nostr",
       "wasm"
     ],
-    "since": "2023-02-10T22:02:57Z",
-    "last": "2023-02-24T21:53:20Z"
+    "since": "2023-02-10",
+    "last": "2023-02-24"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "key-generator",
     "description": null,
-    "infository": "https://github.com/TP-Lab/key-generator",
+    "repository": "https://github.com/TP-Lab/key-generator",
     "website": "",
     "stars": 86,
     "language": "JavaScript",
@@ -6391,15 +6391,15 @@ var data = [
       "key-generator",
       "nostr"
     ],
-    "since": "2023-03-02T08:17:51Z",
-    "last": "2026-08-13T03:16:18Z"
+    "since": "2023-03-02",
+    "last": "2026-08-13"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-pubminer",
     "description": "A simple tool to mine nostr vanity pubkeys.",
-    "infository": "https://github.com/lacaulac/nostr-pubminer",
+    "repository": "https://github.com/lacaulac/nostr-pubminer",
     "website": "",
     "stars": 9,
     "language": "Rust",
@@ -6410,15 +6410,15 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2023-01-02T20:37:08Z",
-    "last": "2023-01-30T12:59:43Z"
+    "since": "2023-01-02",
+    "last": "2023-01-30"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-vanity-address-generator",
     "description": "Fast Nostr Vanity Address Generator (Windows, Linux and macOS)",
-    "infository": "https://github.com/chawyehsu/nostr-vanity-address-generator",
+    "repository": "https://github.com/chawyehsu/nostr-vanity-address-generator",
     "website": "",
     "stars": 28,
     "language": "Rust",
@@ -6433,15 +6433,15 @@ var data = [
       "vanity",
       "vanity-address"
     ],
-    "since": "2023-02-08T04:44:19Z",
-    "last": "2024-09-08T12:28:05Z"
+    "since": "2023-02-08",
+    "last": "2024-09-08"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrogen",
     "description": "simple nostr vanity address generator",
-    "infository": "https://github.com/tonyinit/nostrogen",
+    "repository": "https://github.com/tonyinit/nostrogen",
     "website": "",
     "stars": 45,
     "language": "HTML",
@@ -6453,17 +6453,17 @@ var data = [
       "nostr",
       "vanity"
     ],
-    "since": "2023-01-18T23:38:58Z",
-    "last": "2024-03-17T00:29:20Z"
+    "since": "2023-01-18",
+    "last": "2024-03-17"
   },
   {
     "nips": [
-      13
+      "NIP13"
     ],
     "category": "tools",
     "title": "rana",
     "description": "Nostr public key mining tool",
-    "infository": "https://github.com/grunch/rana",
+    "repository": "https://github.com/grunch/rana",
     "website": "",
     "stars": 295,
     "language": "Rust",
@@ -6475,15 +6475,15 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2022-10-25T20:18:02Z",
-    "last": "2024-11-15T19:08:34Z"
+    "since": "2022-10-25",
+    "last": "2024-11-15"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr_keygen",
     "description": "Probably the easiest way to locally generate Nostr keys. So much punk cybers in this Python script. 💻☕",
-    "infository": "https://github.com/B3nac/nostr_keygen",
+    "repository": "https://github.com/B3nac/nostr_keygen",
     "website": "",
     "stars": 3,
     "language": "Python",
@@ -6497,15 +6497,15 @@ var data = [
       "python",
       "python3"
     ],
-    "since": "2023-11-13T23:02:37Z",
-    "last": "2023-11-15T03:29:14Z"
+    "since": "2023-11-13",
+    "last": "2023-11-15"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nws",
     "description": "NWS - enable TCP on Nostr ",
-    "infository": "https://github.com/asmogo/nws",
+    "repository": "https://github.com/asmogo/nws",
     "website": "",
     "stars": 96,
     "language": "Go",
@@ -6517,18 +6517,18 @@ var data = [
       "socks5",
       "tcp"
     ],
-    "since": "2024-07-13T20:15:48Z",
-    "last": "2025-10-01T09:49:18Z"
+    "since": "2024-07-13",
+    "last": "2025-10-01"
   },
   {
     "nips": [
-      4,
-      7
+      "NIP04",
+      "NIP07"
     ],
     "category": "tools",
     "title": "aka-extension",
     "description": "Nostr Signing Extension for Chrome supporting multiple key pairs.",
-    "infository": "https://github.com/neilck/aka-extension",
+    "repository": "https://github.com/neilck/aka-extension",
     "website": "https://chrome.google.com/webstore/detail/aka-profiles/ncmflpbbagcnakkolfpcpogheckolnad",
     "stars": 36,
     "language": "TypeScript",
@@ -6541,17 +6541,17 @@ var data = [
       "nos2x",
       "nostr"
     ],
-    "since": "2023-04-20T11:19:35Z",
-    "last": "2025-05-17T17:37:58Z"
+    "since": "2023-04-20",
+    "last": "2025-05-17"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "blockcore-wallet",
     "description": "Web5 Wallet for your coins, tokens, identities, NFTs and more.",
-    "infository": "https://github.com/block-core/blockcore-wallet",
+    "repository": "https://github.com/block-core/blockcore-wallet",
     "website": "https://www.blockcore.net/wallet",
     "stars": 51,
     "language": "TypeScript",
@@ -6566,18 +6566,18 @@ var data = [
       "web3",
       "web5"
     ],
-    "since": "2021-07-27T19:16:04Z",
-    "last": "2026-02-14T09:13:58Z"
+    "since": "2021-07-27",
+    "last": "2026-02-14"
   },
   {
     "nips": [
-      4,
-      7
+      "NIP04",
+      "NIP07"
     ],
     "category": "tools",
     "title": "horse",
     "description": "hardware remote nostr event signer with webserial",
-    "infository": "https://github.com/lnbits/horse",
+    "repository": "https://github.com/lnbits/horse",
     "website": null,
     "stars": 40,
     "language": "JavaScript",
@@ -6585,17 +6585,17 @@ var data = [
     "issues": 3,
     "license": "",
     "tags": [],
-    "since": "2023-03-11T11:29:53Z",
-    "last": "2025-01-05T15:56:59Z"
+    "since": "2023-03-11",
+    "last": "2025-01-05"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "nodestr",
     "description": "A nip07 provider and polyfill for NodeJS",
-    "infository": "https://github.com/lightning-digital-entertainment/nodestr",
+    "repository": "https://github.com/lightning-digital-entertainment/nodestr",
     "website": null,
     "stars": 2,
     "language": "TypeScript",
@@ -6603,18 +6603,18 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-10-19T09:44:56Z",
-    "last": "2023-10-19T12:26:54Z"
+    "since": "2023-10-19",
+    "last": "2023-10-19"
   },
   {
     "nips": [
-      4,
-      7
+      "NIP04",
+      "NIP07"
     ],
     "category": "tools",
     "title": "nostore",
     "description": "A nostr signing extension for Safari.",
-    "infository": "https://github.com/ursuscamp/nostore",
+    "repository": "https://github.com/ursuscamp/nostore",
     "website": "",
     "stars": 68,
     "language": "JavaScript",
@@ -6624,18 +6624,18 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-01-18T03:03:49Z",
-    "last": "2025-02-11T13:44:27Z"
+    "since": "2023-01-18",
+    "last": "2025-02-11"
   },
   {
     "nips": [
-      4,
-      7
+      "NIP04",
+      "NIP07"
     ],
     "category": "tools",
     "title": "nostr-keyx",
     "description": "A NIP-07 browser extension that uses the OS's keychain or YubiKey to protect your private keys.",
-    "infository": "https://github.com/susumuota/nostr-keyx",
+    "repository": "https://github.com/susumuota/nostr-keyx",
     "website": "",
     "stars": 82,
     "language": "TypeScript",
@@ -6654,17 +6654,17 @@ var data = [
       "yubico",
       "yubikey"
     ],
-    "since": "2023-02-11T16:30:01Z",
-    "last": "2023-04-23T12:10:49Z"
+    "since": "2023-02-11",
+    "last": "2023-04-23"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "nostr-password-manager",
     "description": "A free, open source, and decentralized password manager, powered by NOSTR",
-    "infository": "https://github.com/jinglescode/nostr-password-manager",
+    "repository": "https://github.com/jinglescode/nostr-password-manager",
     "website": "https://chrome.google.com/webstore/detail/vault-password-manager-on/namadahddjnkmjgdnncdlhioopmjiflm",
     "stars": 54,
     "language": "TypeScript",
@@ -6676,17 +6676,17 @@ var data = [
       "nostr",
       "password-manager"
     ],
-    "since": "2023-08-05T17:21:32Z",
-    "last": "2023-09-16T05:02:33Z"
+    "since": "2023-08-05",
+    "last": "2023-09-16"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "signum-xt-wallet",
     "description": "Cryptocurrency wallet for the green Signum 🍀 blockchain as an extension for your browser.",
-    "infository": "https://github.com/signum-network/signum-xt-wallet",
+    "repository": "https://github.com/signum-network/signum-xt-wallet",
     "website": null,
     "stars": 15,
     "language": "TypeScript",
@@ -6694,17 +6694,17 @@ var data = [
     "issues": 13,
     "license": "MIT",
     "tags": [],
-    "since": "2022-02-23T14:44:37Z",
-    "last": "2024-07-21T18:21:19Z"
+    "since": "2022-02-23",
+    "last": "2024-07-21"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "TokenPocket",
     "description": null,
-    "infository": "https://github.com/TP-Lab/TokenPocket",
+    "repository": "https://github.com/TP-Lab/TokenPocket",
     "website": null,
     "stars": 8,
     "language": "Objective-C",
@@ -6712,17 +6712,17 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2018-08-26T05:26:18Z",
-    "last": "2018-08-26T05:26:02Z"
+    "since": "2018-08-26",
+    "last": "2018-08-26"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "wen",
     "description": "web enhancer extension based on nostr",
-    "infository": "https://github.com/fiatjaf/wen",
+    "repository": "https://github.com/fiatjaf/wen",
     "website": "",
     "stars": 23,
     "language": "JavaScript",
@@ -6733,18 +6733,18 @@ var data = [
       "chrome-extension",
       "nostr"
     ],
-    "since": "2022-02-17T13:11:34Z",
-    "last": "2022-07-20T17:17:38Z"
+    "since": "2022-02-17",
+    "last": "2022-07-20"
   },
   {
     "nips": [
-      4,
-      7
+      "NIP04",
+      "NIP07"
     ],
     "category": "tools",
     "title": "keys-band",
     "description": null,
-    "infository": "https://github.com/toastr-space/keys-band",
+    "repository": "https://github.com/toastr-space/keys-band",
     "website": null,
     "stars": 39,
     "language": "TypeScript",
@@ -6752,15 +6752,15 @@ var data = [
     "issues": 10,
     "license": "MIT",
     "tags": [],
-    "since": "2023-06-19T06:54:36Z",
-    "last": "2026-01-21T21:25:18Z"
+    "since": "2023-06-19",
+    "last": "2026-01-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-polls",
     "description": null,
-    "infository": "https://github.com/formstr-hq/nostr-polls",
+    "repository": "https://github.com/formstr-hq/nostr-polls",
     "website": "https://pollerama.fun",
     "stars": 18,
     "language": "TypeScript",
@@ -6774,15 +6774,15 @@ var data = [
       "socialmedia",
       "voting"
     ],
-    "since": "2024-06-24T04:24:35Z",
-    "last": "2026-12-04T18:36:26Z"
+    "since": "2024-06-24",
+    "last": "2026-12-04"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "oracolo",
     "description": "A minimalist Nostr blog that consists of a single html file",
-    "infository": "https://github.com/dtonon/oracolo",
+    "repository": "https://github.com/dtonon/oracolo",
     "website": "https://oracolo.me",
     "stars": 191,
     "language": "Svelte",
@@ -6793,17 +6793,17 @@ var data = [
       "nostr",
       "nostr-client"
     ],
-    "since": "2024-05-20T10:59:47Z",
-    "last": "2026-08-11T13:12:05Z"
+    "since": "2024-05-20",
+    "last": "2026-08-11"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "clients",
     "title": "listr",
     "description": "[deprecated] A Nostr Web Client for Making Lists",
-    "infository": "https://github.com/sepehr-safari/listr",
+    "repository": "https://github.com/sepehr-safari/listr",
     "website": "https://listr-demo.vercel.app",
     "stars": 9,
     "language": "TypeScript",
@@ -6819,15 +6819,15 @@ var data = [
       "nostr-protocol",
       "nostr-tools"
     ],
-    "since": "2023-04-09T01:27:01Z",
-    "last": "2024-01-01T09:11:58Z"
+    "since": "2023-04-09",
+    "last": "2024-01-01"
   },
   {
     "nips": [],
     "category": "relays",
     "title": "expensive-relay",
     "description": "a nostr relay that requires a single registration payment per pubkey",
-    "infository": "https://github.com/fiatjaf/expensive-relay",
+    "repository": "https://github.com/fiatjaf/expensive-relay",
     "website": "",
     "stars": 7,
     "language": "Go",
@@ -6839,17 +6839,17 @@ var data = [
       "nostr",
       "relay"
     ],
-    "since": "2022-01-04T00:53:03Z",
-    "last": "2022-08-20T23:12:23Z"
+    "since": "2022-01-04",
+    "last": "2022-08-20"
   },
   {
     "nips": [
-      1
+      "NIP01"
     ],
     "category": "clients",
     "title": "nodestr-relay",
     "description": null,
-    "infository": "https://github.com/Dolu89/nodestr-relay",
+    "repository": "https://github.com/Dolu89/nodestr-relay",
     "website": "wss://nodestr-relay.dolu.dev/ws",
     "stars": 35,
     "language": "TypeScript",
@@ -6857,28 +6857,28 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2021-01-12T17:54:01Z",
-    "last": "2022-12-19T14:17:28Z"
+    "since": "2021-01-12",
+    "last": "2022-12-19"
   },
   {
     "nips": [
-      1,
-      2,
-      9,
-      10,
-      11,
-      18,
-      19,
-      21,
-      25,
-      27,
-      42,
-      65
+      "NIP01",
+      "NIP02",
+      "NIP09",
+      "NIP10",
+      "NIP11",
+      "NIP18",
+      "NIP19",
+      "NIP21",
+      "NIP25",
+      "NIP27",
+      "NIP42",
+      "NIP65"
     ],
     "category": "clients",
     "title": "Nozzle",
     "description": "A lightweight nostr client for Android",
-    "infository": "https://github.com/dluvian/Nozzle",
+    "repository": "https://github.com/dluvian/Nozzle",
     "website": "",
     "stars": 35,
     "language": "Kotlin",
@@ -6897,15 +6897,15 @@ var data = [
       "nostr-protocol",
       "social-media"
     ],
-    "since": "2023-05-26T19:56:28Z",
-    "last": "2024-04-14T07:30:33Z"
+    "since": "2023-05-26",
+    "last": "2024-04-14"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "hamstr",
     "description": "A twitter-style Nostr web client",
-    "infository": "https://github.com/styppo/hamstr",
+    "repository": "https://github.com/styppo/hamstr",
     "website": "https://hamstr.to",
     "stars": 64,
     "language": "Vue",
@@ -6915,17 +6915,17 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-01-01T23:28:51Z",
-    "last": "2023-07-28T17:46:43Z"
+    "since": "2023-01-01",
+    "last": "2023-07-28"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "tools",
     "title": "flamingo",
     "description": "a Nostr browser extension focused on UX 🦩",
-    "infository": "https://github.com/t4t5/flamingo",
+    "repository": "https://github.com/t4t5/flamingo",
     "website": "https://getflamingo.org",
     "stars": 47,
     "language": "TypeScript",
@@ -6933,15 +6933,15 @@ var data = [
     "issues": 5,
     "license": "GPL-3.0",
     "tags": [],
-    "since": "2023-02-05T14:32:35Z",
-    "last": "2026-06-07T15:07:33Z"
+    "since": "2023-02-05",
+    "last": "2026-06-07"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "nostr-pass",
     "description": "experimenting with nostr priv/pub key pairs for replacing passwords",
-    "infository": "https://github.com/plantimals/nostr-pass",
+    "repository": "https://github.com/plantimals/nostr-pass",
     "website": null,
     "stars": 1,
     "language": "Go",
@@ -6949,15 +6949,15 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2022-08-21T17:44:32Z",
-    "last": "2022-08-21T17:44:55Z"
+    "since": "2022-08-21",
+    "last": "2022-08-21"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "n3xb",
     "description": "naive nostr nym exchange for Bitcoin - An open protocol for decentralized Bitcoin exchanging and a global common order book",
-    "infository": "https://github.com/nobu-maeda/n3xb",
+    "repository": "https://github.com/nobu-maeda/n3xb",
     "website": "https://n3xb.io",
     "stars": 68,
     "language": null,
@@ -6965,17 +6965,17 @@ var data = [
     "issues": 4,
     "license": "",
     "tags": [],
-    "since": "2023-02-24T03:35:33Z",
-    "last": "2024-07-23T02:41:06Z"
+    "since": "2023-02-24",
+    "last": "2024-07-23"
   },
   {
     "nips": [
-      90
+      "NIP90"
     ],
     "category": "tools",
     "title": "nostr-data-vending-machine",
     "description": "Nostr data vending machine example",
-    "infository": "https://github.com/pablof7z/nostr-data-vending-machine",
+    "repository": "https://github.com/pablof7z/nostr-data-vending-machine",
     "website": null,
     "stars": 26,
     "language": "TypeScript",
@@ -6983,17 +6983,17 @@ var data = [
     "issues": 2,
     "license": "MIT",
     "tags": [],
-    "since": "2023-07-17T11:50:26Z",
-    "last": "2023-08-30T15:19:45Z"
+    "since": "2023-07-17",
+    "last": "2023-08-30"
   },
   {
     "nips": [
-      90
+      "NIP90"
     ],
     "category": "tools",
     "title": "dvm-references",
     "description": "reference implementation of a DVM (Data Vending Machine) backend",
-    "infository": "https://github.com/pablof7z/dvm-references",
+    "repository": "https://github.com/pablof7z/dvm-references",
     "website": null,
     "stars": 3,
     "language": "TypeScript",
@@ -7001,17 +7001,17 @@ var data = [
     "issues": 1,
     "license": "",
     "tags": [],
-    "since": "2023-08-31T11:53:07Z",
-    "last": "2024-05-25T10:53:35Z"
+    "since": "2023-08-31",
+    "last": "2024-05-25"
   },
   {
     "nips": [
-      90
+      "NIP90"
     ],
     "category": "tools",
     "title": "nostr-dvm-ts",
     "description": "Typescript Examples of Nostr Data Vending Machines",
-    "infository": "https://github.com/Kodylow/nostr-dvm-ts",
+    "repository": "https://github.com/Kodylow/nostr-dvm-ts",
     "website": null,
     "stars": 2,
     "language": "TypeScript",
@@ -7019,17 +7019,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-07-28T19:15:18Z",
-    "last": "2023-07-28T19:18:00Z"
+    "since": "2023-07-28",
+    "last": "2023-07-28"
   },
   {
     "nips": [
-      90
+      "NIP90"
     ],
     "category": "tools",
     "title": "dvmdash",
     "description": "Monitoring and Debugging tools for AI Activity on Nostr",
-    "infository": "https://github.com/dtdannen/dvmdash",
+    "repository": "https://github.com/dtdannen/dvmdash",
     "website": "https://dvmdash.live",
     "stars": 27,
     "language": "Python",
@@ -7040,17 +7040,17 @@ var data = [
       "decentralized-ai",
       "nostr"
     ],
-    "since": "2024-01-13T14:57:26Z",
-    "last": "2025-11-25T22:20:34Z"
+    "since": "2024-01-13",
+    "last": "2025-11-25"
   },
   {
     "nips": [
-      90
+      "NIP90"
     ],
     "category": "libraries",
     "title": "nostrdvm",
     "description": "Framework to run NIP90 Nostr DVMs",
-    "infository": "https://github.com/believethehype/nostrdvm",
+    "repository": "https://github.com/believethehype/nostrdvm",
     "website": "",
     "stars": 56,
     "language": "Python",
@@ -7064,17 +7064,17 @@ var data = [
       "nostr-bot",
       "nostr-protocol"
     ],
-    "since": "2023-11-17T18:32:56Z",
-    "last": "2026-11-17T08:13:13Z"
+    "since": "2023-11-17",
+    "last": "2026-11-17"
   },
   {
     "nips": [
-      90
+      "NIP90"
     ],
     "category": "libraries",
     "title": "ezdvm",
     "description": "Simple DVM python implementation",
-    "infository": "https://github.com/dtdannen/ezdvm",
+    "repository": "https://github.com/dtdannen/ezdvm",
     "website": null,
     "stars": 5,
     "language": "Python",
@@ -7082,15 +7082,15 @@ var data = [
     "issues": 3,
     "license": "MIT",
     "tags": [],
-    "since": "2024-08-25T02:36:11Z",
-    "last": "2025-05-14T23:29:03Z"
+    "since": "2024-08-25",
+    "last": "2025-05-14"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nips",
     "description": "Nostr Implementation Possibilities",
-    "infository": "https://github.com/nostr-protocol/nips",
+    "repository": "https://github.com/nostr-protocol/nips",
     "website": "",
     "stars": 3176,
     "language": null,
@@ -7100,17 +7100,17 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-05-01T10:46:10Z",
-    "last": "2026-12-23T12:42:29Z"
+    "since": "2022-05-01",
+    "last": "2026-12-23"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostr",
     "description": "a truly censorship-resistant alternative to Twitter that has a chance of working",
-    "infository": "https://github.com/nostr-protocol/nostr",
+    "repository": "https://github.com/nostr-protocol/nostr",
     "website": "",
-    "stars": 12195,
+    "stars": 12196,
     "language": null,
     "forks": 420,
     "issues": 64,
@@ -7118,18 +7118,18 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2020-11-09T03:17:41Z",
-    "last": "2025-06-27T20:23:51Z"
+    "since": "2020-11-09",
+    "last": "2025-06-27"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostracker",
     "description": "A website dedicated to collecting information from the nostr network",
-    "infository": "https://github.com/marcodpt/nostracker",
+    "repository": "https://github.com/marcodpt/nostracker",
     "website": "https://marcodpt.github.io/nostracker/",
     "stars": 12,
-    "language": "HTML",
+    "language": "JavaScript",
     "forks": 4,
     "issues": 0,
     "license": "MIT",
@@ -7144,24 +7144,24 @@ var data = [
       "nostr-relay",
       "website"
     ],
-    "since": "2024-08-29T19:07:01Z",
-    "last": "2026-12-07T01:01:30Z"
+    "since": "2024-08-29",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      1,
-      4,
-      9,
-      11,
-      40,
-      42,
-      59,
-      65
+      "NIP01",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP40",
+      "NIP42",
+      "NIP59",
+      "NIP65"
     ],
     "category": "relays",
     "title": "chorus",
     "description": "Chorus is a nostr relay",
-    "infository": "https://github.com/mikedilger/chorus",
+    "repository": "https://github.com/mikedilger/chorus",
     "website": null,
     "stars": 85,
     "language": "Rust",
@@ -7169,32 +7169,32 @@ var data = [
     "issues": 16,
     "license": "NOASSERTION",
     "tags": [],
-    "since": "2023-10-26T20:54:44Z",
-    "last": "2026-04-29T17:21:09Z"
+    "since": "2023-10-26",
+    "last": "2026-04-29"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      12,
-      13,
-      15,
-      16,
-      20,
-      22,
-      26,
-      28,
-      33,
-      38,
-      40
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP12",
+      "NIP13",
+      "NIP15",
+      "NIP16",
+      "NIP20",
+      "NIP22",
+      "NIP26",
+      "NIP28",
+      "NIP33",
+      "NIP38",
+      "NIP40"
     ],
     "category": "relays",
     "title": "denostr",
     "description": "💪🏻 Rust-based, cloud-native Nostr relay derived from nostr-rs-relay.",
-    "infository": "https://github.com/denostr-lab/denostr",
+    "repository": "https://github.com/denostr-lab/denostr",
     "website": "https://denostr.com",
     "stars": 58,
     "language": "TypeScript",
@@ -7206,18 +7206,18 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2023-03-15T08:42:51Z",
-    "last": "2024-01-24T06:15:36Z"
+    "since": "2023-03-15",
+    "last": "2024-01-24"
   },
   {
     "nips": [
-      9,
-      11
+      "NIP09",
+      "NIP11"
     ],
     "category": "relays",
     "title": "grain",
     "description": "Go Relay Architecture for Implementing Nostr 🌾",
-    "infository": "https://github.com/0ceanSlim/grain",
+    "repository": "https://github.com/0ceanSlim/grain",
     "website": "",
     "stars": 51,
     "language": "Go",
@@ -7225,26 +7225,26 @@ var data = [
     "issues": 16,
     "license": "MIT",
     "tags": [],
-    "since": "2024-08-01T18:13:06Z",
-    "last": "2026-12-24T01:58:24Z"
+    "since": "2024-08-01",
+    "last": "2026-12-24"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      9,
-      11,
-      15,
-      16,
-      25,
-      50,
-      99
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP09",
+      "NIP11",
+      "NIP15",
+      "NIP16",
+      "NIP25",
+      "NIP50",
+      "NIP99"
     ],
     "category": "relays",
     "title": "nostpy-relay",
     "description": "A nostr relay backed by a postgresql database, run with docker-compose",
-    "infository": "https://github.com/UTXOnly/nostpy-relay",
+    "repository": "https://github.com/UTXOnly/nostpy-relay",
     "website": "",
     "stars": 25,
     "language": "Python",
@@ -7255,15 +7255,15 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2023-01-15T01:14:02Z",
-    "last": "2025-05-26T11:34:50Z"
+    "since": "2023-01-15",
+    "last": "2025-05-26"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "Nostra",
     "description": "A F# library for Nostr",
-    "infository": "https://github.com/lontivero/Nostra",
+    "repository": "https://github.com/lontivero/Nostra",
     "website": "",
     "stars": 23,
     "language": "F#",
@@ -7278,17 +7278,17 @@ var data = [
       "nostr",
       "relay"
     ],
-    "since": "2023-01-13T04:45:34Z",
-    "last": "2026-12-26T04:35:15Z"
+    "since": "2023-01-13",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      29
+      "NIP29"
     ],
     "category": "relays",
     "title": "groups-relay",
     "description": "A NIP-29 Group Chat Relay",
-    "infository": "https://github.com/max21dev/groups-relay",
+    "repository": "https://github.com/max21dev/groups-relay",
     "website": "https://relay.groups.nip29.com",
     "stars": 8,
     "language": "Go",
@@ -7303,15 +7303,15 @@ var data = [
       "nostr",
       "relay"
     ],
-    "since": "2024-08-27T15:02:00Z",
-    "last": "2025-09-17T18:36:12Z"
+    "since": "2024-08-27",
+    "last": "2025-09-17"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostr-watch",
     "description": "NIP-66 stack",
-    "infository": "https://github.com/sandwichfarm/nostr-watch",
+    "repository": "https://github.com/sandwichfarm/nostr-watch",
     "website": "https://nostr.watch",
     "stars": 199,
     "language": "TypeScript",
@@ -7323,15 +7323,15 @@ var data = [
       "nostr",
       "nostr-relay"
     ],
-    "since": "2022-11-24T11:19:11Z",
-    "last": "2026-12-26T12:50:15Z"
+    "since": "2022-11-24",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "Agora",
     "description": "Follow your interests across Mastodon, Bluesky, Nostr, and Threads",
-    "infository": "https://github.com/ghobs91/Agora",
+    "repository": "https://github.com/ghobs91/Agora",
     "website": "https://agorasocial.app",
     "stars": 19,
     "language": "JavaScript",
@@ -7347,15 +7347,15 @@ var data = [
       "nostr",
       "social-network"
     ],
-    "since": "2023-10-14T23:59:44Z",
-    "last": "2024-10-30T08:48:03Z"
+    "since": "2023-10-14",
+    "last": "2024-10-30"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "alphaama",
     "description": "A<3",
-    "infository": "https://github.com/eskema/alphaama",
+    "repository": "https://github.com/eskema/alphaama",
     "website": "https://alphaama.com",
     "stars": 33,
     "language": "JavaScript",
@@ -7365,15 +7365,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-03-28T14:20:54Z",
-    "last": "2026-08-23T12:39:15Z"
+    "since": "2022-03-28",
+    "last": "2026-08-23"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "badgr",
     "description": "nostr badges app",
-    "infository": "https://github.com/0ceanSlim/badgr",
+    "repository": "https://github.com/0ceanSlim/badgr",
     "website": null,
     "stars": 0,
     "language": "Go",
@@ -7381,17 +7381,17 @@ var data = [
     "issues": 2,
     "license": "MIT",
     "tags": [],
-    "since": "2024-08-12T02:47:44Z",
-    "last": "2024-09-20T20:15:42Z"
+    "since": "2024-08-12",
+    "last": "2024-09-20"
   },
   {
     "nips": [
-      46
+      "NIP46"
     ],
     "category": "clients",
     "title": "BlazeJump",
     "description": null,
-    "infository": "https://github.com/drmikesamy/BlazeJump",
+    "repository": "https://github.com/drmikesamy/BlazeJump",
     "website": null,
     "stars": 5,
     "language": "C#",
@@ -7399,15 +7399,15 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2023-09-05T13:27:23Z",
-    "last": "2025-11-09T15:15:05Z"
+    "since": "2023-09-05",
+    "last": "2025-11-09"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "legacy-chat",
     "description": "A port of Coracle's chat functionality to a standalone app",
-    "infository": "https://github.com/coracle-social/legacy-chat",
+    "repository": "https://github.com/coracle-social/legacy-chat",
     "website": "https://chat.coracle.social",
     "stars": 1,
     "language": "Svelte",
@@ -7417,17 +7417,17 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-09-25T20:00:17Z",
-    "last": "2023-09-25T20:00:28Z"
+    "since": "2023-09-25",
+    "last": "2023-09-25"
   },
   {
     "nips": [
-      4
+      "NIP04"
     ],
     "category": "clients",
     "title": "legacy-dms",
     "description": "A port of Coracle's NIP 04 DM functionality to a standalone app",
-    "infository": "https://github.com/coracle-social/legacy-dms",
+    "repository": "https://github.com/coracle-social/legacy-dms",
     "website": null,
     "stars": 1,
     "language": "Svelte",
@@ -7435,15 +7435,15 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-12-08T17:40:58Z",
-    "last": "2023-12-13T21:19:40Z"
+    "since": "2023-12-08",
+    "last": "2023-12-13"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "danmakustr",
     "description": "一款去中心化的弹幕插件，支持 YouTube (A decentralized danmaku extension, supporting YouTube)",
-    "infository": "https://github.com/CodyTseng/danmakustr",
+    "repository": "https://github.com/CodyTseng/danmakustr",
     "website": "https://danmaku.nostr-relay.app/",
     "stars": 48,
     "language": "TypeScript",
@@ -7457,15 +7457,15 @@ var data = [
       "decentralized",
       "nostr"
     ],
-    "since": "2024-04-18T15:23:54Z",
-    "last": "2026-04-30T10:29:02Z"
+    "since": "2024-04-18",
+    "last": "2026-04-30"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "mindmachine",
     "description": "A \"Layer 2\" replicated state machine built with Bitcoin and Nostr, used to track the state of Stackerstan",
-    "infository": "https://github.com/Stackerstan/mindmachine",
+    "repository": "https://github.com/Stackerstan/mindmachine",
     "website": "https://stackerstan.org",
     "stars": 12,
     "language": "Go",
@@ -7473,15 +7473,15 @@ var data = [
     "issues": 3,
     "license": "MPL-2.0",
     "tags": [],
-    "since": "2022-12-16T06:12:02Z",
-    "last": "2023-03-08T20:20:46Z"
+    "since": "2022-12-16",
+    "last": "2023-03-08"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "habla",
     "description": null,
-    "infository": "https://github.com/verbiricha/habla",
+    "repository": "https://github.com/verbiricha/habla",
     "website": "https://habla.news",
     "stars": 23,
     "language": "JavaScript",
@@ -7489,18 +7489,18 @@ var data = [
     "issues": 15,
     "license": "GPL-3.0",
     "tags": [],
-    "since": "2023-02-19T19:32:32Z",
-    "last": "2023-04-29T02:17:53Z"
+    "since": "2023-02-19",
+    "last": "2023-04-29"
   },
   {
     "nips": [
-      5,
-      42
+      "NIP05",
+      "NIP42"
     ],
     "category": "informations",
     "title": "Nostr-Clients-Features-List",
     "description": "List of Nostr clients and whether they support the different features/NIP's or not",
-    "infository": "https://github.com/vishalxl/Nostr-Clients-Features-List",
+    "repository": "https://github.com/vishalxl/Nostr-Clients-Features-List",
     "website": "",
     "stars": 176,
     "language": null,
@@ -7511,15 +7511,15 @@ var data = [
       "nostr",
       "wiki"
     ],
-    "since": "2022-10-01T12:33:42Z",
-    "last": "2026-04-11T14:34:14Z"
+    "since": "2022-10-01",
+    "last": "2026-04-11"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "clients",
     "description": "Feature matrix for nostr clients",
-    "infository": "https://github.com/nostorg/clients",
+    "repository": "https://github.com/nostorg/clients",
     "website": "https://nostorg.github.io/clients/",
     "stars": 20,
     "language": "SCSS",
@@ -7529,28 +7529,28 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-08-07T16:08:49Z",
-    "last": "2024-05-23T18:44:08Z"
+    "since": "2023-08-07",
+    "last": "2024-05-23"
   },
   {
     "nips": [
-      1,
-      4,
-      18,
-      42,
-      57,
-      89,
-      90,
-      7,
-      46,
-      65,
-      47,
-      96
+      "NIP01",
+      "NIP04",
+      "NIP18",
+      "NIP42",
+      "NIP57",
+      "NIP89",
+      "NIP90",
+      "NIP07",
+      "NIP46",
+      "NIP65",
+      "NIP47",
+      "NIP96"
     ],
     "category": "libraries",
     "title": "ndk",
     "description": "Nostr Development Kit with outbox-model support",
-    "infository": "https://github.com/nostr-dev-kit/ndk",
+    "repository": "https://github.com/nostr-dev-kit/ndk",
     "website": "https://nostr-dev-kit.github.io/ndk/",
     "stars": 456,
     "language": "TypeScript",
@@ -7562,20 +7562,20 @@ var data = [
       "nostr",
       "nostr-dev-kit"
     ],
-    "since": "2023-03-16T17:55:15Z",
-    "last": "2026-04-16T11:59:17Z"
+    "since": "2023-03-16",
+    "last": "2026-04-16"
   },
   {
     "nips": [
-      1,
-      2,
-      4,
-      19
+      "NIP01",
+      "NIP02",
+      "NIP04",
+      "NIP19"
     ],
     "category": "clients",
     "title": "nostr",
     "description": "Asynchronous Nostr client in Ruby",
-    "infository": "https://github.com/wilsonsilva/nostr",
+    "repository": "https://github.com/wilsonsilva/nostr",
     "website": "https://nostr-ruby.com",
     "stars": 29,
     "language": "Ruby",
@@ -7593,15 +7593,15 @@ var data = [
       "ruby",
       "rubygem"
     ],
-    "since": "2023-01-06T04:26:48Z",
-    "last": "2026-11-22T16:19:54Z"
+    "since": "2023-01-06",
+    "last": "2026-11-22"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nipf",
     "description": "NOSTR facilities downloader",
-    "infository": "https://github.com/ionextdebug/nipf",
+    "repository": "https://github.com/ionextdebug/nipf",
     "website": null,
     "stars": 2,
     "language": "Python",
@@ -7609,17 +7609,17 @@ var data = [
     "issues": 0,
     "license": "MIT",
     "tags": [],
-    "since": "2023-12-31T12:08:39Z",
-    "last": "2023-12-31T12:22:35Z"
+    "since": "2023-12-31",
+    "last": "2023-12-31"
   },
   {
     "nips": [
-      5
+      "NIP05"
     ],
     "category": "tools",
     "title": "nanostr",
     "description": "NIP-05 ID service",
-    "infository": "https://github.com/xbol0/nanostr",
+    "repository": "https://github.com/xbol0/nanostr",
     "website": "",
     "stars": 6,
     "language": "TypeScript",
@@ -7630,17 +7630,17 @@ var data = [
       "deno",
       "nostr"
     ],
-    "since": "2023-02-08T01:29:51Z",
-    "last": "2023-02-08T10:47:04Z"
+    "since": "2023-02-08",
+    "last": "2023-02-08"
   },
   {
     "nips": [
-      5
+      "NIP05"
     ],
     "category": "tools",
     "title": "nostr-address-provider",
     "description": "Web based nostr address provider",
-    "infository": "https://github.com/jigglycrumb/nostr-address-provider",
+    "repository": "https://github.com/jigglycrumb/nostr-address-provider",
     "website": "https://zaps.lol",
     "stars": 41,
     "language": "TypeScript",
@@ -7657,17 +7657,17 @@ var data = [
       "web",
       "website"
     ],
-    "since": "2023-01-07T19:19:06Z",
-    "last": "2026-02-17T18:54:36Z"
+    "since": "2023-01-07",
+    "last": "2026-02-17"
   },
   {
     "nips": [
-      5
+      "NIP05"
     ],
     "category": "tools",
     "title": "nostr-nip05-service",
     "description": "Nostr NIP-05 identifier service for nip05.nostrprotocol.net",
-    "infository": "https://github.com/KiPSOFT/nostr-nip05-service",
+    "repository": "https://github.com/KiPSOFT/nostr-nip05-service",
     "website": "https://nip05.nostrprotocol.net",
     "stars": 12,
     "language": "TypeScript",
@@ -7680,15 +7680,15 @@ var data = [
       "nip05",
       "nostr"
     ],
-    "since": "2023-01-15T21:05:40Z",
-    "last": "2023-12-23T21:35:03Z"
+    "since": "2023-01-15",
+    "last": "2023-12-23"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "crusty-n3xb",
     "description": "Rust based core library that implements the n3xB protocol",
-    "infository": "https://github.com/nobu-maeda/crusty-n3xb",
+    "repository": "https://github.com/nobu-maeda/crusty-n3xb",
     "website": "https://n3xb.io",
     "stars": 2,
     "language": "Rust",
@@ -7696,15 +7696,15 @@ var data = [
     "issues": 1,
     "license": "",
     "tags": [],
-    "since": "2023-03-13T03:48:46Z",
-    "last": "2024-07-23T02:32:43Z"
+    "since": "2023-03-13",
+    "last": "2024-07-23"
   },
   {
     "nips": [],
     "category": "clients",
     "title": "mostro-cli",
     "description": "Mostro P2P cli client",
-    "infository": "https://github.com/MostroP2P/mostro-cli",
+    "repository": "https://github.com/MostroP2P/mostro-cli",
     "website": "",
     "stars": 42,
     "language": "Rust",
@@ -7718,20 +7718,20 @@ var data = [
       "nostr",
       "rust"
     ],
-    "since": "2022-12-29T13:47:50Z",
-    "last": "2026-12-04T14:26:11Z"
+    "since": "2022-12-29",
+    "last": "2026-12-04"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "app-monorepo",
     "description": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.",
-    "infository": "https://github.com/OneKeyHQ/app-monorepo",
+    "repository": "https://github.com/OneKeyHQ/app-monorepo",
     "website": "https://onekey.so",
     "stars": 2495,
     "language": "TypeScript",
     "forks": 552,
-    "issues": 201,
+    "issues": 202,
     "license": "NOASSERTION",
     "tags": [
       "android",
@@ -7754,15 +7754,15 @@ var data = [
       "wallet",
       "web"
     ],
-    "since": "2021-11-22T14:54:51Z",
-    "last": "2026-12-26T04:49:49Z"
+    "since": "2021-11-22",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "lnbits",
     "description": "LNbits, free and open-source Lightning wallet and accounts system.",
-    "infository": "https://github.com/lnbits/lnbits",
+    "repository": "https://github.com/lnbits/lnbits",
     "website": "https://lnbits.com",
     "stars": 1253,
     "language": "Python",
@@ -7776,18 +7776,18 @@ var data = [
       "lnurl",
       "lnurl-atm"
     ],
-    "since": "2019-12-09T21:38:28Z",
-    "last": "2026-12-25T14:42:07Z"
+    "since": "2019-12-09",
+    "last": "2026-12-25"
   },
   {
     "nips": [
-      5,
-      57
+      "NIP05",
+      "NIP57"
     ],
     "category": "tools",
     "title": "nostdress",
     "description": "Lightning addresses server based on satdress. Adapted to work with Nostr features (NIP05, NIP57)",
-    "infository": "https://github.com/believethehype/nostdress",
+    "repository": "https://github.com/believethehype/nostdress",
     "website": "",
     "stars": 54,
     "language": "Go",
@@ -7798,15 +7798,15 @@ var data = [
       "lightning",
       "nostr"
     ],
-    "since": "2023-03-01T12:06:31Z",
-    "last": "2025-05-02T14:09:39Z"
+    "since": "2023-03-01",
+    "last": "2025-05-02"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "zeus",
     "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
-    "infository": "https://github.com/ZeusLN/zeus",
+    "repository": "https://github.com/ZeusLN/zeus",
     "website": "https://ZeusLN.com",
     "stars": 1414,
     "language": "TypeScript",
@@ -7833,17 +7833,17 @@ var data = [
       "self-custody",
       "typescript"
     ],
-    "since": "2019-02-16T20:58:09Z",
-    "last": "2026-12-26T13:58:41Z"
+    "since": "2019-02-16",
+    "last": "2026-12-26"
   },
   {
     "nips": [
-      57
+      "NIP57"
     ],
     "category": "tools",
     "title": "zap_server",
     "description": "An LNURL server to fetch invoices from a tor hosted Bitcoin lightning node, specifically made for NOSTR zaps",
-    "infository": "https://github.com/UTXOnly/zap_server",
+    "repository": "https://github.com/UTXOnly/zap_server",
     "website": "",
     "stars": 2,
     "language": "Python",
@@ -7851,19 +7851,19 @@ var data = [
     "issues": 1,
     "license": "MIT",
     "tags": [],
-    "since": "2023-11-25T01:41:37Z",
-    "last": "2024-04-06T20:52:26Z"
+    "since": "2023-11-25",
+    "last": "2024-04-06"
   },
   {
     "nips": [
-      20,
-      65,
-      11
+      "NIP20",
+      "NIP65",
+      "NIP11"
     ],
     "category": "relays",
     "title": "strfry_personal_docker",
     "description": "strfry personal nostr relay config supporting NIP-20 & NIP-65 via Docker",
-    "infository": "https://github.com/pjv/strfry_personal_docker",
+    "repository": "https://github.com/pjv/strfry_personal_docker",
     "website": "",
     "stars": 12,
     "language": "Python",
@@ -7873,15 +7873,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-03-05T13:43:57Z",
-    "last": "2023-10-20T11:03:35Z"
+    "since": "2023-03-05",
+    "last": "2023-10-20"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "INOSTA-Nostr-Img-Service",
     "description": "INOSTR - Nostr Image Uploader",
-    "infository": "https://github.com/johnongit/INOSTA-Nostr-Img-Service",
+    "repository": "https://github.com/johnongit/INOSTA-Nostr-Img-Service",
     "website": "",
     "stars": 11,
     "language": "JavaScript",
@@ -7892,15 +7892,15 @@ var data = [
       "nostr",
       "serverless"
     ],
-    "since": "2023-01-08T09:53:42Z",
-    "last": "2023-02-01T11:34:02Z"
+    "since": "2023-01-08",
+    "last": "2023-02-01"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "logseq-nostr-sync",
     "description": "This extension for Logseq allows you to send Direct Messages to a specific public key and download them to your journal based on the creation date.",
-    "infository": "https://github.com/KoalaSat/logseq-nostr-sync",
+    "repository": "https://github.com/KoalaSat/logseq-nostr-sync",
     "website": "",
     "stars": 13,
     "language": "TypeScript",
@@ -7913,15 +7913,15 @@ var data = [
       "logseq-plugin",
       "nostr"
     ],
-    "since": "2023-10-23T10:42:20Z",
-    "last": "2025-07-30T14:23:35Z"
+    "since": "2023-10-23",
+    "last": "2025-07-30"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr_icons",
     "description": "Purple, white, and black icons in various formats designed for nostr.",
-    "infository": "https://github.com/satscoffee/nostr_icons",
+    "repository": "https://github.com/satscoffee/nostr_icons",
     "website": "https://github.com/satscoffee/nostr_icons",
     "stars": 49,
     "language": null,
@@ -7933,17 +7933,17 @@ var data = [
       "icon-pack",
       "nostr"
     ],
-    "since": "2023-02-10T01:50:20Z",
-    "last": "2026-06-02T23:08:54Z"
+    "since": "2023-02-10",
+    "last": "2026-06-02"
   },
   {
     "nips": [
-      7
+      "NIP07"
     ],
     "category": "clients",
     "title": "nostr-playground",
     "description": "JSON-based Nostr web client written in plain JavaScript.",
-    "infository": "https://github.com/SnowCait/nostr-playground",
+    "repository": "https://github.com/SnowCait/nostr-playground",
     "website": "https://snowcait.github.io/nostr-playground/",
     "stars": 9,
     "language": null,
@@ -7953,15 +7953,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-02-13T18:39:47Z",
-    "last": "2026-04-25T11:00:48Z"
+    "since": "2023-02-13",
+    "last": "2026-04-25"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostr-ruby-playground",
     "description": "A ruby playground to learn the Nostr protocol",
-    "infository": "https://github.com/dtonon/nostr-ruby-playground",
+    "repository": "https://github.com/dtonon/nostr-ruby-playground",
     "website": "",
     "stars": 20,
     "language": "Ruby",
@@ -7973,15 +7973,15 @@ var data = [
       "nostr-protocol",
       "ruby"
     ],
-    "since": "2022-11-11T13:17:18Z",
-    "last": "2022-12-18T20:56:27Z"
+    "since": "2022-11-11",
+    "last": "2022-12-18"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostr-book",
     "description": "NIPs compiled into a readable book",
-    "infository": "https://github.com/adamdecaf/nostr-book",
+    "repository": "https://github.com/adamdecaf/nostr-book",
     "website": "https://nostr-book.org",
     "stars": 13,
     "language": "Shell",
@@ -8000,15 +8000,15 @@ var data = [
       "nostr-relay",
       "pandoc"
     ],
-    "since": "2024-05-09T19:15:25Z",
-    "last": "2026-12-26T12:08:16Z"
+    "since": "2024-05-09",
+    "last": "2026-12-26"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostr-logo",
     "description": "Logo and icons for the Nostr protocol.",
-    "infository": "https://github.com/mbarulli/nostr-logo",
+    "repository": "https://github.com/mbarulli/nostr-logo",
     "website": null,
     "stars": 65,
     "language": null,
@@ -8016,15 +8016,15 @@ var data = [
     "issues": 1,
     "license": "CC0-1.0",
     "tags": [],
-    "since": "2023-05-23T18:20:59Z",
-    "last": "2025-03-14T14:06:56Z"
+    "since": "2023-05-23",
+    "last": "2025-03-14"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostrability",
     "description": "Left curve nostr broken stuff and interoperability tracker",
-    "infository": "https://github.com/nostrability/nostrability",
+    "repository": "https://github.com/nostrability/nostrability",
     "website": "",
     "stars": 84,
     "language": "HTML",
@@ -8040,15 +8040,15 @@ var data = [
       "nostr",
       "nwc"
     ],
-    "since": "2023-11-26T15:29:57Z",
-    "last": "2026-04-02T07:46:02Z"
+    "since": "2023-11-26",
+    "last": "2026-04-02"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "vanilla-js-nostr",
     "description": "A demo of posting and viewing a feed in nostr using vanilla javascript",
-    "infository": "https://github.com/supertestnet/vanilla-js-nostr",
+    "repository": "https://github.com/supertestnet/vanilla-js-nostr",
     "website": null,
     "stars": 29,
     "language": "HTML",
@@ -8056,15 +8056,15 @@ var data = [
     "issues": 1,
     "license": "",
     "tags": [],
-    "since": "2022-02-24T12:09:38Z",
-    "last": "2026-05-09T21:10:26Z"
+    "since": "2022-02-24",
+    "last": "2026-05-09"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "awesome-nostr-japan",
     "description": "Awesome nostr in Japan. Software, Web service, Clients, Bots created by Japanese.",
-    "infository": "https://github.com/nostr-jp/awesome-nostr-japan",
+    "repository": "https://github.com/nostr-jp/awesome-nostr-japan",
     "website": "https://awesome.nostr-jp.org",
     "stars": 158,
     "language": "HTML",
@@ -8077,15 +8077,15 @@ var data = [
       "japanese",
       "nostr"
     ],
-    "since": "2023-04-01T00:14:40Z",
-    "last": "2026-12-23T05:13:17Z"
+    "since": "2023-04-01",
+    "last": "2026-12-23"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "awesome-nostr-possibilities",
     "description": "Nostr will fail if it stays just another social media protocol. This repo lists ideas for non-social-media applications.",
-    "infository": "https://github.com/orthzar/awesome-nostr-possibilities",
+    "repository": "https://github.com/orthzar/awesome-nostr-possibilities",
     "website": null,
     "stars": 6,
     "language": null,
@@ -8093,20 +8093,20 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-08-16T20:13:37Z",
-    "last": "2023-11-09T04:36:18Z"
+    "since": "2023-08-16",
+    "last": "2023-11-09"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "zapstore",
     "description": "The private app store",
-    "infository": "https://github.com/zapstore/zapstore",
+    "repository": "https://github.com/zapstore/zapstore",
     "website": "https://zapstore.dev",
     "stars": 782,
     "language": "Kotlin",
     "forks": 41,
-    "issues": 17,
+    "issues": 18,
     "license": "MIT",
     "tags": [
       "android",
@@ -8124,15 +8124,15 @@ var data = [
       "social-graph",
       "weboftrust"
     ],
-    "since": "2024-02-21T11:13:12Z",
-    "last": "2026-12-09T21:22:33Z"
+    "since": "2024-02-21",
+    "last": "2026-12-09"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "nostr-address-book",
     "description": "nostr address book - a public directory of nostr addresses ",
-    "infository": "https://github.com/aitechguy/nostr-address-book",
+    "repository": "https://github.com/aitechguy/nostr-address-book",
     "website": null,
     "stars": 32,
     "language": null,
@@ -8140,15 +8140,15 @@ var data = [
     "issues": 5,
     "license": "MIT",
     "tags": [],
-    "since": "2023-03-05T06:04:35Z",
-    "last": "2024-07-06T03:54:48Z"
+    "since": "2023-03-05",
+    "last": "2024-07-06"
   },
   {
     "nips": [],
     "category": "libraries",
     "title": "rust-nostr",
     "description": "The Stage 2 building block to reach the dream of DSNs with Bitcoin DeFi",
-    "infository": "https://github.com/rajarshimaitra/rust-nostr",
+    "repository": "https://github.com/rajarshimaitra/rust-nostr",
     "website": "",
     "stars": 130,
     "language": "Rust",
@@ -8156,15 +8156,15 @@ var data = [
     "issues": 4,
     "license": "MIT",
     "tags": [],
-    "since": "2022-01-22T08:08:12Z",
-    "last": "2022-12-26T22:53:06Z"
+    "since": "2022-01-22",
+    "last": "2022-12-26"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "persian-nostr-book",
     "description": "a nostr book written in persian.",
-    "infository": "https://github.com/kehiy/persian-nostr-book",
+    "repository": "https://github.com/kehiy/persian-nostr-book",
     "website": "http://pnb.kehiy.net/",
     "stars": 13,
     "language": "Markdown",
@@ -8177,17 +8177,17 @@ var data = [
       "nostr",
       "persian"
     ],
-    "since": "2024-08-23T17:13:59Z",
-    "last": "2025-05-16T12:57:45Z"
+    "since": "2024-08-23",
+    "last": "2025-05-16"
   },
   {
     "nips": [
-      29
+      "NIP29"
     ],
     "category": "relays",
     "title": "relay29",
     "description": "NIP-29 relay",
-    "infository": "https://github.com/fiatjaf/relay29",
+    "repository": "https://github.com/fiatjaf/relay29",
     "website": "",
     "stars": 29,
     "language": "Go",
@@ -8197,18 +8197,18 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-11-05T02:14:03Z",
-    "last": "2026-03-29T15:38:02Z"
+    "since": "2023-11-05",
+    "last": "2026-03-29"
   },
   {
     "nips": [
-      11,
-      86
+      "NIP11",
+      "NIP86"
     ],
     "category": "libraries",
     "title": "khatru",
     "description": "a framework for making custom Nostr relays",
-    "infository": "https://github.com/fiatjaf/khatru",
+    "repository": "https://github.com/fiatjaf/khatru",
     "website": "https://khatru.nostr.technology/",
     "stars": 137,
     "language": "Go",
@@ -8218,15 +8218,15 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2023-08-07T21:43:04Z",
-    "last": "2025-09-22T19:56:10Z"
+    "since": "2023-08-07",
+    "last": "2025-09-22"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "primal-caching-service",
     "description": "Latest development moved to https://github.com/PrimalHQ/primal-server | Primal’s caching service for Nostr connects to the specified set of relays, collects all events in real time, stores them locally, and makes them available to nostr clients through a web socket-based API.",
-    "infository": "https://github.com/PrimalHQ/primal-caching-service",
+    "repository": "https://github.com/PrimalHQ/primal-caching-service",
     "website": "https://primal.net",
     "stars": 85,
     "language": "Julia",
@@ -8240,17 +8240,17 @@ var data = [
       "nostr",
       "scaling"
     ],
-    "since": "2023-05-10T12:56:20Z",
-    "last": "2024-07-16T13:59:34Z"
+    "since": "2023-05-10",
+    "last": "2024-07-16"
   },
   {
     "nips": [
-      96
+      "NIP96"
     ],
     "category": "informations",
     "title": "NIP96-compatible-servers",
     "description": "List of media servers supported by NIP96",
-    "infository": "https://github.com/quentintaranpino/NIP96-compatible-servers",
+    "repository": "https://github.com/quentintaranpino/NIP96-compatible-servers",
     "website": null,
     "stars": 16,
     "language": null,
@@ -8258,15 +8258,15 @@ var data = [
     "issues": 0,
     "license": "",
     "tags": [],
-    "since": "2023-10-24T07:29:00Z",
-    "last": "2024-05-21T07:24:38Z"
+    "since": "2023-10-24",
+    "last": "2024-05-21"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "blossom",
     "description": "Blobs stored simply on mediaservers",
-    "infository": "https://github.com/hzrd149/blossom",
+    "repository": "https://github.com/hzrd149/blossom",
     "website": "",
     "stars": 331,
     "language": null,
@@ -8274,15 +8274,15 @@ var data = [
     "issues": 25,
     "license": "Unlicense",
     "tags": [],
-    "since": "2024-02-20T18:15:25Z",
-    "last": "2026-11-22T02:22:25Z"
+    "since": "2024-02-20",
+    "last": "2026-11-22"
   },
   {
     "nips": [],
     "category": "tools",
     "title": "nostrdice",
     "description": null,
-    "infository": "https://github.com/nostrdice/nostrdice",
+    "repository": "https://github.com/nostrdice/nostrdice",
     "website": null,
     "stars": 12,
     "language": "Rust",
@@ -8290,15 +8290,15 @@ var data = [
     "issues": 4,
     "license": "MIT",
     "tags": [],
-    "since": "2024-07-19T14:01:43Z",
-    "last": "2025-01-22T10:38:44Z"
+    "since": "2024-07-19",
+    "last": "2025-01-22"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "Nostr-Relay-Setup-Guide",
     "description": "A complete step by step setup guide for Nostr relay based on nostr-rs-relay",
-    "infository": "https://github.com/BlockChainCaffe/Nostr-Relay-Setup-Guide",
+    "repository": "https://github.com/BlockChainCaffe/Nostr-Relay-Setup-Guide",
     "website": null,
     "stars": 112,
     "language": null,
@@ -8306,15 +8306,15 @@ var data = [
     "issues": 8,
     "license": "",
     "tags": [],
-    "since": "2023-01-09T13:14:01Z",
-    "last": "2023-03-03T08:19:00Z"
+    "since": "2023-01-09",
+    "last": "2023-03-03"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "Nostr-Website-Button-Design",
     "description": "Here are the high definition JPEG and SVG versions of my Nostr icon/logo attempt. Motivation came from needing a a Nostr social button for a website I am working on. Maybe this icon will catch on and become a standard through social approval and network effect. ",
-    "infository": "https://github.com/SovrynMatt/Nostr-Website-Button-Design",
+    "repository": "https://github.com/SovrynMatt/Nostr-Website-Button-Design",
     "website": "",
     "stars": 90,
     "language": null,
@@ -8322,15 +8322,15 @@ var data = [
     "issues": 4,
     "license": "",
     "tags": [],
-    "since": "2023-02-17T16:25:24Z",
-    "last": "2023-11-25T04:54:56Z"
+    "since": "2023-02-17",
+    "last": "2023-11-25"
   },
   {
     "nips": [],
     "category": "informations",
     "title": "awesome-nostr",
     "description": "nostr.net - awesome-nostr is a collection of projects and resources built on nostr to help developers and users find new things ",
-    "infository": "https://github.com/aljazceru/awesome-nostr",
+    "repository": "https://github.com/aljazceru/awesome-nostr",
     "website": "https://nostr.net/",
     "stars": 2993,
     "language": "JavaScript",
@@ -8340,7 +8340,7 @@ var data = [
     "tags": [
       "nostr"
     ],
-    "since": "2022-01-22T21:35:00Z",
-    "last": "2026-12-26T09:23:25Z"
+    "since": "2022-01-22",
+    "last": "2026-12-26"
   }
 ]

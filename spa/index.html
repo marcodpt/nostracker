@@ -121,13 +121,14 @@
         <div class="card-body">
           <h4 class="card-title">
             <a
-              href:="ref"
+              href:="url"
               class="text-reset text-decoration-none"
               text:="title"
             ></a>
             <span class="float-end fs-6">
               <view-badge
-                href="#/languages/"
+                if:="language"
+                href="#/language/"
                 href:="language"
                 info:="language"
                 context="primary"
@@ -135,35 +136,34 @@
               <view-badge
                 href:="repository"
                 info:="stars"
-                context="warning"
                 icon="star"
+                context="warning"
               ></view-badge>
               <view-badge
                 href:="repository"
                 info:="forks"
-                context="light"
                 icon="code-fork"
+                context="light"
               ></view-badge>
               <view-badge
                 href:="repository"
                 info:="issues"
-                context="danger"
                 icon="circle-exclamation"
+                context="danger"
               ></view-badge>
               <view-badge
-                with:="taxonomies"
-                each:="license"
-                href:="path"
-                info:="title"
-                context="dark"
+                href="#/license/"
+                href:="license"
+                info:="license"
                 icon="book"
+                context="dark"
               ></view-badge>
             </span>
           </h4>
           <br not:="count"/>
           <p if:="repository" class="card-text">
             <p text:="description" class="lead"></p>
-            <div if:="hasDate">
+            <div>
               <span
                 if:="since"
               >Created At: <template text:="since"></template></span>
@@ -172,26 +172,24 @@
                 class="float-end"
               >Last Commit: <template text:="last"></template></span>
             </div>
-            <template with:="taxonomies">
-              <template with:="nips">
-                <br if:="0"/>
-              </template>
+            <div>
               <view-badge
                 each:="nips"
-                href:="path"
-                info:="title"
+                href="#/nips/"
+                href:=""
+                info:=""
                 context="success"
               ></view-badge>
-              <template with:="tags">
-                <br if:="0"/>
-              </template>
+            </div>
+            <div>
               <view-badge
                 each:="tags"
-                href:="path"
-                info:="title"
+                href="#/tags/"
+                href:=""
+                info:=""
                 context="info"
               ></view-badge>
-            </template>
+            </div>
           </p>
         </div>
       </div>

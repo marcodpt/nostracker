@@ -23,20 +23,20 @@ def github(repo: str):
         with urllib.request.urlopen(req) as response:
             data = json.loads(response.read().decode("utf-8"))
             info = {}
-            info["nips"] = repo.get("nips", [])
+            info["nips"] = [f"NIP{nip:02}" for nip in repo.get("nips", [])]
             info["category"] = repo.get("category", "")
             info["title"] = data.get("name", "")
             info["description"] = data.get("description", "")
-            info["infository"] = data.get("html_url", "")
-            info["website"] = data.get("homepage", "")
+            info["repository"] = data.get("html_url", "")
+            info["url"] = data["homepage"] or data["html_url"] or ""
             info["stars"] = data.get("stargazers_count", 0)
             info["language"] = data.get("language", "")
             info["forks"] = data.get("forks_count", 0)
             info["issues"] = data.get("open_issues", 0)
             info["license"] = (data["license"] or {}).get("spdx_id", "")
             info["tags"] = data.get("topics", [])
-            info["since"] = data.get("created_at", "")
-            info["last"] = data.get("pushed_at", "")
+            info["since"] = data.get("created_at", "")[:10]
+            info["last"] = data.get("pushed_at", "")[:10]
             return info
     except urllib.error.HTTPError as e:
         print(f"[{repo['gh']}] {e.code} {e.reason}")
