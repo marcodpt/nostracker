@@ -13,7 +13,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
     <link id="theme" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/cyborg/bootstrap.min.css">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    <script src="app.js"></script>
+    <script src="data.js"></script>
+    <script type="module" src="app.js"></script>
   </head>
   <body class="min-vh-100 d-flex flex-column">
     <nav class="
@@ -89,12 +90,122 @@
         </a>
       </div>
     </footer>
-    <template id="view-home">
+    <template id="view-list">
       <h1 class="title">
         <i class:="icon"></i>
         <template text:="title"></template>
       </h1>
       <p class="lead" text:="description"></p>
+      <div class="list-group">
+        <a
+          each:="items"
+          href:="href"
+          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
+        >
+          <div>
+            <span class="fw-bold" text:="title"></span>
+            <span
+              class="badge text-bg-dark rounded-pill float-end"
+              text:="count"
+            ></span>
+          </div>
+          <span text:="description"></span>
+        </a>
+      </div>
+    </template>
+    <template id="view-repo">
+      <h1 class="title">
+        <template text:="title"></template>
+      </h1>
+      <div class="card my-3" each:="repos">
+        <div class="card-body">
+          <h4 class="card-title">
+            <a
+              href:="ref"
+              class="text-reset text-decoration-none"
+              text:="title"
+            ></a>
+            <span class="float-end fs-6">
+              <view-badge
+                href="#/languages/"
+                href:="language"
+                info:="language"
+                context="primary"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="stars"
+                context="warning"
+                icon="star"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="forks"
+                context="light"
+                icon="code-fork"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="issues"
+                context="danger"
+                icon="circle-exclamation"
+              ></view-badge>
+              <view-badge
+                with:="taxonomies"
+                each:="license"
+                href:="path"
+                info:="title"
+                context="dark"
+                icon="book"
+              ></view-badge>
+            </span>
+          </h4>
+          <br not:="count"/>
+          <p if:="repository" class="card-text">
+            <p text:="description" class="lead"></p>
+            <div if:="hasDate">
+              <span
+                if:="since"
+              >Created At: <template text:="since"></template></span>
+              <span
+                if:="last"
+                class="float-end"
+              >Last Commit: <template text:="last"></template></span>
+            </div>
+            <template with:="taxonomies">
+              <template with:="nips">
+                <br if:="0"/>
+              </template>
+              <view-badge
+                each:="nips"
+                href:="path"
+                info:="title"
+                context="success"
+              ></view-badge>
+              <template with:="tags">
+                <br if:="0"/>
+              </template>
+              <view-badge
+                each:="tags"
+                href:="path"
+                info:="title"
+                context="info"
+              ></view-badge>
+            </template>
+          </p>
+        </div>
+      </div>
+    </template>
+    <template id="view-badge">
+      <a
+        href:="href"
+        if:="info"
+        class="badge text-decoration-none text-bg-"
+        class:="context"
+      >
+        <i if:="icon" class="fa-solid fa-" class:="icon"></i>
+        <span text:="info"></span>
+      </a>
     </template>
   </body>
 </html>
