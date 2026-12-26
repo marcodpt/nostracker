@@ -1,5 +1,8 @@
 import json
 import urllib.request
+from datetime import date
+from pathlib import Path
+import re
 
 try:
     with open("token.json", "r", encoding="utf-8") as file:
@@ -50,6 +53,17 @@ for repo in repos:
     if info is not None:
         data.append(info)
 
+data = sorted(data, key=lambda u: u["stars"], reverse=True)
+
 js = "var data = " + json.dumps(data, indent=2, ensure_ascii=False)
 with open("spa/data.js", "w", encoding="utf-8") as file:
     file.write(js)
+
+path = Path("spa/index.html")
+built = date.today().isoformat()
+
+pattern = re.compile(r"^([ \t]+Last built:).*$", re.MULTILINE)
+html = path.read_text(encoding="utf-8")
+
+html = pattern.sub(rf"\1 {built}", html, count=1)
+path.write_text(html, encoding="utf-8")

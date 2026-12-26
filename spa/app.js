@@ -84,45 +84,35 @@ spa({
       template: viewRepo,
       init: ({Params}) => ({
         title: Params.key,
-        repos: data
-          .filter(({category}) => category == Params.key)
-          .toSorted((a, b) => b.stars - a.stars)
+        repos: data.filter(({category}) => category == Params.key)
       })
     },
     '/language/:key': {
       template: viewRepo,
       init: ({Params}) => ({
         title: Params.key,
-        repos: data
-          .filter(({language}) => language == Params.key)
-          .toSorted((a, b) => b.stars - a.stars)
+        repos: data.filter(({language}) => language == Params.key)
       })
     },
     '/license/:key': {
       template: viewRepo,
       init: ({Params}) => ({
         title: Params.key,
-        repos: data
-          .filter(({license}) => license == Params.key)
-          .toSorted((a, b) => b.stars - a.stars)
+        repos: data.filter(({license}) => license == Params.key)
       })
     },
     '/nips/:key': {
       template: viewRepo,
       init: ({Params}) => ({
         title: Params.key,
-        repos: data
-          .filter(({nips}) => nips.includes(Params.key))
-          .toSorted((a, b) => b.stars - a.stars)
+        repos: data.filter(({nips}) => nips.includes(Params.key))
       })
     },
     '/tags/:key': {
       template: viewRepo,
       init: ({Params}) => ({
         title: Params.key,
-        repos: data
-          .filter(({tags}) => tags.includes(Params.key))
-          .toSorted((a, b) => b.stars - a.stars)
+        repos: data.filter(({tags}) => tags.includes(Params.key))
       })
     }
   }
