@@ -1890,7 +1890,7 @@ const data = [
     "stars": 109,
     "language": "TypeScript",
     "forks": 110,
-    "issues": 104,
+    "issues": 105,
     "license": "GPL-3.0",
     "tags": [
       "bitcoin",
@@ -6859,7 +6859,7 @@ const data = [
     "repository": "https://github.com/marcodpt/nostracker",
     "url": "https://marcodpt.github.io/nostracker/",
     "stars": 12,
-    "language": "JavaScript",
+    "language": "Python",
     "forks": 4,
     "issues": 0,
     "license": "MIT",
