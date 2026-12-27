@@ -1,6 +1,6 @@
 const data = [
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostr",
     "description": "a truly censorship-resistant alternative to Twitter that has a chance of working",
@@ -18,7 +18,7 @@ const data = [
     "last": "2025-06-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nips",
     "description": "Nostr Implementation Possibilities",
@@ -27,25 +27,25 @@ const data = [
     "stars": 3177,
     "language": null,
     "forks": 828,
-    "issues": 796,
+    "issues": 795,
     "license": "",
     "tags": [
       "nostr"
     ],
     "since": "2022-05-01",
-    "last": "2026-12-23"
+    "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "awesome-nostr",
     "description": "nostr.net - awesome-nostr is a collection of projects and resources built on nostr to help developers and users find new things ",
     "repository": "https://github.com/aljazceru/awesome-nostr",
     "url": "https://nostr.net/",
-    "stars": 2993,
+    "stars": 2994,
     "language": "JavaScript",
-    "forks": 457,
-    "issues": 5,
+    "forks": 458,
+    "issues": 6,
     "license": "",
     "tags": [
       "nostr"
@@ -54,7 +54,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -92,7 +92,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "app-monorepo",
     "description": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.",
@@ -128,7 +128,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-04",
       "NIP-08",
@@ -160,7 +160,7 @@ const data = [
     "last": "2026-09-11"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -240,7 +240,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "zeus",
     "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
@@ -275,7 +275,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "lnbits",
     "description": "LNbits, free and open-source Lightning wallet and accounts system.",
@@ -297,7 +297,7 @@ const data = [
     "last": "2026-12-25"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -348,7 +348,7 @@ const data = [
     "last": "2026-10-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-05",
       "NIP-06",
@@ -388,7 +388,7 @@ const data = [
     "stars": 859,
     "language": "TypeScript",
     "forks": 240,
-    "issues": 38,
+    "issues": 37,
     "license": "Unlicense",
     "tags": [
       "nostr"
@@ -397,7 +397,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -436,7 +436,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "zapstore",
     "description": "The private app store",
@@ -467,7 +467,7 @@ const data = [
     "last": "2026-12-09"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -499,7 +499,7 @@ const data = [
     "last": "2026-12-23"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -534,7 +534,7 @@ const data = [
     "last": "2024-10-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "minds",
     "description": "mirror of https://gitlab.com/minds/minds",
@@ -571,7 +571,7 @@ const data = [
     "last": "2024-10-31"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-05",
@@ -605,7 +605,7 @@ const data = [
     "last": "2026-11-20"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr",
     "description": "Rust implementation of the nostr protocol, high-level client library, Nostr Wallet Connect and more.",
@@ -635,7 +635,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -666,7 +666,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "granary",
     "description": "💬 The social web translator",
@@ -699,7 +699,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-04",
       "NIP-18",
@@ -732,7 +732,7 @@ const data = [
     "last": "2026-04-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr_console",
     "description": "Nostr console is a RETIRED ( as of early 2026), open-source twitter-like social network, direct chat app and group chat all bundled into one program. Built on the decentralized Nostr protocol.",
@@ -756,7 +756,7 @@ const data = [
     "last": "2026-02-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nak",
     "description": "a command line tool for doing all things nostr",
@@ -775,7 +775,7 @@ const data = [
     "last": "2026-12-15"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05",
       "NIP-42"
     ],
@@ -803,7 +803,7 @@ const data = [
     "last": "2025-02-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -825,7 +825,7 @@ const data = [
     "last": "2026-03-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-05",
       "NIP-06",
@@ -864,7 +864,7 @@ const data = [
     "last": "2025-11-15"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-46"
     ],
     "category": "tools",
@@ -872,9 +872,9 @@ const data = [
     "description": null,
     "repository": "https://github.com/greenart7c3/Amber",
     "url": "https://github.com/greenart7c3/Amber",
-    "stars": 374,
+    "stars": 375,
     "language": "Kotlin",
-    "forks": 41,
+    "forks": 42,
     "issues": 5,
     "license": "MIT",
     "tags": [
@@ -885,7 +885,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-50",
       "NIP-05",
       "NIP-65",
@@ -925,7 +925,7 @@ const data = [
     "last": "2026-12-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -984,7 +984,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "mostro",
     "description": "Lightning Network peer-to-peer exchange platform on Nostr",
@@ -1008,7 +1008,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "relayer",
     "description": "A Nostr relay server framework.",
@@ -1027,7 +1027,7 @@ const data = [
     "last": "2026-12-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "blossom",
     "description": "Blobs stored simply on mediaservers",
@@ -1043,7 +1043,7 @@ const data = [
     "last": "2026-11-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "more-speech",
     "description": "A Nostr browser in Clojure.  ",
@@ -1064,7 +1064,7 @@ const data = [
     "last": "2024-02-06"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-13"
     ],
     "category": "tools",
@@ -1086,7 +1086,7 @@ const data = [
     "last": "2024-11-15"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "primal-web-app",
     "description": "Primal's web app for Nostr, as experienced on primal.net. ",
@@ -1107,7 +1107,7 @@ const data = [
     "last": "2026-12-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "python-nostr",
     "description": "A Python library for Nostr",
@@ -1126,7 +1126,7 @@ const data = [
     "last": "2024-08-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "noscl",
     "description": "Command line client for Nostr.",
@@ -1144,7 +1144,7 @@ const data = [
     "last": "2024-01-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "algia",
     "description": "A cli application for nostr",
@@ -1164,7 +1164,7 @@ const data = [
     "last": "2026-11-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostrudel",
     "description": "A sandbox for exploring nostr",
@@ -1183,7 +1183,7 @@ const data = [
     "last": "2026-12-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "locus",
     "description": "[DISCONTINUED / NO LONGER MAINTAINED] Share your location end-to-end encrypted on decentralized servers using Nostr.",
@@ -1215,7 +1215,7 @@ const data = [
     "last": "2024-09-11"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "cloudseeder",
     "description": "One-click install internet appliances that operate on your terms. Transform your home computer into a sovereign and secure cloud.",
@@ -1235,7 +1235,7 @@ const data = [
     "last": "2025-06-10"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostr-watch",
     "description": "NIP-66 stack",
@@ -1255,7 +1255,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "oracolo",
     "description": "A minimalist Nostr blog that consists of a single html file",
@@ -1274,7 +1274,7 @@ const data = [
     "last": "2026-08-11"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "clients",
@@ -1285,7 +1285,7 @@ const data = [
     "stars": 187,
     "language": "TypeScript",
     "forks": 33,
-    "issues": 114,
+    "issues": 112,
     "license": "AGPL-3.0",
     "tags": [
       "nostr"
@@ -1294,7 +1294,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05",
       "NIP-42"
     ],
@@ -1316,7 +1316,7 @@ const data = [
     "last": "2026-04-11"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-18",
       "NIP-94",
@@ -1342,7 +1342,7 @@ const data = [
     "last": "2026-12-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "NostrChat",
     "description": "NostrChat is one of the most decentralized chat apps ever built.",
@@ -1363,7 +1363,7 @@ const data = [
     "last": "2024-05-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "awesome-nostr-japan",
     "description": "Awesome nostr in Japan. Software, Web service, Clients, Bots created by Japanese.",
@@ -1384,7 +1384,7 @@ const data = [
     "last": "2026-12-23"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "blastr",
     "description": "A nostr cloudflare workers proxy relay that publishes to all known relays",
@@ -1407,7 +1407,7 @@ const data = [
     "last": "2024-01-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-46"
     ],
     "category": "tools",
@@ -1427,7 +1427,7 @@ const data = [
     "last": "2025-10-15"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-05",
@@ -1469,7 +1469,7 @@ const data = [
     "last": "2025-07-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr.directory",
     "description": "Find people you know from other social media sites on nostr",
@@ -1487,7 +1487,7 @@ const data = [
     "last": "2026-11-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nsecbunkerd",
     "description": "Coinbase for nostr",
@@ -1505,7 +1505,7 @@ const data = [
     "last": "2026-06-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-15",
       "NIP-33",
       "NIP-04",
@@ -1526,7 +1526,7 @@ const data = [
     "last": "2026-11-16"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-11",
       "NIP-86"
     ],
@@ -1547,7 +1547,7 @@ const data = [
     "last": "2025-09-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "NNostr",
     "description": "A Nostr Relay and Client written in C#",
@@ -1565,7 +1565,7 @@ const data = [
     "last": "2026-08-18"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "rust-nostr",
     "description": "The Stage 2 building block to reach the dream of DSNs with Bitcoin DeFi",
@@ -1581,7 +1581,7 @@ const data = [
     "last": "2022-12-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -1620,7 +1620,7 @@ const data = [
     "last": "2026-12-23"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -1682,7 +1682,7 @@ const data = [
     "last": "2026-05-27"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-34"
     ],
     "category": "clients",
@@ -1700,7 +1700,7 @@ const data = [
     "last": "2025-11-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "sendstr-web",
     "description": "Sendstr is an open source end-to-end encrypted shared clipboard app built on top of Nostr.",
@@ -1718,7 +1718,7 @@ const data = [
     "last": "2023-01-12"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -1740,7 +1740,7 @@ const data = [
     "last": "2026-12-09"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "satellite-web",
     "description": "Satellite nostr client",
@@ -1758,7 +1758,7 @@ const data = [
     "last": "2024-02-05"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -1793,7 +1793,7 @@ const data = [
     "last": "2026-06-18"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostril",
     "description": "A cli util for generating nostr events",
@@ -1811,7 +1811,7 @@ const data = [
     "last": "2025-12-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "Nostr-Relay-Setup-Guide",
     "description": "A complete step by step setup guide for Nostr relay based on nostr-rs-relay",
@@ -1827,7 +1827,7 @@ const data = [
     "last": "2023-03-03"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "branle",
     "description": "A Twitter-like Nostr client made with Quasar",
@@ -1847,7 +1847,7 @@ const data = [
     "last": "2023-02-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-relay-tray",
     "description": "A nostr relay for desktop, available on macOS, Windows, and Linux.",
@@ -1868,7 +1868,7 @@ const data = [
     "last": "2026-08-30"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-02",
       "NIP-04",
       "NIP-07",
@@ -1890,7 +1890,7 @@ const data = [
     "stars": 109,
     "language": "TypeScript",
     "forks": 110,
-    "issues": 101,
+    "issues": 104,
     "license": "GPL-3.0",
     "tags": [
       "bitcoin",
@@ -1903,15 +1903,15 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "bostr",
     "description": "A nostr relay bouncer",
     "repository": "https://github.com/Yonle/bostr",
     "url": "https://github.com/Yonle/bostr",
-    "stars": 105,
+    "stars": 106,
     "language": "JavaScript",
-    "forks": 13,
+    "forks": 14,
     "issues": 0,
     "license": "BSD-3-Clause",
     "tags": [
@@ -1924,7 +1924,7 @@ const data = [
     "last": "2025-09-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "servus",
     "description": "Minimalist social media server",
@@ -1954,7 +1954,7 @@ const data = [
     "last": "2026-11-18"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostur-ios-public",
     "description": "A nostr client for iOS",
@@ -1967,10 +1967,10 @@ const data = [
     "license": "GPL-3.0",
     "tags": [],
     "since": "2023-07-13",
-    "last": "2026-12-24"
+    "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "astral",
     "description": "Nostr client made with Quasar",
@@ -1988,7 +1988,7 @@ const data = [
     "last": "2023-02-20"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "notestack",
     "description": "📓 Decentralized blogging platform using Nostr relays w/ ⚡ lightning tips",
@@ -2011,7 +2011,7 @@ const data = [
     "last": "2026-03-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "Lightning.Pub",
     "description": "The Nostr Native Lightning node, share your node with nostr accounts and connect easily to webapps.",
@@ -2034,7 +2034,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-webhost",
     "description": "Web hosting solution using nostr. ",
@@ -2050,7 +2050,7 @@ const data = [
     "last": "2025-12-03"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nws",
     "description": "NWS - enable TCP on Nostr ",
@@ -2070,7 +2070,7 @@ const data = [
     "last": "2025-10-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-writer",
     "description": "Publish seamlessly from Obsidian to Nostr",
@@ -2089,7 +2089,7 @@ const data = [
     "last": "2025-08-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "s0str",
     "description": "A private nostr relay",
@@ -2107,7 +2107,7 @@ const data = [
     "last": "2023-01-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -2149,7 +2149,7 @@ const data = [
     "last": "2026-11-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "Nostr-Website-Button-Design",
     "description": "Here are the high definition JPEG and SVG versions of my Nostr icon/logo attempt. Motivation came from needing a a Nostr social button for a website I am working on. Maybe this icon will catch on and become a standard through social approval and network effect. ",
@@ -2165,7 +2165,7 @@ const data = [
     "last": "2023-11-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "wot-relay",
     "description": "archiving every note in your web of trust",
@@ -2181,7 +2181,7 @@ const data = [
     "last": "2026-11-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "Nosky",
     "description": "A native Android client for Nostr",
@@ -2202,7 +2202,7 @@ const data = [
     "last": "2024-11-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "rabbit",
     "description": "🐰 A nostr client like TweetDeck",
@@ -2220,7 +2220,7 @@ const data = [
     "last": "2026-11-29"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-15",
       "NIP-99"
     ],
@@ -2248,7 +2248,7 @@ const data = [
     "last": "2024-03-30"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -2288,7 +2288,7 @@ const data = [
     "last": "2023-06-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "key-generator",
     "description": null,
@@ -2309,7 +2309,7 @@ const data = [
     "last": "2026-08-13"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-react",
     "description": "React hooks for the Nostr protocol",
@@ -2329,7 +2329,7 @@ const data = [
     "last": "2024-02-20"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-04",
       "NIP-09",
@@ -2354,7 +2354,7 @@ const data = [
     "last": "2026-04-29"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "primal-caching-service",
     "description": "Latest development moved to https://github.com/PrimalHQ/primal-server | Primal’s caching service for Nostr connects to the specified set of relays, collects all events in real time, stores them locally, and makes them available to nostr clients through a web socket-based API.",
@@ -2376,7 +2376,7 @@ const data = [
     "last": "2024-07-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostrability",
     "description": "Left curve nostr broken stuff and interoperability tracker",
@@ -2400,7 +2400,7 @@ const data = [
     "last": "2026-04-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "clients",
@@ -2418,7 +2418,7 @@ const data = [
     "last": "2026-12-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-07"
     ],
@@ -2448,7 +2448,7 @@ const data = [
     "last": "2023-04-23"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-commander-rs",
     "description": "simple but convenient CLI-based Nostr client app for following users and sending DMs",
@@ -2474,7 +2474,7 @@ const data = [
     "last": "2024-10-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "ditto",
     "description": "Your content. Your vibe. Your rules.",
@@ -2492,7 +2492,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-js",
     "description": "nodejs nostr library",
@@ -2510,7 +2510,7 @@ const data = [
     "last": "2026-03-03"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -2543,7 +2543,7 @@ const data = [
     "last": "2025-08-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-crdt",
     "description": "Use nostr for collaborative, decentralized, local-first applications with the Nostr-CRDT Yjs provider.",
@@ -2559,7 +2559,7 @@ const data = [
     "last": "2023-03-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-tool",
     "description": "A simple CLI to send nostr events",
@@ -2581,7 +2581,7 @@ const data = [
     "last": "2024-09-22"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -2613,7 +2613,7 @@ const data = [
     "last": "2026-08-10"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01"
     ],
     "category": "libraries",
@@ -2634,7 +2634,7 @@ const data = [
     "last": "2026-12-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "flycat-web",
     "description": "nostr client to Exit Toxic Internet",
@@ -2655,7 +2655,7 @@ const data = [
     "last": "2024-02-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostui",
     "description": "A TUI client for Nostr",
@@ -2676,7 +2676,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "pinstr",
     "description": "Decentralized, free, and open-source social network built on top of the Nostr Protocol for curating and sharing interests with the world.",
@@ -2697,7 +2697,7 @@ const data = [
     "last": "2024-06-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-05",
@@ -2732,7 +2732,7 @@ const data = [
     "last": "2025-04-20"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "bija",
     "description": null,
@@ -2750,7 +2750,7 @@ const data = [
     "last": "2023-08-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nblog",
     "description": "self-host nostr ghost blog",
@@ -2770,7 +2770,7 @@ const data = [
     "last": "2023-11-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-07"
     ],
@@ -2791,7 +2791,7 @@ const data = [
     "last": "2025-02-11"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "n3xb",
     "description": "naive nostr nym exchange for Bitcoin - An open protocol for decentralized Bitcoin exchanging and a global common order book",
@@ -2807,7 +2807,7 @@ const data = [
     "last": "2024-07-23"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "futr",
     "description": "nostr client app written in haskell and qt5",
@@ -2828,7 +2828,7 @@ const data = [
     "last": "2026-09-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-46"
     ],
     "category": "tools",
@@ -2852,7 +2852,7 @@ const data = [
     "last": "2023-12-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostr-logo",
     "description": "Logo and icons for the Nostr protocol.",
@@ -2868,7 +2868,7 @@ const data = [
     "last": "2025-03-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "nostr-relay",
     "description": "nostr relay",
@@ -2892,7 +2892,7 @@ const data = [
     "last": "2026-12-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "jesterui",
     "description": "Chess over nostr · https://jesterui.github.io",
@@ -2911,7 +2911,7 @@ const data = [
     "last": "2024-05-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "hamstr",
     "description": "A twitter-style Nostr web client",
@@ -2929,7 +2929,7 @@ const data = [
     "last": "2023-07-28"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -2958,7 +2958,7 @@ const data = [
     "last": "2026-11-22"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -3005,7 +3005,7 @@ const data = [
     "last": "2026-12-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "habla.news",
     "description": null,
@@ -3024,7 +3024,7 @@ const data = [
     "last": "2025-07-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "hivetalksfu",
     "description": "Vanilla HiveTalk - Nostr + Lightning Enabled Browser based Real-time video calls.",
@@ -3047,7 +3047,7 @@ const data = [
     "last": "2026-09-24"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-06",
@@ -3085,7 +3085,7 @@ const data = [
     "last": "2025-09-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "connect",
     "description": "Nostr Connect SDK for TypeScript is a library that allows you to easily integrate Nostr Connect into your web application",
@@ -3105,7 +3105,7 @@ const data = [
     "last": "2023-12-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -3142,7 +3142,7 @@ const data = [
     "last": "2024-01-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-relaypool-ts",
     "description": "A Nostr RelayPool implementation in TypeScript using only nostr-tools library as a dependency ",
@@ -3162,7 +3162,7 @@ const data = [
     "last": "2026-08-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "rx-nostr",
     "description": "A library based on RxJS, which allows Nostr applications to easily communicate with relays.",
@@ -3182,7 +3182,7 @@ const data = [
     "last": "2026-10-12"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "notebin",
     "description": "✂️ Decentralized code snippets w/ ⚡ lightning tips",
@@ -3205,7 +3205,7 @@ const data = [
     "last": "2025-12-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-proxy",
     "description": "Nostr proxy: save you WS connections",
@@ -3223,7 +3223,7 @@ const data = [
     "last": "2024-06-01"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -3260,7 +3260,7 @@ const data = [
     "last": "2024-01-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "nostrpy",
     "description": "python code and utilities for the nostr protocol WIP",
@@ -3279,7 +3279,7 @@ const data = [
     "last": "2023-01-25"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-04"
     ],
@@ -3302,7 +3302,7 @@ const data = [
     "last": "2026-12-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-hooks",
     "description": "React hooks for developing Nostr clients. It's simple yet intelligent.",
@@ -3328,7 +3328,7 @@ const data = [
     "last": "2025-03-06"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -3364,7 +3364,7 @@ const data = [
     "last": "2025-01-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "linktr-nostr",
     "description": "A Nostr-based application to create, manage and discover link lists, show notes and other stuff.",
@@ -3385,7 +3385,7 @@ const data = [
     "last": "2026-11-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-90"
     ],
     "category": "libraries",
@@ -3409,7 +3409,7 @@ const data = [
     "last": "2026-11-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrtool",
     "description": null,
@@ -3429,7 +3429,7 @@ const data = [
     "last": "2023-08-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-fetch",
     "description": "A utility library that allows JS/TS apps to effortlessly fetch past events from Nostr relays.",
@@ -3449,7 +3449,7 @@ const data = [
     "last": "2025-01-06"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "clients",
@@ -3475,7 +3475,7 @@ const data = [
     "last": "2026-12-16"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -3497,7 +3497,7 @@ const data = [
     "last": "2023-09-16"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05",
       "NIP-57"
     ],
@@ -3519,7 +3519,7 @@ const data = [
     "last": "2025-05-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "meshtastic-bridge",
     "description": null,
@@ -3535,7 +3535,7 @@ const data = [
     "last": "2024-09-24"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -3619,7 +3619,7 @@ const data = [
     "last": "2026-12-25"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -3644,7 +3644,7 @@ const data = [
     "last": "2026-02-14"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-09",
       "NIP-11"
     ],
@@ -3663,7 +3663,7 @@ const data = [
     "last": "2026-12-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "matrix-nostr-bridge",
     "description": "Bridge between Matrix and Nostr communication protocols",
@@ -3689,7 +3689,7 @@ const data = [
     "last": "2022-12-15"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -3718,7 +3718,7 @@ const data = [
     "last": "2024-08-18"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "monstr",
     "description": "python library for nostr WIP",
@@ -3737,7 +3737,7 @@ const data = [
     "last": "2024-07-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-bot",
     "description": "Nostr bot library for Rust",
@@ -3757,7 +3757,7 @@ const data = [
     "last": "2023-06-03"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "memberapp.github.io",
     "description": "Member (Peer-To-Peer Public Platform for Uncensorable Discussion)",
@@ -3773,7 +3773,7 @@ const data = [
     "last": "2024-09-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "lightningnetworkstores.github.io",
     "description": "Repository of lightning network stores",
@@ -3792,7 +3792,7 @@ const data = [
     "last": "2023-03-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr_icons",
     "description": "Purple, white, and black icons in various formats designed for nostr.",
@@ -3812,7 +3812,7 @@ const data = [
     "last": "2026-06-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-ruby",
     "description": "A ruby library to interact with the Nostr Protocol",
@@ -3832,7 +3832,7 @@ const data = [
     "last": "2026-08-10"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "create-osty",
     "description": "Framework for building Nostr web applications.",
@@ -3852,7 +3852,7 @@ const data = [
     "last": "2025-05-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "danmakustr",
     "description": "一款去中心化的弹幕插件，支持 YouTube (A decentralized danmaku extension, supporting YouTube)",
@@ -3874,7 +3874,7 @@ const data = [
     "last": "2026-04-30"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "listr",
     "description": "Listr is the best way to create, manage, and browse Nostr lists.",
@@ -3890,7 +3890,7 @@ const data = [
     "last": "2026-10-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "danmakustr",
     "description": "一款去中心化的弹幕插件，支持 YouTube (A decentralized danmaku extension, supporting YouTube)",
@@ -3912,7 +3912,7 @@ const data = [
     "last": "2026-04-30"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "dispute",
     "description": "A cross-platform client for Nostr",
@@ -3932,7 +3932,7 @@ const data = [
     "last": "2026-04-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nosbin",
     "description": "nostr pastebin",
@@ -3952,7 +3952,7 @@ const data = [
     "last": "2024-02-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-emitter",
     "description": "An end-to-end group encrypted event emitter, built on the Nostr protocol.",
@@ -3977,7 +3977,7 @@ const data = [
     "last": "2023-02-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "wallet2",
     "description": "Connect to Lightning Nodes via NOSTR",
@@ -3998,7 +3998,7 @@ const data = [
     "last": "2026-12-20"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -4016,7 +4016,7 @@ const data = [
     "last": "2026-06-07"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-09",
       "NIP-11",
@@ -4047,7 +4047,7 @@ const data = [
     "last": "2023-09-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrp2p",
     "description": "Pure Peer-to-Peer Distributed Microblogging System on NAT Transparent Overlay Network",
@@ -4074,7 +4074,7 @@ const data = [
     "last": "2025-12-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -4107,7 +4107,7 @@ const data = [
     "last": "2023-04-08"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -4134,7 +4134,7 @@ const data = [
     "last": "2023-10-13"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-profile-manager",
     "description": "Lightweight typescript micro app for basic nostr profile management",
@@ -4150,7 +4150,7 @@ const data = [
     "last": "2025-08-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrogen",
     "description": "simple nostr vanity address generator",
@@ -4170,7 +4170,7 @@ const data = [
     "last": "2024-03-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-05",
@@ -4198,7 +4198,7 @@ const data = [
     "last": "2025-07-06"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-26",
       "NIP-46"
     ],
@@ -4222,7 +4222,7 @@ const data = [
     "last": "2023-06-15"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nashboard",
     "description": "A Nostr network dashboard",
@@ -4240,7 +4240,7 @@ const data = [
     "last": "2023-08-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "daisy",
     "description": "nostr react-native mobile client ",
@@ -4258,7 +4258,7 @@ const data = [
     "last": "2023-02-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "mostro-cli",
     "description": "Mostro P2P cli client",
@@ -4280,7 +4280,7 @@ const data = [
     "last": "2026-12-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "cagliostr",
     "description": "nostr relay written in C++",
@@ -4304,7 +4304,7 @@ const data = [
     "last": "2026-12-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05"
     ],
     "category": "tools",
@@ -4331,7 +4331,7 @@ const data = [
     "last": "2026-02-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "rsslay",
     "description": "A Nostr relay that creates profiles from RSS or Atom feeds and emits items as Nostr events",
@@ -4353,7 +4353,7 @@ const data = [
     "last": "2023-12-15"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "smtp-nostr-gateway",
     "description": "SMTP to Nostr NIP-04 Gateway",
@@ -4373,7 +4373,7 @@ const data = [
     "last": "2024-06-19"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-53",
       "NIP-98",
       "NIP-57"
@@ -4396,7 +4396,7 @@ const data = [
     "last": "2026-11-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-07"
     ],
@@ -4415,7 +4415,7 @@ const data = [
     "last": "2025-01-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-types",
     "description": "nostr protocol types for rust language development",
@@ -4433,7 +4433,7 @@ const data = [
     "last": "2026-06-14"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-07"
     ],
@@ -4452,7 +4452,7 @@ const data = [
     "last": "2026-01-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "nostrss",
     "description": "Stream rss feeds onto nostr protocol",
@@ -4473,7 +4473,7 @@ const data = [
     "last": "2026-04-23"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-44"
     ],
     "category": "libraries",
@@ -4503,7 +4503,7 @@ const data = [
     "last": "2024-12-04"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07",
       "NIP-52",
       "NIP-09",
@@ -4532,7 +4532,7 @@ const data = [
     "last": "2026-11-13"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-07"
     ],
@@ -4556,7 +4556,7 @@ const data = [
     "last": "2025-05-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-29"
     ],
     "category": "clients",
@@ -4581,7 +4581,7 @@ const data = [
     "last": "2026-08-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "loquaz",
     "description": "A simple desktop app for encrypted direct messages on Nostr protocol",
@@ -4597,7 +4597,7 @@ const data = [
     "last": "2022-06-16"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05"
     ],
     "category": "tools",
@@ -4631,7 +4631,7 @@ const data = [
     "last": "2023-05-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01"
     ],
     "category": "clients",
@@ -4649,7 +4649,7 @@ const data = [
     "last": "2022-12-19"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-09",
@@ -4689,7 +4689,7 @@ const data = [
     "last": "2024-04-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostribe",
     "description": "Nostribe: Vibe with your tribe",
@@ -4714,7 +4714,7 @@ const data = [
     "last": "2025-05-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "ublog",
     "description": "A minimalist blog on nostr that allows anyone to easily create their own personal micro-blog.",
@@ -4733,7 +4733,7 @@ const data = [
     "last": "2024-03-10"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-17"
     ],
     "category": "tools",
@@ -4753,7 +4753,7 @@ const data = [
     "last": "2023-10-10"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-terminal",
     "description": "Connect to your computer terminal remotely from the browser. Powered by Nostr.",
@@ -4773,7 +4773,7 @@ const data = [
     "last": "2023-02-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-embed",
     "description": "Nostr embed widget for websites",
@@ -4789,7 +4789,7 @@ const data = [
     "last": "2024-08-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "alphaama",
     "description": "A<3",
@@ -4807,7 +4807,7 @@ const data = [
     "last": "2026-08-23"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostr-address-book",
     "description": "nostr address book - a public directory of nostr addresses ",
@@ -4823,7 +4823,7 @@ const data = [
     "last": "2024-07-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "nostr-filter-relay",
     "description": "A Nostr relay docker image package which filter content based on content type (SFW/NSFW), user type, language, hate speech (toxic comment), sentiment, topic, and various rules.",
@@ -4848,7 +4848,7 @@ const data = [
     "last": "2024-09-12"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-11",
       "NIP-15",
@@ -4870,7 +4870,7 @@ const data = [
     "last": "2023-02-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "bucket",
     "description": "A very simple relay for testing nostr clients",
@@ -4886,7 +4886,7 @@ const data = [
     "last": "2026-12-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "beagle.chat",
     "description": "website",
@@ -4902,7 +4902,7 @@ const data = [
     "last": "2026-06-28"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-broadcast",
     "description": null,
@@ -4918,7 +4918,7 @@ const data = [
     "last": "2024-06-10"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -4951,7 +4951,7 @@ const data = [
     "last": "2023-03-08"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -4992,7 +4992,7 @@ const data = [
     "last": "2026-04-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "Wired",
     "description": "The Wired- unstoppable free speech",
@@ -5008,7 +5008,7 @@ const data = [
     "last": "2026-08-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "OstrichGram",
     "description": "Chat Software for Nostr",
@@ -5024,7 +5024,7 @@ const data = [
     "last": "2025-09-09"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -5055,7 +5055,7 @@ const data = [
     "last": "2026-11-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "vanilla-js-nostr",
     "description": "A demo of posting and viewing a feed in nostr using vanilla javascript",
@@ -5071,7 +5071,7 @@ const data = [
     "last": "2026-05-09"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-29"
     ],
     "category": "relays",
@@ -5091,7 +5091,7 @@ const data = [
     "last": "2026-03-29"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "emon",
     "description": "encrypted messages over nostr",
@@ -5110,7 +5110,7 @@ const data = [
     "last": "2023-02-03"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -5140,7 +5140,7 @@ const data = [
     "last": "2024-01-29"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-46"
     ],
     "category": "tools",
@@ -5168,7 +5168,7 @@ const data = [
     "last": "2024-11-15"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-vanity-address-generator",
     "description": "Fast Nostr Vanity Address Generator (Windows, Linux and macOS)",
@@ -5191,7 +5191,7 @@ const data = [
     "last": "2024-09-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "nostr_client_relay",
     "description": "Nostr client and relay is a C++ engine that allows to build Nostr applications for command line, desktop or web.",
@@ -5209,7 +5209,7 @@ const data = [
     "last": "2025-11-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "welshman",
     "description": "Tools by the guy who built Coracle",
@@ -5228,7 +5228,7 @@ const data = [
     "last": "2026-11-03"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-attached",
     "description": "Open-source mobile client for the nostr-protocol",
@@ -5250,7 +5250,7 @@ const data = [
     "last": "2023-01-07"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-90"
     ],
     "category": "tools",
@@ -5271,7 +5271,7 @@ const data = [
     "last": "2025-11-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrends",
     "description": "What's trending on nostr?",
@@ -5291,7 +5291,7 @@ const data = [
     "last": "2026-10-31"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostro",
     "description": "Nostr Osint Tool 🔎 𓅦",
@@ -5314,7 +5314,7 @@ const data = [
     "last": "2023-12-11"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-90"
     ],
     "category": "tools",
@@ -5332,7 +5332,7 @@ const data = [
     "last": "2023-08-30"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -5362,7 +5362,7 @@ const data = [
     "last": "2025-05-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "denny",
     "description": "a nostr client for encrypted group chat",
@@ -5381,7 +5381,7 @@ const data = [
     "last": "2024-01-16"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02"
     ],
@@ -5403,7 +5403,7 @@ const data = [
     "last": "2023-03-10"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -5433,7 +5433,7 @@ const data = [
     "last": "2025-05-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-05",
@@ -5467,7 +5467,7 @@ const data = [
     "last": "2026-09-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "tostr",
     "description": "Bot that forwards tweets to nostr",
@@ -5488,7 +5488,7 @@ const data = [
     "last": "2023-07-06"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-04",
@@ -5520,7 +5520,7 @@ const data = [
     "last": "2023-02-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "Nostra",
     "description": "A F# library for Nostr",
@@ -5543,7 +5543,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "ndxstr-nodejs",
     "description": "Nostr indexing node proof-of-concept in NodeJS",
@@ -5563,7 +5563,7 @@ const data = [
     "last": "2023-01-29"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -5584,7 +5584,7 @@ const data = [
     "last": "2022-07-20"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "Nostra",
     "description": "A F# library for Nostr",
@@ -5607,7 +5607,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "habla",
     "description": null,
@@ -5623,7 +5623,7 @@ const data = [
     "last": "2023-04-29"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-07",
       "NIP-19",
@@ -5657,7 +5657,7 @@ const data = [
     "last": "2025-10-09"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "bostr2",
     "description": "bostr next generation",
@@ -5678,7 +5678,7 @@ const data = [
     "last": "2026-04-11"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "multiplextr",
     "description": "A dynamic relay proxy for nostr",
@@ -5698,7 +5698,7 @@ const data = [
     "last": "2023-12-13"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-control",
     "description": "A CLN Plugin you can interact with over Nostr DM",
@@ -5719,7 +5719,7 @@ const data = [
     "last": "2023-05-28"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "arcade",
     "description": "Arcade City v6 monorepo",
@@ -5743,7 +5743,7 @@ const data = [
     "last": "2022-08-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "clients",
@@ -5763,7 +5763,7 @@ const data = [
     "last": "2023-10-20"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07",
       "NIP-46",
       "NIP-19"
@@ -5792,7 +5792,7 @@ const data = [
     "last": "2026-12-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nosdump",
     "description": "A command line tool which dumps events stored in Nostr relays",
@@ -5811,7 +5811,7 @@ const data = [
     "last": "2026-12-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr",
     "description": "Send EVENT to Nostr",
@@ -5829,7 +5829,7 @@ const data = [
     "last": "2026-11-01"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-06"
     ],
     "category": "tools",
@@ -5855,7 +5855,7 @@ const data = [
     "last": "2024-05-12"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "clients",
     "description": "Feature matrix for nostr clients",
@@ -5873,7 +5873,7 @@ const data = [
     "last": "2024-05-23"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-ruby-playground",
     "description": "A ruby playground to learn the Nostr protocol",
@@ -5893,7 +5893,7 @@ const data = [
     "last": "2022-12-18"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "NostrAirTracker",
     "description": "Aka elonjet | The application allows users to monitor the position, speed, and altitude of  specified aircraft, then determine his status and publish accordingly to the Nostr Network.",
@@ -5922,7 +5922,7 @@ const data = [
     "last": "2023-05-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "chief",
     "description": "A writepolicy plugin for Strfry relays",
@@ -5943,7 +5943,7 @@ const data = [
     "last": "2024-09-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "glasnostr",
     "description": "Mine a vanity prefix for your Nostr npub",
@@ -5962,7 +5962,7 @@ const data = [
     "last": "2023-06-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "Agora",
     "description": "Follow your interests across Mastodon, Bluesky, Nostr, and Threads",
@@ -5986,7 +5986,7 @@ const data = [
     "last": "2024-10-30"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "NostrKit",
     "description": "A simple Swift library providing data types for interacting with Nostr relays.",
@@ -6007,7 +6007,7 @@ const data = [
     "last": "2024-01-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "written",
     "description": "Blog application using nostr.",
@@ -6027,7 +6027,7 @@ const data = [
     "last": "2023-07-05"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-23"
     ],
     "category": "tools",
@@ -6047,7 +6047,7 @@ const data = [
     "last": "2023-03-10"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "http-nostr-publisher",
     "description": "A Cloudflare worker to publish Nostr events to relays through a non-blocking HTTP interface",
@@ -6069,7 +6069,7 @@ const data = [
     "last": "2023-05-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrame",
     "description": "Nostrame - Nostr Signer & Account Management Extension",
@@ -6085,7 +6085,7 @@ const data = [
     "last": "2026-06-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-polls",
     "description": null,
@@ -6107,7 +6107,7 @@ const data = [
     "last": "2026-12-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-relay",
     "description": "A framework for developing a Nostr relay. (WIP) ",
@@ -6127,7 +6127,7 @@ const data = [
     "last": "2026-10-10"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "noscrypt",
     "description": "A nostr specific cryptography library written in C",
@@ -6147,7 +6147,7 @@ const data = [
     "last": "2026-11-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "wikistr",
     "description": "A \"wikipedia\" client for nostr",
@@ -6163,7 +6163,7 @@ const data = [
     "last": "2025-05-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-fzf",
     "description": "Nostr Directory - Search for usernames and channels",
@@ -6181,7 +6181,7 @@ const data = [
     "last": "2025-10-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "second.exchange",
     "description": "This is the social media platform owned by users and governed by users",
@@ -6200,7 +6200,7 @@ const data = [
     "last": "2024-04-01"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-29",
       "NIP-88"
     ],
@@ -6223,7 +6223,7 @@ const data = [
     "last": "2025-08-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-notify",
     "description": "nostr libnotify desktop notifications",
@@ -6242,7 +6242,7 @@ const data = [
     "last": "2022-11-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-following-list-util",
     "description": "NostrFlu: A tool to collect and resend following lists from relays",
@@ -6260,7 +6260,7 @@ const data = [
     "last": "2024-04-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "osint-user-discovery",
     "description": "Scripts created by AI Agents to use as tools for data collection. These are examples of Inforensics JITT (Just-In-Time Tool) Agent.",
@@ -6286,7 +6286,7 @@ const data = [
     "last": "2024-07-07"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-96"
     ],
     "category": "informations",
@@ -6304,7 +6304,7 @@ const data = [
     "last": "2024-05-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "earthly",
     "description": "Collaborative GeoJSON map editor, atlases, field sightings, and geographic stories built on Nostr (Web & Android)",
@@ -6336,7 +6336,7 @@ const data = [
     "last": "2026-12-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-rs-relay-compose",
     "description": "Docker compose deployment for nostr",
@@ -6356,7 +6356,7 @@ const data = [
     "last": "2023-02-03"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrify",
     "description": "Core Lightning plugin that sends events to Nostr",
@@ -6378,7 +6378,7 @@ const data = [
     "last": "2026-03-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -6396,7 +6396,7 @@ const data = [
     "last": "2024-07-21"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-02",
       "NIP-03",
@@ -6450,7 +6450,7 @@ const data = [
     "last": "2026-12-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nmostr",
     "description": "Nim library for Nostr",
@@ -6470,7 +6470,7 @@ const data = [
     "last": "2024-04-04"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05"
     ],
     "category": "clients",
@@ -6491,7 +6491,7 @@ const data = [
     "last": "2026-08-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "wikinostr",
     "description": "A \"wikipedia\" client for nostr",
@@ -6507,7 +6507,7 @@ const data = [
     "last": "2023-09-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "swarmstr.com",
     "description": "Swarmstr is a free and open source q&a nostr client",
@@ -6523,7 +6523,7 @@ const data = [
     "last": "2024-08-28"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-06"
     ],
     "category": "tools",
@@ -6548,7 +6548,7 @@ const data = [
     "last": "2026-12-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "secret-border",
     "description": "A safe Nostr identity generator.",
@@ -6564,7 +6564,7 @@ const data = [
     "last": "2025-02-28"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07",
       "NIP-11"
     ],
@@ -6588,7 +6588,7 @@ const data = [
     "last": "2026-01-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "mostro-core",
     "description": "common types used by mostro and clients",
@@ -6610,7 +6610,7 @@ const data = [
     "last": "2026-12-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "algia-web",
     "description": "PoC of A small resource consumption oriented Nostr Web client",
@@ -6633,7 +6633,7 @@ const data = [
     "last": "2023-10-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "electron-react-boilerplate-nostr",
     "description": "Building a nostr desktop client using electron-react-boilerplate. I hope this will be useful for others who wish to try out new ideas for decentralized ratings, reputation, and web of trust.",
@@ -6657,7 +6657,7 @@ const data = [
     "last": "2023-06-07"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-chat-widget-react",
     "description": null,
@@ -6673,7 +6673,7 @@ const data = [
     "last": "2023-02-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-playground",
     "description": "Simple and user-friendly playground for Nostr.",
@@ -6695,7 +6695,7 @@ const data = [
     "last": "2023-11-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-post-checker",
     "description": "nostr-post-checker",
@@ -6713,7 +6713,7 @@ const data = [
     "last": "2026-10-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "logseq-nostr-sync",
     "description": "This extension for Logseq allows you to send Direct Messages to a specific public key and download them to your journal based on the creation date.",
@@ -6734,7 +6734,7 @@ const data = [
     "last": "2025-07-30"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostr-book",
     "description": "NIPs compiled into a readable book",
@@ -6761,7 +6761,7 @@ const data = [
     "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "persian-nostr-book",
     "description": "a nostr book written in persian.",
@@ -6782,7 +6782,7 @@ const data = [
     "last": "2025-05-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-one",
     "description": null,
@@ -6798,7 +6798,7 @@ const data = [
     "last": "2023-07-18"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "mindmachine",
     "description": "A \"Layer 2\" replicated state machine built with Bitcoin and Nostr, used to track the state of Stackerstan",
@@ -6814,7 +6814,7 @@ const data = [
     "last": "2023-03-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "homebrew-nostr",
     "description": "Homebrew tap for nostr",
@@ -6833,7 +6833,7 @@ const data = [
     "last": "2026-11-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-action",
     "description": "Send Nostr Events from GitHub Workflows",
@@ -6852,7 +6852,7 @@ const data = [
     "last": "2025-06-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "nostracker",
     "description": "A website dedicated to collecting information from the nostr network",
@@ -6875,10 +6875,10 @@ const data = [
       "website"
     ],
     "since": "2024-08-29",
-    "last": "2026-12-26"
+    "last": "2026-12-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "mindmachine",
     "description": "A \"Layer 2\" replicated state machine built with Bitcoin and Nostr, used to track the state of Stackerstan",
@@ -6894,7 +6894,7 @@ const data = [
     "last": "2023-03-08"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05"
     ],
     "category": "tools",
@@ -6917,7 +6917,7 @@ const data = [
     "last": "2023-12-23"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-20",
       "NIP-65",
       "NIP-11"
@@ -6939,7 +6939,7 @@ const data = [
     "last": "2023-10-20"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrdice",
     "description": null,
@@ -6955,7 +6955,7 @@ const data = [
     "last": "2025-01-22"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "libraries",
@@ -6976,7 +6976,7 @@ const data = [
     "last": "2025-02-12"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostrwatch-js",
     "description": "Library for inspecting nostr relays",
@@ -6994,7 +6994,7 @@ const data = [
     "last": "2024-07-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "docstr",
     "description": "Nostr-based alternative to Google Docs with Bitcoin (Lightning) micro-payments",
@@ -7015,7 +7015,7 @@ const data = [
     "last": "2024-07-04"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05",
       "NIP-50"
     ],
@@ -7040,7 +7040,7 @@ const data = [
     "last": "2023-04-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "INOSTA-Nostr-Img-Service",
     "description": "INOSTR - Nostr Image Uploader",
@@ -7059,7 +7059,7 @@ const data = [
     "last": "2023-02-01"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "wherostr_social",
     "description": null,
@@ -7075,7 +7075,7 @@ const data = [
     "last": "2025-01-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "QNostr",
     "description": "Nostr module for Qt",
@@ -7091,7 +7091,7 @@ const data = [
     "last": "2023-07-24"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04",
       "NIP-19",
       "NIP-44"
@@ -7111,7 +7111,7 @@ const data = [
     "last": "2024-01-01"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-01",
       "NIP-06",
       "NIP-09",
@@ -7141,7 +7141,7 @@ const data = [
     "last": "2026-12-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "gnost-deflate-client",
     "description": "go nostr client implementing permessage-deflate websocket compression",
@@ -7159,7 +7159,7 @@ const data = [
     "last": "2023-02-22"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostrtime",
     "description": "A calendar app built on nostr",
@@ -7175,7 +7175,7 @@ const data = [
     "last": "2023-09-13"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-pubminer",
     "description": "A simple tool to mine nostr vanity pubkeys.",
@@ -7194,7 +7194,7 @@ const data = [
     "last": "2023-01-30"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "clients",
@@ -7220,7 +7220,7 @@ const data = [
     "last": "2024-01-01"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "clients",
@@ -7240,7 +7240,7 @@ const data = [
     "last": "2026-04-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostr-geotags",
     "description": "Given some geodata, will generate an array of standardized geo ['g'] tags for inclusion in nostr event.tags",
@@ -7268,7 +7268,7 @@ const data = [
     "last": "2025-01-14"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostromat",
     "description": null,
@@ -7286,7 +7286,7 @@ const data = [
     "last": "2023-02-02"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "votestr",
     "description": "Vote in polls using nostr and blind signatures",
@@ -7309,7 +7309,7 @@ const data = [
     "last": "2023-03-11"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrillery",
     "description": "A wrapper around Artillery to run performance tests on Nostr Relays",
@@ -7327,7 +7327,7 @@ const data = [
     "last": "2022-09-16"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -7345,7 +7345,7 @@ const data = [
     "last": "2018-08-26"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-29"
     ],
     "category": "relays",
@@ -7370,7 +7370,7 @@ const data = [
     "last": "2025-09-17"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-13"
     ],
     "category": "tools",
@@ -7394,7 +7394,7 @@ const data = [
     "last": "2025-11-17"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "nostring",
     "description": "A Nostr relay library written in Deno",
@@ -7416,7 +7416,7 @@ const data = [
     "last": "2023-04-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "schnorr_snap",
     "description": "A schnorr plugin for metamask snap, nostr supported",
@@ -7432,7 +7432,7 @@ const data = [
     "last": "2022-12-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "memestr",
     "description": "Nostr based Meme App",
@@ -7448,7 +7448,7 @@ const data = [
     "last": "2025-06-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "anonroom",
     "description": "Anonymous chat room inside Nostr",
@@ -7464,7 +7464,7 @@ const data = [
     "last": "2022-03-05"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-06",
       "NIP-19"
     ],
@@ -7487,7 +7487,7 @@ const data = [
     "last": "2025-03-29"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-06",
       "NIP-46"
     ],
@@ -7515,7 +7515,7 @@ const data = [
     "last": "2023-04-11"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "relays",
     "title": "expensive-relay",
     "description": "a nostr relay that requires a single registration payment per pubkey",
@@ -7535,7 +7535,7 @@ const data = [
     "last": "2022-08-20"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "MeShell_Nodejs",
     "description": "Nostr client for research publication",
@@ -7557,7 +7557,7 @@ const data = [
     "last": "2024-05-27"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "contact_cloud",
     "description": null,
@@ -7573,7 +7573,7 @@ const data = [
     "last": "2023-11-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "likzap",
     "description": "Nostr bot",
@@ -7594,7 +7594,7 @@ const data = [
     "last": "2023-07-23"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05"
     ],
     "category": "tools",
@@ -7615,7 +7615,7 @@ const data = [
     "last": "2023-02-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "informations",
     "title": "awesome-nostr-possibilities",
     "description": "Nostr will fail if it stays just another social media protocol. This repo lists ideas for non-social-media applications.",
@@ -7631,7 +7631,7 @@ const data = [
     "last": "2023-11-09"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "nostrawl",
     "description": "Systematically and persistently coalesce all events from a set of relays based on user-defined criteria. ",
@@ -7651,7 +7651,7 @@ const data = [
     "last": "2025-06-02"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-50",
       "NIP-05",
       "NIP-51",
@@ -7675,7 +7675,7 @@ const data = [
     "last": "2023-10-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "BlazeJump",
     "description": null,
@@ -7691,7 +7691,7 @@ const data = [
     "last": "2025-11-09"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "postr-for-nostr",
     "description": "Share your WordPress Posts to Nostr with Nostr Postr 🫂",
@@ -7707,7 +7707,7 @@ const data = [
     "last": "2026-01-12"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-wtf",
     "description": null,
@@ -7725,7 +7725,7 @@ const data = [
     "last": "2023-06-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-badges",
     "description": "Nostr Badge microservice for self-awarded badges.",
@@ -7747,7 +7747,7 @@ const data = [
     "last": "2024-08-29"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-90"
     ],
     "category": "libraries",
@@ -7765,7 +7765,7 @@ const data = [
     "last": "2025-05-14"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-46"
     ],
     "category": "clients",
@@ -7783,7 +7783,7 @@ const data = [
     "last": "2025-11-09"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "navigatr",
     "description": "A utility for scraping the nostr network",
@@ -7799,7 +7799,7 @@ const data = [
     "last": "2023-12-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "zephyr",
     "description": "A calming place to read nostr",
@@ -7817,7 +7817,7 @@ const data = [
     "last": "2023-10-09"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-05"
     ],
     "category": "tools",
@@ -7835,7 +7835,7 @@ const data = [
     "last": "2023-02-10"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "knob",
     "description": "command line tool to post text files to nostr",
@@ -7853,7 +7853,7 @@ const data = [
     "last": "2023-07-31"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-follow-bundler",
     "description": null,
@@ -7869,7 +7869,7 @@ const data = [
     "last": "2023-02-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-json-generator",
     "description": "Generate nostr.json from NIP-65 or NIP-07",
@@ -7887,7 +7887,7 @@ const data = [
     "last": "2023-10-05"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-36"
     ],
     "category": "tools",
@@ -7913,7 +7913,7 @@ const data = [
     "last": "2023-08-26"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nipy",
     "description": "A post only Python client for Nostr, Activity Pub, and BlueSky (AT)",
@@ -7929,7 +7929,7 @@ const data = [
     "last": "2024-05-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "pollstr",
     "description": "A Poll Website for Nostr",
@@ -7948,7 +7948,7 @@ const data = [
     "last": "2023-06-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostpy-cli",
     "description": "Command line nostr client",
@@ -7967,7 +7967,7 @@ const data = [
     "last": "2025-07-19"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "go-pubmine",
     "description": "Generator of key pairs which have pretty (vanity) public keys containing your favorite words. The whole process is locally done, so feel it easy to use!",
@@ -7987,7 +7987,7 @@ const data = [
     "last": "2023-02-24"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr_keygen",
     "description": "Probably the easiest way to locally generate Nostr keys. So much punk cybers in this Python script. 💻☕",
@@ -8009,7 +8009,7 @@ const data = [
     "last": "2023-11-15"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-90"
     ],
     "category": "tools",
@@ -8027,7 +8027,7 @@ const data = [
     "last": "2024-05-25"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "lumina-rocks-website",
     "description": "Lumina is a nostr client for images!",
@@ -8045,7 +8045,7 @@ const data = [
     "last": "2024-08-04"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "shipyard",
     "description": "A simple client to work with Shipyard DVM",
@@ -8065,7 +8065,7 @@ const data = [
     "last": "2024-02-08"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "cafe-society.news",
     "description": "machine learning model training tool",
@@ -8085,7 +8085,7 @@ const data = [
     "last": "2024-09-05"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nipf",
     "description": "NOSTR facilities downloader",
@@ -8101,7 +8101,7 @@ const data = [
     "last": "2023-12-31"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostrefresh",
     "description": "nostrefresh",
@@ -8119,7 +8119,7 @@ const data = [
     "last": "2024-05-28"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "scoop-nostr",
     "description": "Scoop bucket for nostr",
@@ -8138,7 +8138,7 @@ const data = [
     "last": "2026-12-16"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "undelete-my-nostr",
     "description": "Undelete my Nostr account!",
@@ -8158,7 +8158,7 @@ const data = [
     "last": "2024-01-09"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "replies",
     "description": null,
@@ -8174,7 +8174,7 @@ const data = [
     "last": "2024-01-30"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-07"
     ],
     "category": "tools",
@@ -8192,7 +8192,7 @@ const data = [
     "last": "2023-10-19"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-90"
     ],
     "category": "tools",
@@ -8210,7 +8210,7 @@ const data = [
     "last": "2023-07-28"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nipf",
     "description": "NOSTR facilities downloader",
@@ -8226,7 +8226,7 @@ const data = [
     "last": "2023-12-31"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "libraries",
     "title": "crusty-n3xb",
     "description": "Rust based core library that implements the n3xB protocol",
@@ -8242,7 +8242,7 @@ const data = [
     "last": "2024-07-23"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-57"
     ],
     "category": "tools",
@@ -8260,7 +8260,7 @@ const data = [
     "last": "2024-04-06"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "tools",
     "title": "nostr-bulk-dm",
     "description": null,
@@ -8276,7 +8276,7 @@ const data = [
     "last": "2023-07-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "nostr-pass",
     "description": "experimenting with nostr priv/pub key pairs for replacing passwords",
@@ -8292,7 +8292,7 @@ const data = [
     "last": "2022-08-21"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "legacy-chat",
     "description": "A port of Coracle's chat functionality to a standalone app",
@@ -8310,7 +8310,7 @@ const data = [
     "last": "2023-09-25"
   },
   {
-    "nips": [
+    "spec": [
       "NIP-04"
     ],
     "category": "clients",
@@ -8328,7 +8328,7 @@ const data = [
     "last": "2023-12-13"
   },
   {
-    "nips": [],
+    "spec": [],
     "category": "clients",
     "title": "badgr",
     "description": "nostr badges app",

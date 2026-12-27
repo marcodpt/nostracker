@@ -1,1471 +1,2908 @@
 [
   {
     "gh": "damus-io/damus",
-    "nips": [1, 4, 8, 10, 12, 19, 21, 25, 42, 56],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-04",
+      "NIP-08",
+      "NIP-10",
+      "NIP-12",
+      "NIP-19",
+      "NIP-21",
+      "NIP-25",
+      "NIP-42",
+      "NIP-56"
+    ]
+  },
+  {
     "gh": "vitorpamplona/amethyst",
-    "nips": [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 21, 23, 24, 25, 27, 28, 30, 31, 33, 34, 36, 37, 38, 39, 40, 42, 44, 47, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 69, 71, 72, 84, 88, 89, 90, 92, 94, 95, 96, 98, 99],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-12",
+      "NIP-14",
+      "NIP-16",
+      "NIP-17",
+      "NIP-18",
+      "NIP-19",
+      "NIP-20",
+      "NIP-21",
+      "NIP-23",
+      "NIP-24",
+      "NIP-25",
+      "NIP-27",
+      "NIP-28",
+      "NIP-30",
+      "NIP-31",
+      "NIP-33",
+      "NIP-34",
+      "NIP-36",
+      "NIP-37",
+      "NIP-38",
+      "NIP-39",
+      "NIP-40",
+      "NIP-42",
+      "NIP-44",
+      "NIP-47",
+      "NIP-49",
+      "NIP-50",
+      "NIP-51",
+      "NIP-53",
+      "NIP-54",
+      "NIP-55",
+      "NIP-56",
+      "NIP-57",
+      "NIP-58",
+      "NIP-59",
+      "NIP-69",
+      "NIP-71",
+      "NIP-72",
+      "NIP-84",
+      "NIP-88",
+      "NIP-89",
+      "NIP-90",
+      "NIP-92",
+      "NIP-94",
+      "NIP-95",
+      "NIP-96",
+      "NIP-98",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "PrimalHQ/primal-web-app",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "YakiHonne/yakihonne-web-app",
-    "nips": [1, 7, 19, 51, 23, 9, 12, 21, 2, 57, 65],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-07",
+      "NIP-19",
+      "NIP-51",
+      "NIP-23",
+      "NIP-09",
+      "NIP-12",
+      "NIP-21",
+      "NIP-02",
+      "NIP-57",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "v0l/snort",
-    "nips": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 18, 19, 21, 23, 25, 26, 27, 28, 30, 31, 36, 38, 42, 44, 46, 47, 50, 51, 53, 57, 58, 59, 65, 75, 78, 94, 96, 98],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-07",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-18",
+      "NIP-19",
+      "NIP-21",
+      "NIP-23",
+      "NIP-25",
+      "NIP-26",
+      "NIP-27",
+      "NIP-28",
+      "NIP-30",
+      "NIP-31",
+      "NIP-36",
+      "NIP-38",
+      "NIP-42",
+      "NIP-44",
+      "NIP-46",
+      "NIP-47",
+      "NIP-50",
+      "NIP-51",
+      "NIP-53",
+      "NIP-57",
+      "NIP-58",
+      "NIP-59",
+      "NIP-65",
+      "NIP-75",
+      "NIP-78",
+      "NIP-94",
+      "NIP-96",
+      "NIP-98"
+    ]
+  },
+  {
     "gh": "irislib/iris-messenger",
-    "nips": [1, 2, 3, 4, 5, 7, 8, 9, 10, 19, 20, 25, 33, 42, 50, 57],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-07",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-19",
+      "NIP-20",
+      "NIP-25",
+      "NIP-33",
+      "NIP-42",
+      "NIP-50",
+      "NIP-57"
+    ]
+  },
+  {
     "gh": "coracle-social/coracle",
-    "nips": [50, 5, 65, 32, 89, 32, 99, 52, 87, 72, 89, 89, 32, 17, 4, 24, 96, 51, 42, 51],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-50",
+      "NIP-05",
+      "NIP-65",
+      "NIP-32",
+      "NIP-89",
+      "NIP-32",
+      "NIP-99",
+      "NIP-52",
+      "NIP-87",
+      "NIP-72",
+      "NIP-89",
+      "NIP-89",
+      "NIP-32",
+      "NIP-17",
+      "NIP-04",
+      "NIP-24",
+      "NIP-96",
+      "NIP-51",
+      "NIP-42",
+      "NIP-51"
+    ]
+  },
+  {
     "gh": "unclebob/more-speech",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "planetary-social/nos",
-    "nips": [1, 2, 5, 8, 9, 10, 11, 18, 19, 23, 25, 27, 32, 40, 42, 50, 51, 56, 65, 96, 98],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-05",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-18",
+      "NIP-19",
+      "NIP-23",
+      "NIP-25",
+      "NIP-27",
+      "NIP-32",
+      "NIP-40",
+      "NIP-42",
+      "NIP-50",
+      "NIP-51",
+      "NIP-56",
+      "NIP-65",
+      "NIP-96",
+      "NIP-98"
+    ]
+  },
+  {
     "gh": "fiatjaf/noscl",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "mattn/algia",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "monlovesmango/astral",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "fiatjaf/branle",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "mikedilger/gossip",
-    "nips": [1, 2, 4, 5, 8, 9, 10, 11, 13, 14, 17, 18, 19, 21, 23, 24, 25, 26, 27, 31, 36, 42, 44, 46, 48, 49, 51, 57, 59, 65],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-14",
+      "NIP-17",
+      "NIP-18",
+      "NIP-19",
+      "NIP-21",
+      "NIP-23",
+      "NIP-24",
+      "NIP-25",
+      "NIP-26",
+      "NIP-27",
+      "NIP-31",
+      "NIP-36",
+      "NIP-42",
+      "NIP-44",
+      "NIP-46",
+      "NIP-48",
+      "NIP-49",
+      "NIP-51",
+      "NIP-57",
+      "NIP-59",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "vishalxl/nostr_console",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "KoalaSat/nostros",
-    "nips": [5, 42],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-05",
+      "NIP-42"
+    ]
+  },
+  {
     "gh": "hzrd149/nostrudel",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "lovvtide/satellite-web",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "vilm3r/sendstr-web",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "Myzel394/locus",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "mapboss/wherostr_social",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "lnbits/nostrmarket",
-    "nips": [15, 33, 4, 99],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-15",
+      "NIP-33",
+      "NIP-04",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "PlebeianTech/plebeian-market",
-    "nips": [15, 99],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-15",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "MostroP2P/mostro",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "Cameri/nostream",
-    "nips": [1, 2, 4, 9, 11, 12, 13, 15, 16, 20, 22, 28, 33, 40],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40"
+    ]
+  },
+  {
     "gh": "hoytech/strfry",
-    "nips": [1, 2, 4, 9, 11, 12, 15, 16, 20, 22, 28, 33, 40],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40"
+    ]
+  },
+  {
     "gh": "Kukks/NNostr",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "Yonle/bostr",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "rnostr/rnostr",
-    "nips": [1, 2, 4, 9, 11, 12, 13, 15, 16, 20, 22, 25, 26, 28, 33, 40, 42, 45, 50],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-25",
+      "NIP-26",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40",
+      "NIP-42",
+      "NIP-45",
+      "NIP-50"
+    ]
+  },
+  {
     "gh": "servuscms/servus",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "metasikander/s0str",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "nbd-wtf/go-nostr",
-    "nips": [4, 5, 6, 10, 11, 13, 19, 29, 31, 34, 42, 44, 46, 49, 52, 53, 54, 86, 94, 96],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-19",
+      "NIP-29",
+      "NIP-31",
+      "NIP-34",
+      "NIP-42",
+      "NIP-44",
+      "NIP-46",
+      "NIP-49",
+      "NIP-52",
+      "NIP-53",
+      "NIP-54",
+      "NIP-86",
+      "NIP-94",
+      "NIP-96"
+    ]
+  },
+  {
     "gh": "nbd-wtf/nostr-tools",
-    "nips": [4, 5, 6, 7, 10, 11, 13, 18, 19, 49, 21, 25, 27, 28, 29, 30, 39, 40, 42, 44, 46, 47, 49, 57, 58, 75, 94, 96, 98, 99],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-07",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-18",
+      "NIP-19",
+      "NIP-49",
+      "NIP-21",
+      "NIP-25",
+      "NIP-27",
+      "NIP-28",
+      "NIP-29",
+      "NIP-30",
+      "NIP-39",
+      "NIP-40",
+      "NIP-42",
+      "NIP-44",
+      "NIP-46",
+      "NIP-47",
+      "NIP-49",
+      "NIP-57",
+      "NIP-58",
+      "NIP-75",
+      "NIP-94",
+      "NIP-96",
+      "NIP-98",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "jeffthibault/python-nostr",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "fiatjaf/relayer",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "rust-nostr/nostr",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "sandwichfarm/notemine",
-    "nips": [13],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-13"
+    ]
+  },
+  {
     "gh": "fiatjaf/nos2x",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "getAlby/lightning-browser-extension",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "OneKeyHQ/app-monorepo",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "diegogurpegui/nos2x-fox",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "scsibug/nostr-rs-relay",
-    "nips": [1, 2, 5, 9, 11, 12, 15, 16, 20, 22, 28, 33, 40, 42],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-05",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40",
+      "NIP-42"
+    ]
+  },
+  {
     "gh": "8go/matrix-nostr-bridge",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "Asone/nostrss",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "piraces/rsslay",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "Cameri/smtp-nostr-gateway",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "geoffwhittington/meshtastic-bridge",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "monty888/nostrpy",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "denostr-lab/denostr",
-    "nips": [1, 2, 4, 9, 11, 12, 13, 15, 16, 20, 22, 26, 28, 33, 38, 40],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-26",
+      "NIP-28",
+      "NIP-33",
+      "NIP-38",
+      "NIP-40"
+    ]
+  },
+  {
     "gh": "Spl0itable/nosflare",
-    "nips": [1, 2, 4, 5, 9, 11, 12, 15, 16, 17, 20, 22, 33, 40],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16",
+      "NIP-17",
+      "NIP-20",
+      "NIP-22",
+      "NIP-33",
+      "NIP-40"
+    ]
+  },
+  {
     "gh": "johnny423/pyrelay",
-    "nips": [1, 2, 4, 5, 6, 7, 9, 12, 15, 20],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-07",
+      "NIP-09",
+      "NIP-12",
+      "NIP-15",
+      "NIP-20"
+    ]
+  },
+  {
     "gh": "CodyTseng/nostr-relay-nestjs",
-    "nips": [1, 2, 4, 11, 13, 22, 26, 28, 40, 42, 50],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-11",
+      "NIP-13",
+      "NIP-22",
+      "NIP-26",
+      "NIP-28",
+      "NIP-40",
+      "NIP-42",
+      "NIP-50"
+    ]
+  },
+  {
     "gh": "atdixon/me.untethr.nostr-relay",
-    "nips": [1, 2, 4, 11, 12, 15, 16, 20, 22, 42],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-42"
+    ]
+  },
+  {
     "gh": "barkyq/gnost-relay",
-    "nips": [1, 9, 11, 12, 15, 16, 20, 26, 28, 33, 40, 42],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-26",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40",
+      "NIP-42"
+    ]
+  },
+  {
     "gh": "vivganes/zapddit",
-    "nips": [1,2,5,7,27,47,57,72],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-05",
+      "NIP-07",
+      "NIP-27",
+      "NIP-47",
+      "NIP-57",
+      "NIP-72"
+    ]
+  },
+  {
     "gh": "Nostrology/astro",
-    "nips": [1, 11, 15, 16, 20],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-11",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20"
+    ]
+  },
+  {
     "gh": "Yonle/bostr2",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "coracle-social/bucket",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "mattn/cagliostr",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "haorendashu/cfrelay",
-    "nips": [1, 2, 5, 9, 11, 12, 33, 42, 45, 50, 95, 96, 98],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-05",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-33",
+      "NIP-42",
+      "NIP-45",
+      "NIP-50",
+      "NIP-95",
+      "NIP-96",
+      "NIP-98"
+    ]
+  },
+  {
     "gh": "soapbox-pub/ditto",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "lpicanco/knostr",
-    "nips": [1, 2, 4, 9, 11, 12, 15, 16, 20, 28, 50],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-28",
+      "NIP-50"
+    ]
+  },
+  {
     "gh": "monty888/monstr",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "coracle-social/multiplextr",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "atrifat/nostr-filter-relay",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "mattn/nostr-relay",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "avlo/superconductor",
-    "nips": [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 16, 18, 19, 20, 21, 22, 25, 27, 28, 30, 31, 33, 36, 38, 39, 42, 46, 48, 52, 53, 56, 57, 58, 89, 99],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-07",
+      "NIP-08",
+      "NIP-10",
+      "NIP-11",
+      "NIP-12",
+      "NIP-14",
+      "NIP-16",
+      "NIP-18",
+      "NIP-19",
+      "NIP-20",
+      "NIP-21",
+      "NIP-22",
+      "NIP-25",
+      "NIP-27",
+      "NIP-28",
+      "NIP-30",
+      "NIP-31",
+      "NIP-33",
+      "NIP-36",
+      "NIP-38",
+      "NIP-39",
+      "NIP-42",
+      "NIP-46",
+      "NIP-48",
+      "NIP-52",
+      "NIP-53",
+      "NIP-56",
+      "NIP-57",
+      "NIP-58",
+      "NIP-89",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "UTXOnly/nostpy-relay",
-    "nips": [1, 2, 4, 9, 11, 15, 16, 25, 50, 99],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-15",
+      "NIP-16",
+      "NIP-25",
+      "NIP-50",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "Giszmo/NostrPostr",
-    "nips": [1, 2, 4, 9, 11, 12, 15, 16],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-15",
+      "NIP-16"
+    ]
+  },
+  {
     "gh": "xbol0/nostring",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "Aseman-Land/QNostr",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "pedro-vicente/nostr_client_relay",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "bitvora/wot-relay",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "lnbits/arduino-nostr",
-    "nips": [1, 4],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-04"
+    ]
+  },
+  {
     "gh": "anasfik/nostr",
-    "nips": [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 18, 19, 21, 23, 24, 25, 27, 28, 30, 31, 32, 36, 38, 39, 40, 45, 47, 48, 50, 51, 52, 53, 56, 57, 58, 72, 75, 78, 84, 89, 94, 98, 99],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-06",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-14",
+      "NIP-15",
+      "NIP-18",
+      "NIP-19",
+      "NIP-21",
+      "NIP-23",
+      "NIP-24",
+      "NIP-25",
+      "NIP-27",
+      "NIP-28",
+      "NIP-30",
+      "NIP-31",
+      "NIP-32",
+      "NIP-36",
+      "NIP-38",
+      "NIP-39",
+      "NIP-40",
+      "NIP-45",
+      "NIP-47",
+      "NIP-48",
+      "NIP-50",
+      "NIP-51",
+      "NIP-52",
+      "NIP-53",
+      "NIP-56",
+      "NIP-57",
+      "NIP-58",
+      "NIP-72",
+      "NIP-75",
+      "NIP-78",
+      "NIP-84",
+      "NIP-89",
+      "NIP-94",
+      "NIP-98",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "ethicnology/dart-nostr",
-    "nips": [1, 2, 4, 5, 10, 15, 19, 20, 28, 50, 51],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-10",
+      "NIP-15",
+      "NIP-19",
+      "NIP-20",
+      "NIP-28",
+      "NIP-50",
+      "NIP-51"
+    ]
+  },
+  {
     "gh": "coracle-social/navigatr",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "penpenpng/nip07-awaiter",
-    "nips": [7],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "paulmillr/nip44",
-    "nips": [44],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-44"
+    ]
+  },
+  {
     "gh": "Gruruya/nmostr",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "0xtlt/nostr_rust",
-    "nips": [1, 2, 4, 5, 9, 11, 13, 16, 25],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-09",
+      "NIP-11",
+      "NIP-13",
+      "NIP-16",
+      "NIP-25"
+    ]
+  },
+  {
     "gh": "slaninas/nostr-bot",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "nostr-connect/connect",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "KiPSOFT/nostr-deno",
-    "nips": [1, 2, 4, 5, 8, 10, 19, 20],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-08",
+      "NIP-10",
+      "NIP-19",
+      "NIP-20"
+    ]
+  },
+  {
     "gh": "jiftechnify/nostr-fetch",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "sandwichfarm/nostrawl",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "tcheeric/nostr-java",
-    "nips": [1, 2, 3, 4, 5, 8, 9, 12, 14, 15, 20, 23, 25, 28, 30, 32, 40, 42, 44, 46, 57, 99],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-08",
+      "NIP-09",
+      "NIP-12",
+      "NIP-14",
+      "NIP-15",
+      "NIP-20",
+      "NIP-23",
+      "NIP-25",
+      "NIP-28",
+      "NIP-30",
+      "NIP-32",
+      "NIP-40",
+      "NIP-42",
+      "NIP-44",
+      "NIP-46",
+      "NIP-57",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "jb55/nostr-js",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "franzos/nostr-ts",
-    "nips": [1, 2, 4, 10, 11, 13, 14, 18, 23, 25, 36, 39, 40, 42, 45, 56, 19, 32, 57],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-14",
+      "NIP-18",
+      "NIP-23",
+      "NIP-25",
+      "NIP-36",
+      "NIP-39",
+      "NIP-40",
+      "NIP-42",
+      "NIP-45",
+      "NIP-56",
+      "NIP-19",
+      "NIP-32",
+      "NIP-57"
+    ]
+  },
+  {
     "gh": "sebdeveloper6952/amberflutter",
-    "nips": [4, 19, 44],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-04",
+      "NIP-19",
+      "NIP-44"
+    ]
+  },
+  {
     "gh": "ostyjs/nostr-hooks",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "dolu89/nostr-one",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "nostrver-se/nostr-php",
-    "nips": [1],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01"
+    ]
+  },
+  {
     "gh": "t4t5/nostr-react",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "CodyTseng/nostr-relay",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "dskvr/nostrwatch-js",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "adamritter/nostr-relaypool-ts",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "dtonon/nostr-ruby",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "mikedilger/nostr-types",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "penpenpng/nostr-typedef",
-    "nips": [7, 11],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-07",
+      "NIP-11"
+    ]
+  },
+  {
     "gh": "cnixbtc/NostrKit",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "neeboo/schnorr_snap",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "lontivero/Nostra",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "sandwichfarm/nostr-geotags",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "vnuge/noscrypt",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "ostyjs/create-osty",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "penpenpng/rx-nostr",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "theborakompanioni/nostr-spring-boot-starter",
-    "nips": [1, 6, 9, 10, 13, 24, 40, 50],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-06",
+      "NIP-09",
+      "NIP-10",
+      "NIP-13",
+      "NIP-24",
+      "NIP-40",
+      "NIP-50"
+    ]
+  },
+  {
     "gh": "MostroP2P/mostro-core",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "coracle-social/welshman",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "holgern/pynostr",
-    "nips": [1, 2, 3, 4, 5, 10, 11, 13, 15, 19, 26, 56, 65],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-10",
+      "NIP-11",
+      "NIP-13",
+      "NIP-15",
+      "NIP-19",
+      "NIP-26",
+      "NIP-56",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "ryogrid/algia-web",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "ghobs91/Agora-nostr",
-    "nips": [50, 5, 51, 42],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-50",
+      "NIP-05",
+      "NIP-51",
+      "NIP-42"
+    ]
+  },
+  {
     "gh": "ArcadeCity/arcade",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "dyegolara/nostr-attached",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "0xli/beagle.chat",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "BrightonBTC/bija",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "drmikesamy/BlazeJump",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "block-core/blockcore-notes",
-    "nips": [1, 2, 5, 6, 7, 10, 11, 19, 21, 23, 25, 27, 57, 58, 65],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-05",
+      "NIP-06",
+      "NIP-07",
+      "NIP-10",
+      "NIP-11",
+      "NIP-19",
+      "NIP-21",
+      "NIP-23",
+      "NIP-25",
+      "NIP-27",
+      "NIP-57",
+      "NIP-58",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "nodetec/notestack",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "vicariousdrama/cornychat",
-    "nips": [7, 52, 9, 53],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07",
+      "NIP-52",
+      "NIP-09",
+      "NIP-53"
+    ]
+  },
+  {
     "gh": "neb-b/daisy",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "CodyTseng/danmakustr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "denostr-lab/denny",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "carlitoplatanito/disgus",
-    "nips": [7],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "ethicnology/dispute",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "sepehr-safari/docstr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "moogmodular/earthly",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "wds4/electron-react-boilerplate-nostr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "sebastiaanwouters/emon",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "digi-monkey/flycat-web",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "abhay-raizada/nostr-forms",
-    "nips": [7],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "futrnostr/futr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "max21dev/groups",
-    "nips": [29],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-29"
+    ]
+  },
+  {
     "gh": "fiatjaf/gitstr",
-    "nips": [34],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-34"
+    ]
+  },
+  {
     "gh": "barkyq/gnost-deflate-client",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "smolgrrr/Wired",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "hivetalk/hivetalksfu",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "jesterui/jesterui",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "shocknet/Lightning.Pub",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "erskingardner/listr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "emeceve/loquaz",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "mroxso/lumina-rocks-website",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "memberapp/memberapp.github.io",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "AaruBama/memestr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "BEEBSDONE/MeShell_Nodejs",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "Minds/minds",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "chakany/nblog",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "0n4t3/nipy",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "chakany/nosbin",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "KotlinGeekDev/Nosky",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "NostrChat/NostrChat",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "nostrnests/nests",
-    "nips": [53, 98, 57],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-53",
+      "NIP-98",
+      "NIP-57"
+    ]
+  },
+  {
     "gh": "leesalminen/nostr-chat-widget-react",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "cmdruid/nostr-emitter",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "sepehr-safari/nostribe-web-client",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "sepehr-safari/nostr-playground",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "lapulpeta/Nostrid",
-    "nips": [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 19, 23, 25, 28, 33, 50, 51, 57],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-07",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-19",
+      "NIP-23",
+      "NIP-25",
+      "NIP-28",
+      "NIP-33",
+      "NIP-50",
+      "NIP-51",
+      "NIP-57"
+    ]
+  },
+  {
     "gh": "ekimber/nostromat",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "haorendashu/nostrmo",
-    "nips": [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 14, 18, 19, 21, 23, 25, 27, 29, 30, 35, 36, 42, 44, 46, 47, 50, 51, 55, 57, 58, 59, 65, 69, 71, 72, 75, 92, 94, 95, 96, 98],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-05",
+      "NIP-07",
+      "NIP-08",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-14",
+      "NIP-18",
+      "NIP-19",
+      "NIP-21",
+      "NIP-23",
+      "NIP-25",
+      "NIP-27",
+      "NIP-29",
+      "NIP-30",
+      "NIP-35",
+      "NIP-36",
+      "NIP-42",
+      "NIP-44",
+      "NIP-46",
+      "NIP-47",
+      "NIP-50",
+      "NIP-51",
+      "NIP-55",
+      "NIP-57",
+      "NIP-58",
+      "NIP-59",
+      "NIP-65",
+      "NIP-69",
+      "NIP-71",
+      "NIP-72",
+      "NIP-75",
+      "NIP-92",
+      "NIP-94",
+      "NIP-95",
+      "NIP-96",
+      "NIP-98"
+    ]
+  },
+  {
     "gh": "gzuuus/linktr-nostr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "coracle-social/nostrtime",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "pjv/nostrtium",
-    "nips": [7],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "CodyTseng/nostr-relay-tray",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "SnowCait/nostter",
-    "nips": [7],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "nostur-com/nostur-ios-public",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "akiomik/nostui",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "nodetec/notebin",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "nostrver-se/nuxstr",
-    "nips": [7, 46, 19],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07",
+      "NIP-46",
+      "NIP-19"
+    ]
+  },
+  {
     "gh": "OstrichGram/OstrichGram",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "sepehr-safari/pinstr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "joel-st/postr-for-nostr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "wds4/pretty-good",
-    "nips": [1, 2, 4, 18, 25, 32, 33],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-18",
+      "NIP-25",
+      "NIP-32",
+      "NIP-33"
+    ]
+  },
+  {
     "gh": "mroxso/pollstr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "syusui-s/rabbit",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "benthecarman/scalastr",
-    "nips": [5],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "cynsar-foundation/second.exchange",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "dextryz/shipyard",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "shocknet/wallet2",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "Stackerstan/mindmachine",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "erdaltoprak/tamga",
-    "nips": [1, 2],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02"
+    ]
+  },
+  {
     "gh": "nodetec/ublog",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "vilm3r/votestr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "github-tijlxyz/wikinostr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "fiatjaf/wikistr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "silencesoft/written",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "0xchat-app/0xchat-core",
-    "nips": [1, 2, 4, 5, 9, 10, 13, 17, 18, 19, 21, 23, 25, 27, 28, 29, 30, 33, 40, 42, 44, 47, 51, 57, 58, 59, 65, 78, 96, 98],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-09",
+      "NIP-10",
+      "NIP-13",
+      "NIP-17",
+      "NIP-18",
+      "NIP-19",
+      "NIP-21",
+      "NIP-23",
+      "NIP-25",
+      "NIP-27",
+      "NIP-28",
+      "NIP-29",
+      "NIP-30",
+      "NIP-33",
+      "NIP-40",
+      "NIP-42",
+      "NIP-44",
+      "NIP-47",
+      "NIP-51",
+      "NIP-57",
+      "NIP-58",
+      "NIP-59",
+      "NIP-65",
+      "NIP-78",
+      "NIP-96",
+      "NIP-98"
+    ]
+  },
+  {
     "gh": "pablof7z/highlighter",
-    "nips": [29, 88],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-29",
+      "NIP-88"
+    ]
+  },
+  {
     "gh": "verbiricha/habla.news",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "ptrio42/swarmstr.com",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "coracle-social/zephyr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "dluvian/voyage",
-    "nips": [1, 2, 6, 9, 10, 11, 14, 18, 19, 24, 25, 27, 34, 42, 51, 55, 65],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-06",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-14",
+      "NIP-18",
+      "NIP-19",
+      "NIP-24",
+      "NIP-25",
+      "NIP-27",
+      "NIP-34",
+      "NIP-42",
+      "NIP-51",
+      "NIP-55",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "shopstr-eng/shopstr",
-    "nips": [2, 4, 7, 9, 19, 24, 31, 60, 65, 89, 98, 99],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-02",
+      "NIP-04",
+      "NIP-07",
+      "NIP-09",
+      "NIP-19",
+      "NIP-24",
+      "NIP-31",
+      "NIP-60",
+      "NIP-65",
+      "NIP-89",
+      "NIP-98",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "vinliao/anonroom",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "MutinyWallet/blastr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "canostrical/blogsync",
-    "nips": [23],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-23"
+    ]
+  },
+  {
     "gh": "colealbon/cafe-society.news",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "ipv6rslimited/cloudseeder",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "canostrical/contact_cloud",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "snarfed/granary",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "colealbon/git-nostr",
-    "nips": [17],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-17"
+    ]
+  },
+  {
     "gh": "bennyhodl/hexynip5",
-    "nips": [5],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "nostorg/homebrew-nostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "getAlby/http-nostr-publisher",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "plantimals/knob",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "keystr/keystr-rs",
-    "nips": [26, 46],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-26",
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "lnpass/lnpass-web",
-    "nips": [6, 19],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-06",
+      "NIP-19"
+    ]
+  },
+  {
     "gh": "DanConwayDev/nostr-profile-manager",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "vinliao/nashboard",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "OpenAgentsInc/ndxstr-nodejs",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "fiatjaf/njump",
-    "nips": [1, 18, 94, 53, 23, 54, 52, 19, 5],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-01",
+      "NIP-18",
+      "NIP-94",
+      "NIP-53",
+      "NIP-23",
+      "NIP-54",
+      "NIP-52",
+      "NIP-19",
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "ionextdebug/nipf",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "jaonoctus/nip06-cli",
-    "nips": [6],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-06"
+    ]
+  },
+  {
     "gh": "jaonoctus/nip06-web",
-    "nips": [6],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-06"
+    ]
+  },
+  {
     "gh": "mdzz-club/nkcli",
-    "nips": [6, 46],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-06",
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "blakejakopovic/nostcat",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "jiftechnify/nosdump",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "Anderson-Juhasc/nostrame",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "gourcetools/NostrAirTracker",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "snow-actions/nostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "fiatjaf/nak",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "YousefED/nostr-crdt",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "gourcetools/nostreply",
-    "nips": [5, 50],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05",
+      "NIP-50"
+    ]
+  },
+  {
     "gh": "theborakompanioni/nostr-action",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "leesalminen/nostr-broadcast",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "leesalminen/nostr-bulk-dm",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "8go/nostr-commander-rs",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "blakejakopovic/nostr_delete",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "leesalminen/nostr-follow-bundler",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "jb55/nostril",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "Cameri/nostr-fzf",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "SnowCait/nostr-json-generator",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "jb55/nostr-notify",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "dolu89/nostr-proxy",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "koteitan/nostr-post-checker",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "ryogrid/nostrp2p",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "vdo/nostr-rs-relay-compose",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "blakejakopovic/nostr-spam-detection",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "cmdruid/nostr-terminal",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "0xtrr/nostr-tool",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "LightningK0ala/nostr-wtf",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "pseudozach/nostr.directory",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "melvincarvalho/nostrefresh",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "akiomik/nostrends",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "blakejakopovic/nostreq",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "heguro/nostr-following-list-util",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "lightningnetworkstores/lightningnetworkstores.github.io",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "joelklabo/nostrify",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "Cameri/nostrillery",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "r3drun3/nostro",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "Inforensics/osint-user-discovery",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "joelklabo/nostr-control",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "studiokaiji/nostr-webhost",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "kind-0/nsecbunkerd",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "jamesmagoo/nostr-writer",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "nostorg/scoop-nostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "guilhermegps/secret-border",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "gourcetools/spamster",
-    "nips": [5],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "slaninas/tostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "Yonle/undelete-my-nostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "ryogrid/NostrNIP36ImageRedirector",
-    "nips": [36],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-36"
+    ]
+  },
+  {
     "gh": "silencesoft/likzap",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "0xtrr/chief",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "neilck/nostr-badges",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "UTXOnly/nostpy-cli",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "nostrband/replies",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "kdmukai/nostrtool",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "nostrband/nostr-embed",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "yukibtc/keechain",
-    "nips": [46],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "lnbits/nostr-signing-device",
-    "nips": [46],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "nostr-connect/nostrum",
-    "nips": [46],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "greenart7c3/amber",
-    "nips": [46],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "eyelight/glasnostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "tenkoh/go-pubmine",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "TP-Lab/key-generator",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "lacaulac/nostr-pubminer",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "chawyehsu/nostr-vanity-address-generator",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "tonyinit/nostrogen",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "grunch/rana",
-    "nips": [13],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-13"
+    ]
+  },
+  {
     "gh": "B3nac/nostr_keygen",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "asmogo/nws",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "neilck/aka-extension",
-    "nips": [4, 7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-04",
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "block-core/blockcore-wallet",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "lnbits/horse",
-    "nips": [4, 7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-04",
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "lightning-digital-entertainment/nodestr",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "ursuscamp/nostore",
-    "nips": [4, 7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-04",
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "susumuota/nostr-keyx",
-    "nips": [4, 7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-04",
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "jinglescode/nostr-password-manager",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "signum-network/signum-xt-wallet",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "TP-Lab/TokenPocket",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "fiatjaf/wen",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "toastr-space/keys-band",
-    "nips": [4, 7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-04",
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "abhay-raizada/nostr-polls",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "dtonon/oracolo",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "sepehr-safari/listr",
-    "nips": [7],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "fiatjaf/expensive-relay",
-    "nips": [],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": []
+  },
+  {
     "gh": "Dolu89/nodestr-relay",
-    "nips": [1],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01"
+    ]
+  },
+  {
     "gh": "dluvian/Nozzle",
-    "nips": [1, 2, 9, 10, 11, 18, 19, 21, 25, 27, 42, 65],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-09",
+      "NIP-10",
+      "NIP-11",
+      "NIP-18",
+      "NIP-19",
+      "NIP-21",
+      "NIP-25",
+      "NIP-27",
+      "NIP-42",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "styppo/hamstr",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "t4t5/flamingo",
-    "nips": [7],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "plantimals/nostr-pass",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "nobu-maeda/n3xb",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "pablof7z/nostr-data-vending-machine",
-    "nips": [90],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
     "gh": "pablof7z/dvm-references",
-    "nips": [90],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
     "gh": "Kodylow/nostr-dvm-ts",
-    "nips": [90],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
     "gh": "dtdannen/dvmdash",
-    "nips": [90],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
     "gh": "believethehype/nostrdvm",
-    "nips": [90],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
     "gh": "dtdannen/ezdvm",
-    "nips": [90],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
     "gh": "nostr-protocol/nips",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "nostr-protocol/nostr",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "marcodpt/nostracker",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "mikedilger/chorus",
-    "nips": [1, 4, 9, 11, 40, 42, 59, 65],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-40",
+      "NIP-42",
+      "NIP-59",
+      "NIP-65"
+    ]
+  },
+  {
     "gh": "guakamoli/denostr",
-    "nips": [1, 2, 4, 9, 11, 12, 13, 15, 16, 20, 22, 26, 28, 33, 38, 40],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-26",
+      "NIP-28",
+      "NIP-33",
+      "NIP-38",
+      "NIP-40"
+    ]
+  },
+  {
     "gh": "0ceanslim/grain",
-    "nips": [9, 11],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-09",
+      "NIP-11"
+    ]
+  },
+  {
     "gh": "UTXOnly/nost-py",
-    "nips": [1, 2, 4, 9, 11, 15, 16, 25, 50, 99],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-15",
+      "NIP-16",
+      "NIP-25",
+      "NIP-50",
+      "NIP-99"
+    ]
+  },
+  {
     "gh": "lontivero/nostra",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "max21dev/groups-relay",
-    "nips": [29],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-29"
+    ]
+  },
+  {
     "gh": "sandwichfarm/nostr-watch",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "ghobs91/agora",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "eskema/alphaama",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "0ceanslim/badger",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "objectwizard/BlazeJump",
-    "nips": [46],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-46"
+    ]
+  },
+  {
     "gh": "coracle-social/legacy-chat",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "coracle-social/legacy-dms",
-    "nips": [4],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-04"
+    ]
+  },
+  {
     "gh": "codytseng/danmakustr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "stackerstan/mindmachine",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "verbiricha/habla",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "vishalxl/Nostr-Clients-Features-List",
-    "nips": [5, 42],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": [
+      "NIP-05",
+      "NIP-42"
+    ]
+  },
+  {
     "gh": "nostorg/clients",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "nostr-dev-kit/ndk",
-    "nips": [1, 4, 18, 42, 57, 89, 90, 7, 46, 65, 47, 96],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-01",
+      "NIP-04",
+      "NIP-18",
+      "NIP-42",
+      "NIP-57",
+      "NIP-89",
+      "NIP-90",
+      "NIP-07",
+      "NIP-46",
+      "NIP-65",
+      "NIP-47",
+      "NIP-96"
+    ]
+  },
+  {
     "gh": "wilsonsilva/nostr",
-    "nips": [1, 2, 4, 19],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-19"
+    ]
+  },
+  {
     "gh": "nextdebug/nipf",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "xbol0/nanostr",
-    "nips": [5],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "jigglycrumb/nostr-address-provider",
-    "nips": [5],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "KiPSOFT/nostr-nip05-service",
-    "nips": [5],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05"
+    ]
+  },
+  {
     "gh": "nobu-maeda/crusty-n3xb",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "MostroP2P/mostro-cli",
-    "nips": [],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": []
+  },
+  {
     "gh": "onekeyhq/app-monorepo",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "lnbits/lnbits",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "believethehype/nostdress",
-    "nips": [5, 57],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-05",
+      "NIP-57"
+    ]
+  },
+  {
     "gh": "ZeusLN/zeus",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "UTXOnly/zap_server",
-    "nips": [57],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": [
+      "NIP-57"
+    ]
+  },
+  {
     "gh": "pjv/strfry_personal_docker",
-    "nips": [20, 65, 11],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-20",
+      "NIP-65",
+      "NIP-11"
+    ]
+  },
+  {
     "gh": "johnongit/INOSTA-Nostr-Img-Service",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "KoalaSat/logseq-nostr-sync",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "satscoffee/nostr_icons",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "SnowCait/nostr-playground",
-    "nips": [7],
-    "category": "clients"
-  }, {
+    "category": "clients",
+    "spec": [
+      "NIP-07"
+    ]
+  },
+  {
     "gh": "dtonon/nostr-ruby-playground",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "adamdecaf/nostr-book",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "mbarulli/nostr-logo",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "nostrability/nostrability",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "supertestnet/vanilla-js-nostr",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "nostr-jp/awesome-nostr-japan",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "orthzar/awesome-nostr-possibilities",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "zapstore/zapstore",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "aitechguy/nostr-address-book",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "rajarshimaitra/rust-nostr",
-    "nips": [],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": []
+  },
+  {
     "gh": "kehiy/persian-nostr-book",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "fiatjaf/relay29",
-    "nips": [29],
-    "category": "relays"
-  }, {
+    "category": "relays",
+    "spec": [
+      "NIP-29"
+    ]
+  },
+  {
     "gh": "fiatjaf/khatru",
-    "nips": [11, 86],
-    "category": "libraries"
-  }, {
+    "category": "libraries",
+    "spec": [
+      "NIP-11",
+      "NIP-86"
+    ]
+  },
+  {
     "gh": "PrimalHQ/primal-caching-service",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "quentintaranpino/NIP96-compatible-servers",
-    "nips": [96],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": [
+      "NIP-96"
+    ]
+  },
+  {
     "gh": "hzrd149/blossom",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "NostrDice/nostrdice",
-    "nips": [],
-    "category": "tools"
-  }, {
+    "category": "tools",
+    "spec": []
+  },
+  {
     "gh": "BlockChainCaffe/Nostr-Relay-Setup-Guide",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "SovrynMatt/Nostr-Website-Button-Design",
-    "nips": [],
-    "category": "informations"
-  }, {
+    "category": "informations",
+    "spec": []
+  },
+  {
     "gh": "aljazceru/awesome-nostr",
-    "nips": [],
-    "category": "informations"
+    "category": "informations",
+    "spec": []
   }
 ]

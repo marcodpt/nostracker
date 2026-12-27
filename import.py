@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 import json
 import urllib.request
 from datetime import date
@@ -26,7 +27,7 @@ def github(repo: str):
         with urllib.request.urlopen(req) as response:
             data = json.loads(response.read().decode("utf-8"))
             info = {}
-            info["nips"] = [f"NIP-{nip:02}" for nip in repo.get("nips", [])]
+            info["spec"] = repo.get("spec", [])
             info["category"] = repo.get("category", "")
             info["title"] = data.get("name", "")
             info["description"] = data.get("description", "")

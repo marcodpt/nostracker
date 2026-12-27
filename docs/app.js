@@ -4,7 +4,7 @@ const taxonomies = {
   'category': {},
   'language': {},
   'license': {},
-  'nips': {},
+  'spec': {},
   'tags': {}
 }
 
@@ -21,7 +21,7 @@ Object.keys(taxonomies).forEach(key => {
   })
   T = Object.keys(T).map(k => ({
     title: k,
-    description: key == 'nips' ? spec[k] : '',
+    description: key == 'spec' ? spec[k] : '',
     href: `#/${key}/${k}`,
     count: T[k]
   }))
@@ -62,13 +62,13 @@ spa({
         items: taxonomies.license
       })
     },
-    '/nips': {
+    '/spec': {
       template: viewList,
       init: () => ({
         icon: '',
-        title: document.querySelector('a.nav-link[href="#/nips"]').textContent,
+        title: document.querySelector('a.nav-link[href="#/spec"]').textContent,
         description: "",
-        items: taxonomies.nips
+        items: taxonomies.spec
       })
     },
     '/tags': {
@@ -101,12 +101,12 @@ spa({
         repos: data.filter(({license}) => license == Params.key)
       })
     },
-    '/nips/:key': {
+    '/spec/:key': {
       template: viewRepo,
       init: ({Params}) => ({
         title: Params.key,
         description: spec[Params.key],
-        repos: data.filter(({nips}) => nips.includes(Params.key))
+        repos: data.filter(({spec}) => spec.includes(Params.key))
       })
     },
     '/tags/:key': {

@@ -17,8 +17,8 @@ And add the following object to the end of the array.
 ```json
 {
   "gh": "owner/repo",
-  "nips": [],
-  "category": "clients|relays|libraries|tools|informations"
+  "category": "clients|relays|libraries|tools|informations",
+  "spec": []
 }
 ```
 
@@ -27,8 +27,19 @@ For example, for the damus application it is filled in as follows:
 ```json
 {
   "gh": "damus-io/damus",
-  "nips": [1, 4, 8, 10, 12, 19, 21, 25, 42, 56],
-  "category": "clients"
+  "category": "clients",
+  "spec": [
+    "NIP-01",
+    "NIP-04",
+    "NIP-08",
+    "NIP-10",
+    "NIP-12",
+    "NIP-19",
+    "NIP-21",
+    "NIP-25",
+    "NIP-42",
+    "NIP-56"
+  ]
 }
 ```
 
@@ -46,7 +57,6 @@ In other cases, or if you need a new category, open an issue.
  - Add the version of each repository.
  - Add contributors to each repository.
  - Add RSS feed with updates.
- - Fix sorting bug in some sections and zero stars.
  - Sort and Filter funcionalities. 
  - Enable other git hosts like
 [gitlab](https://about.gitlab.com/),
