@@ -4,42 +4,30 @@
     <meta charset="utf-8"/>
     <meta http-equiv="x-ua-compatible" content="ie=edge"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <meta name="icon" content="circle-nodes"/>
+    <title>NosTracker</title>
     <meta
       name="description"
       content="A website dedicated to collecting information from the nostr network."
-    />
-    <base href="https://marcodpt.github.io/nostracker/"/>
-    <title>NosTracker</title>
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico"/>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-    />
-    <link
-      id="theme"
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/cyborg/bootstrap.min.css"
-    />
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous"
-    ></script>
+    >
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+    <link id="theme" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/cyborg/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="spec.js"></script>
+    <script src="data.js"></script>
+    <script type="module" src="app.js"></script>
   </head>
   <body class="min-vh-100 d-flex flex-column">
-    <nav
-      class="
+    <nav class="
       navbar
       navbar-expand-lg
       navbar-dark
       bg-info
-    "
-    >
+    ">
       <div class="container-fluid">
-        <a class="navbar-brand" href="index.html">
+        <a class="navbar-brand" href="#/">
           <i class="fa-solid fa-circle-nodes"></i>
-          <span>NosTracker</span>
+          NosTracker
         </a>
         <a
           class="navbar-toggler border-0"
@@ -52,94 +40,42 @@
         <div class="collapse navbar-collapse">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link" href="language/index.html">language</a>
+              <a
+                class="nav-link"
+                href="#/languages"
+              >Languages</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="license/index.html">license</a>
+              <a
+                class="nav-link"
+                href="#/licenses"
+              >Licenses</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="nips/index.html">nips</a>
+              <a
+                class="nav-link"
+                href="#/nips"
+              >NIPs</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="tags/index.html">tags</a>
+              <a
+                class="nav-link"
+                href="#/tags"
+              >Tags</a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
-    <section class="container mx-auto my-5" style="max-width:600px">
-      <h1 class="title">
-        <i class="fa-solid fa-circle-nodes"></i>
-        NosTracker
-      </h1>
-      <p class="lead">A website dedicated to collecting information from the nostr network.</p>
-    </section>
-    <main class="container mx-auto my-5 d-none" style="max-width:600px">
-    </main>
-    <div class="container mb-5" style="max-width:600px">
-      <div class="list-group">
-        <a
-          href="clients/index.html"
-          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
-        >
-          <div>
-            <span class="fw-bold">clients</span>
-            <span class="badge text-bg-dark rounded-pill float-end">117</span>
-          </div>
-          <span>
-          </span>
-        </a>
-        <a
-          href="informations/index.html"
-          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
-        >
-          <div>
-            <span class="fw-bold">informations</span>
-            <span class="badge text-bg-dark rounded-pill float-end">18</span>
-          </div>
-          <span>
-          </span>
-        </a>
-        <a
-          href="libraries/index.html"
-          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
-        >
-          <div>
-            <span class="fw-bold">libraries</span>
-            <span class="badge text-bg-dark rounded-pill float-end">49</span>
-          </div>
-          <span>
-          </span>
-        </a>
-        <a
-          href="relays/index.html"
-          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
-        >
-          <div>
-            <span class="fw-bold">relays</span>
-            <span class="badge text-bg-dark rounded-pill float-end">44</span>
-          </div>
-          <span>
-          </span>
-        </a>
-        <a
-          href="tools/index.html"
-          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
-        >
-          <div>
-            <span class="fw-bold">tools</span>
-            <span class="badge text-bg-dark rounded-pill float-end">122</span>
-          </div>
-          <span>
-          </span>
-        </a>
-      </div>
-    </div>
+    <main
+      class="container mx-auto my-5"
+      style="max-width:600px"
+    ></main>
     <footer class="text-bg-info mt-auto">
       <div class="container pt-5 pb-4">
-        <span title="Date and time when the site was last generated.">
+        <span title="Date when the site was last generated.">
           <i class="fa-solid fa-clock"></i>
-          Last built: 2026-12-03
+          Last built: 2026-12-27
         </span>
         <a
           href="https://github.com/marcodpt/nostracker"
@@ -149,13 +85,128 @@
         >
           <i class="fa-solid fa-code-branch"></i>
           Repository
-          
-            <sup>
-              <i class="small fa-solid fa-arrow-up-right-from-square"></i>
-            </sup>
-          
+          <sup>
+            <i class="small fa-solid fa-arrow-up-right-from-square"></i>
+          </sup>
         </a>
       </div>
     </footer>
+    <template id="view-list">
+      <h1 class="title">
+        <i class:="icon"></i>
+        <template text:="title"></template>
+      </h1>
+      <p class="lead" text:="description"></p>
+      <div class="list-group">
+        <a
+          each:="items"
+          href:="href"
+          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
+        >
+          <div>
+            <span class="fw-bold" text:="title"></span>
+            <span
+              class="badge text-bg-dark rounded-pill float-end"
+              text:="count"
+            ></span>
+          </div>
+          <span text:="description"></span>
+        </a>
+      </div>
+    </template>
+    <template id="view-repo">
+      <h1 class="title">
+        <i class:="icon"></i>
+        <template text:="title"></template>
+      </h1>
+      <p class="lead" text:="description"></p>
+      <div class="card my-3" each:="repos">
+        <div class="card-body">
+          <h4 class="card-title">
+            <a
+              href:="url"
+              class="text-reset text-decoration-none"
+              text:="title"
+            ></a>
+            <span class="float-end fs-6">
+              <view-badge
+                if:="language"
+                href="#/language/"
+                href:="language"
+                info:="language"
+                context="primary"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="stars"
+                icon="star"
+                context="warning"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="forks"
+                icon="code-fork"
+                context="light"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="issues"
+                icon="circle-exclamation"
+                context="danger"
+              ></view-badge>
+              <view-badge
+                href="#/license/"
+                href:="license"
+                info:="license"
+                icon="book"
+                context="dark"
+              ></view-badge>
+            </span>
+          </h4>
+          <br not:="count"/>
+          <p if:="repository" class="card-text">
+            <p text:="description" class="lead"></p>
+            <div>
+              <span
+                if:="since"
+              >Created At: <template text:="since"></template></span>
+              <span
+                if:="last"
+                class="float-end"
+              >Last Commit: <template text:="last"></template></span>
+            </div>
+            <div>
+              <view-badge
+                each:="nips"
+                href="#/nips/"
+                href:=""
+                info:=""
+                context="success"
+              ></view-badge>
+            </div>
+            <div>
+              <view-badge
+                each:="tags"
+                href="#/tags/"
+                href:=""
+                info:=""
+                context="info"
+              ></view-badge>
+            </div>
+          </p>
+        </div>
+      </div>
+    </template>
+    <template id="view-badge">
+      <a
+        href:="href"
+        if:="info"
+        class="badge text-decoration-none text-bg-"
+        class:="context"
+      >
+        <i if:="icon" class="fa-solid fa-" class:="icon"></i>
+        <span text:="info"></span>
+      </a>
+    </template>
   </body>
 </html>

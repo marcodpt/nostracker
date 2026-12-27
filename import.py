@@ -26,7 +26,7 @@ def github(repo: str):
         with urllib.request.urlopen(req) as response:
             data = json.loads(response.read().decode("utf-8"))
             info = {}
-            info["nips"] = [f"NIP{nip:02}" for nip in repo.get("nips", [])]
+            info["nips"] = [f"NIP-{nip:02}" for nip in repo.get("nips", [])]
             info["category"] = repo.get("category", "")
             info["title"] = data.get("name", "")
             info["description"] = data.get("description", "")
@@ -55,11 +55,16 @@ for repo in repos:
 
 data = sorted(data, key=lambda u: u["stars"], reverse=True)
 
-js = "var data = " + json.dumps(data, indent=2, ensure_ascii=False)
-with open("spa/data.js", "w", encoding="utf-8") as file:
+js = "const data = " + json.dumps(data, indent=2, ensure_ascii=False)
+with open("docs/data.js", "w", encoding="utf-8") as file:
     file.write(js)
 
-path = Path("spa/index.html")
+with open("spec.json", "r", encoding="utf-8") as file:
+    spec = file.read()
+    with open("docs/spec.js", "w", encoding="utf-8") as file:
+        file.write("const spec = "+spec)
+
+path = Path("docs/index.html")
 built = date.today().isoformat()
 
 pattern = re.compile(r"^([ \t]+Last built:).*$", re.MULTILINE)
