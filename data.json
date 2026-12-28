@@ -2904,5 +2904,260 @@
     "gh": "aljazceru/awesome-nostr",
     "category": "informations",
     "spec": []
+  },
+  {
+    "gh": "marmot-protocol/marmot",
+    "category": "informations",
+    "spec": []
+  },
+  {
+    "gh": "nostr-protocol/data-vending-machines",
+    "category": "informations",
+    "spec": [
+      "NIP-90"
+    ]
+  },
+  {
+    "gh": "nostr-protocol/registry-of-kinds",
+    "category": "informations",
+    "spec": []
+  },
+  {
+    "gh": "gozzip-protocol/gozzip",
+    "category": "informations",
+    "spec": []
+  },
+  {
+    "gh": "marmot-protocol/whitenoise",
+    "category": "informations",
+    "spec": []
+  },
+  {
+    "gh": "marmot-protocol/wn-tui",
+    "category": "informations",
+    "spec": []
+  },
+  {
+    "gh": "derekross/opal",
+    "category": "tools",
+    "spec": [
+      "NIP-38",
+      "NIP-46"
+    ]
+  },
+  {
+    "gh": "dmnyc/lazarus",
+    "category": "tools",
+    "spec": []
+  },
+  {
+    "gh": "codonaft/broadcastr",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "greenart7c3/Citrine",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "rushmi0/Fenrir-s",
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-13",
+      "NIP-15",
+      "NIP-28",
+      "NIP-45",
+      "NIP-50"
+    ]
+  },
+  {
+    "gh": "barrydeen/haven",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "tani/n0str",
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-05",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-17",
+      "NIP-20",
+      "NIP-22",
+      "NIP-23",
+      "NIP-25",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40",
+      "NIP-42",
+      "NIP-44",
+      "NIP-50",
+      "NIP-51",
+      "NIP-57",
+      "NIP-65",
+      "NIP-70",
+      "NIP-77",
+      "NIP-78"
+    ]
+  },
+  {
+    "gh": "aaronrussell/nex",
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-12",
+      "NIP-13",
+      "NIP-15",
+      "NIP-16",
+      "NIP-20",
+      "NIP-22",
+      "NIP-26",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40"
+    ]
+  },
+  {
+    "gh": "quentintaranpino/nostrcheck-server",
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-04",
+      "NIP-05",
+      "NIP-07",
+      "NIP-09",
+      "NIP-11",
+      "NIP-13",
+      "NIP-14",
+      "NIP-17",
+      "NIP-19",
+      "NIP-40",
+      "NIP-42",
+      "NIP-43",
+      "NIP-44",
+      "NIP-45",
+      "NIP-47",
+      "NIP-48",
+      "NIP-50",
+      "NIP-56",
+      "NIP-59",
+      "NIP-62",
+      "NIP-65",
+      "NIP-67",
+      "NIP-70",
+      "NIP-73",
+      "NIP-77",
+      "NIP-78",
+      "NIP-86",
+      "NIP-94",
+      "NIP-96",
+      "NIP-98",
+      "NIP-B7"
+    ]
+  },
+  {
+    "gh": "iqbqioza/nostrfy",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "keychat-io/keychat-relay-ext",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "pippellia-btc/rely",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "ibz/servus",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "Shugur-Network/relay",
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-03",
+      "NIP-04",
+      "NIP-09",
+      "NIP-11",
+      "NIP-15",
+      "NIP-16",
+      "NIP-17",
+      "NIP-20",
+      "NIP-22",
+      "NIP-23",
+      "NIP-24",
+      "NIP-25",
+      "NIP-26",
+      "NIP-28",
+      "NIP-33",
+      "NIP-40",
+      "NIP-44",
+      "NIP-45",
+      "NIP-47",
+      "NIP-50",
+      "NIP-51",
+      "NIP-52",
+      "NIP-53",
+      "NIP-54",
+      "NIP-56",
+      "NIP-57",
+      "NIP-58",
+      "NIP-59",
+      "NIP-60",
+      "NIP-61",
+      "NIP-65",
+      "NIP-72",
+      "NIP-78"
+    ]
+  },
+  {
+    "gh": "HiveTalk/swarm",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "bitvora/sw2",
+    "category": "relays",
+    "spec": []
+  },
+  {
+    "gh": "TheRebelOfBabylon/tandem",
+    "category": "relays",
+    "spec": [
+      "NIP-01",
+      "NIP-02",
+      "NIP-50",
+      "NIP-65"
+    ]
+  },
+  {
+    "gh": "nostriphant/transpher",
+    "category": "relays",
+    "spec": []
   }
 ]

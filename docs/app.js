@@ -32,6 +32,15 @@ Object.keys(taxonomies).forEach(key => {
 
 const viewList = document.getElementById('view-list')
 const viewRepo = document.getElementById('view-repo')
+const getNavLink = path => {
+  const link = document.querySelector('a.nav-link[href="#/'+path+'"]')
+  const icon = link.querySelector('i')
+  return {
+    icon: icon ? icon.getAttribute('class') : '',
+    title: link.textContent,
+    description: link.title
+  }
+}
 spa({
   node: document.body.querySelector('main'),
   routes: {
@@ -47,74 +56,55 @@ spa({
     '/languages': {
       template: viewList,
       init: () => ({
-        icon: '',
-        title: document.querySelector('a.nav-link[href="#/languages"]').textContent,
-        description: "",
+        ...getNavLink('languages'),
         items: taxonomies.language
       })
     },
     '/licenses': {
       template: viewList,
       init: () => ({
-        icon: '',
-        title: document.querySelector('a.nav-link[href="#/licenses"]').textContent,
-        description: "",
+        ...getNavLink('licenses'),
         items: taxonomies.license
       })
     },
     '/spec': {
       template: viewList,
       init: () => ({
-        icon: '',
-        title: document.querySelector('a.nav-link[href="#/spec"]').textContent,
-        description: "",
+        ...getNavLink('spec'),
         items: taxonomies.spec
       })
     },
     '/tags': {
       template: viewList,
       init: () => ({
-        icon: '',
-        title: document.querySelector('a.nav-link[href="#/tags"]').textContent,
-        description: "",
+        ...getNavLink('tags'),
         items: taxonomies.tags
       })
     },
-    '/category/:key': {
+    '/:prop/:key': {
       template: viewRepo,
-      init: ({Params}) => ({
-        title: Params.key,
-        repos: data.filter(({category}) => category == Params.key)
-      })
-    },
-    '/language/:key': {
-      template: viewRepo,
-      init: ({Params}) => ({
-        title: Params.key,
-        repos: data.filter(({language}) => language == Params.key)
-      })
-    },
-    '/license/:key': {
-      template: viewRepo,
-      init: ({Params}) => ({
-        title: Params.key,
-        repos: data.filter(({license}) => license == Params.key)
-      })
-    },
-    '/spec/:key': {
-      template: viewRepo,
-      init: ({Params}) => ({
-        title: Params.key,
-        description: spec[Params.key],
-        repos: data.filter(({spec}) => spec.includes(Params.key))
-      })
-    },
-    '/tags/:key': {
-      template: viewRepo,
-      init: ({Params}) => ({
-        title: Params.key,
-        repos: data.filter(({tags}) => tags.includes(Params.key))
-      })
+      init: ({Params}) => {
+        var icon = ''
+        if (Params.prop == 'language') {
+          icon = getNavLink('languages').icon
+        } else if (Params.prop == 'license') {
+          icon = getNavLink('licenses').icon
+        } else if (Params.prop == 'spec') {
+          icon = getNavLink('spec').icon
+        } else if (Params.prop == 'tags') {
+          icon = getNavLink('tags').icon
+        }
+        return {
+          icon,
+          title: Params.key,
+          repos: data
+            .filter((repo) => repo[Params.prop] instanceof Array ?
+              repo[Params.prop].includes(Params.key) :
+              repo[Params.prop] == Params.key
+            )
+            .toSorted((a, b) => b.stars - a.stars)
+        }
+      }
     }
   }
 })

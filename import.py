@@ -54,8 +54,6 @@ for repo in repos:
     if info is not None:
         data.append(info)
 
-data = sorted(data, key=lambda u: u["stars"], reverse=True)
-
 js = "const data = " + json.dumps(data, indent=2, ensure_ascii=False)
 with open("docs/data.js", "w", encoding="utf-8") as file:
     file.write(js)
