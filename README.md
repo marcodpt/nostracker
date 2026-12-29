@@ -78,7 +78,7 @@ command, which updates the [website](https://marcodpt.github.io/nostracker/)
 [index.html](https://github.com/marcodpt/nostracker/blob/main/docs/index.html)
 file and generates the
 [data.js](https://github.com/marcodpt/nostracker/blob/main/docs/data.js) and
-[spec.js](https://github.com/marcodpt/nostracker/blob/main/docs/data.js) files.
+[spec.js](https://github.com/marcodpt/nostracker/blob/main/docs/spec.js) files.
 
 ```
 ./import.py
