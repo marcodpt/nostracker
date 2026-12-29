@@ -58,7 +58,17 @@ accepted.
 In other cases, or if you need a new category, open an issue.
 
 ## 💻 Development
+The only requirement is having Python 3 installed
+(no need to set up an environment or import any packages).
 
+### Localhost
+To serve the site on [localhost](http://localhost:8000/)
+in a development environment, use the command:
+```
+python3 -m http.server --directory docs/
+```
+
+### Import
 To import data from the repositories listed in
 [data.json](https://github.com/marcodpt/nostracker/blob/main/data.json),
 you must add a `token.json` file:
@@ -84,6 +94,7 @@ file and generates the
 ./import.py
 ```
 
+### Spec
 The [spec.json](https://github.com/marcodpt/nostracker/blob/main/spec.json)
 file contains the supported specifications, and the consistency of
 [data.json](https://github.com/marcodpt/nostracker/blob/main/data.json)
@@ -96,6 +107,7 @@ It also serves as a basis for generating
 which loads additional information about the specifications into the
 [website](https://marcodpt.github.io/nostracker/).
 
+### Crawler
 The [crawler.py](https://github.com/marcodpt/nostracker/blob/main/crawler.py)
 script searches the
 [Awesome Nostr](https://github.com/aljazceru/awesome-nostr/blob/main/README.md)
@@ -106,6 +118,7 @@ list for links that might be relevant for me to expand the
 ./crawler.py | grep github
 ```
 
+### SPA
 The [app.js](https://github.com/marcodpt/nostracker/blob/main/docs/app.js) file
 configures the routes for the SPA, which uses a framework I created called
 [Merlin](https://github.com/marcodpt/merlin).
