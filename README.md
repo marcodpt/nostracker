@@ -121,7 +121,7 @@ it employs a template engine I created called
 [Tint](https://github.com/marcodpt/tint), which is incorporated into
 [Merlin](https://github.com/marcodpt/merlin).
 
-I really like [Tint’s](https://github.com/marcodpt/tint) syntax because it is
+I really like [Tint’s](https://marcodpt.github.io/tint/syntax/intro.html) syntax because it is
 extremely intuitive, contains only the bare minimum of logic and features,
 and avoids repetition.
 
@@ -155,5 +155,6 @@ This work would not be possible if it were not for these related projects:
  - [NIPs](https://github.com/nostr-protocol/nips)
  - [Awesome Nostr](https://github.com/aljazceru/awesome-nostr)
  - [Merlin](https://github.com/marcodpt/merlin)
+ - [Tint](https://github.com/marcodpt/tint)
 
 A huge thank you to all the people who contributed to these projects.
