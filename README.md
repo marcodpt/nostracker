@@ -75,27 +75,38 @@ Then, execute the
 [import.py](https://github.com/marcodpt/nostracker/blob/main/import.py)
 command, which updates the [website](https://marcodpt.github.io/nostracker/)
 `Last built` date in the
-[index.html](https://github.com/marcodpt/nostracker/blob/docs/index.html)
+[index.html](https://github.com/marcodpt/nostracker/blob/main/docs/index.html)
 file and generates the
-[data.js](https://github.com/marcodpt/nostracker/blob/docs/data.js) and
-[spec.js](https://github.com/marcodpt/nostracker/blob/docs/data.js) files.
+[data.js](https://github.com/marcodpt/nostracker/blob/main/docs/data.js) and
+[spec.js](https://github.com/marcodpt/nostracker/blob/main/docs/data.js) files.
 
 ```
 ./import.py
 ```
 
-The [spec.json](https://github.com/marcodpt/nostracker/blob/spec.json) file
-contains the supported specifications, and the consistency of
-[data.json](https://github.com/marcodpt/nostracker/blob/data.json) is tested
-using the [check.py](https://github.com/marcodpt/nostracker/blob/check.py)
+The [spec.json](https://github.com/marcodpt/nostracker/blob/main/spec.json)
+file contains the supported specifications, and the consistency of
+[data.json](https://github.com/marcodpt/nostracker/blob/main/data.json)
+is tested using the
+[check.py](https://github.com/marcodpt/nostracker/blob/main/check.py)
 executable.
 
 It also serves as a basis for generating
-[spec.js](https://github.com/marcodpt/nostracker/blob/docs/spec.js),
+[spec.js](https://github.com/marcodpt/nostracker/blob/main/docs/spec.js),
 which loads additional information about the specifications into the
 [website](https://marcodpt.github.io/nostracker/).
 
-The [app.js](https://github.com/marcodpt/nostracker/blob/docs/app.js) file
+The [crawler.py](https://github.com/marcodpt/nostracker/blob/main/crawler.py)
+script searches the
+[Awesome Nostr](https://github.com/aljazceru/awesome-nostr/blob/main/README.md)
+list for links that might be relevant for me to expand the
+[data.json](https://github.com/marcodpt/nostracker/blob/main/data.json) file:
+
+```
+./crawler.py | grep github
+```
+
+The [app.js](https://github.com/marcodpt/nostracker/blob/main/docs/app.js) file
 configures the routes for the SPA, which uses a framework I created called
 [Merlin](https://github.com/marcodpt/merlin).
 
@@ -103,7 +114,8 @@ I believe [Merlin](https://github.com/marcodpt/merlin) aligns very well with
 application development on Nostr, due to its radical simplicity and the fact
 that everything is done within the browser, with no build steps required.
 
-The [index.html](https://github.com/marcodpt/nostracker/blob/docs/index.html)
+The
+[index.html](https://github.com/marcodpt/nostracker/blob/main/docs/index.html)
 file contains the views used in the SPA's routes;
 it employs a template engine I created called
 [Tint](https://github.com/marcodpt/tint), which is incorporated into
