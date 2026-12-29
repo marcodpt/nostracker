@@ -43,7 +43,12 @@ For example, for the damus application it is filled in as follows:
 }
 ```
 
-See if your repository is already on the list before.
+After adding your repository, run the command
+[check.py](https://github.com/marcodpt/nostracker/blob/main/check.py)
+to perform a check:
+```
+./check.py
+```
 
 If applicable, edit instead of adding a new item.
 
@@ -51,6 +56,62 @@ Only open source repositories and pull requests from repository members will be
 accepted.
 
 In other cases, or if you need a new category, open an issue.
+
+## 💻 Development
+
+To import data from the repositories listed in
+[data.json](https://github.com/marcodpt/nostracker/blob/main/data.json),
+you must add a `token.json` file:
+```json
+{
+  "gh": "GITHUB_API_TOKEN"
+}
+```
+Otherwise, data importation will be limited to a few repositories.
+The file is protected from being accidentally indexed in Git, as shown in
+[.gitignore](https://github.com/marcodpt/nostracker/blob/main/.gitignore).
+
+Then, execute the
+[import.py](https://github.com/marcodpt/nostracker/blob/main/import.py)
+command, which updates the [website](https://marcodpt.github.io/nostracker/)
+`Last built` date in the
+[index.html](https://github.com/marcodpt/nostracker/blob/docs/index.html)
+file and generates the
+[data.js](https://github.com/marcodpt/nostracker/blob/docs/data.js) and
+[spec.js](https://github.com/marcodpt/nostracker/blob/docs/data.js) files.
+
+```
+./import.py
+```
+
+The [spec.json](https://github.com/marcodpt/nostracker/blob/spec.json) file
+contains the supported specifications, and the consistency of
+[data.json](https://github.com/marcodpt/nostracker/blob/data.json) is tested
+using the [check.py](https://github.com/marcodpt/nostracker/blob/check.py)
+executable.
+
+It also serves as a basis for generating
+[spec.js](https://github.com/marcodpt/nostracker/blob/docs/spec.js),
+which loads additional information about the specifications into the
+[website](https://marcodpt.github.io/nostracker/).
+
+The [app.js](https://github.com/marcodpt/nostracker/blob/docs/app.js) file
+configures the routes for the SPA, which uses a framework I created called
+[Merlin](https://github.com/marcodpt/merlin).
+
+I believe [Merlin](https://github.com/marcodpt/merlin) aligns very well with
+application development on Nostr, due to its radical simplicity and the fact
+that everything is done within the browser, with no build steps required.
+
+The [index.html](https://github.com/marcodpt/nostracker/blob/docs/index.html)
+file contains the views used in the SPA's routes;
+it employs a template engine I created called
+[Tint](https://github.com/marcodpt/tint), which is incorporated into
+[Merlin](https://github.com/marcodpt/merlin).
+
+I really like [Tint’s](https://github.com/marcodpt/tint) syntax because it is
+extremely intuitive, contains only the bare minimum of logic and features,
+and avoids repetition.
 
 ## 🔧 TODO
  - Add information about archived repositories.
@@ -63,7 +124,6 @@ In other cases, or if you need a new category, open an issue.
 [sourcehut](https://sourcehut.org/),
 etc.
  - NIPs JSON Schema
- - Improve the SSG and the template engine and better explain their use.
  - Integration of the website into the nostr network.
  - Enable comments through nostr.
  - Enable feeds through nostr.
@@ -74,13 +134,14 @@ It's a very simple project.
 Any contribution, any feedback is greatly appreciated.
 
 ## ⭐ Support
-If this project was useful to you, consider giving it a star on github, it's a
-way to increase evidence and attract more contributors.
+If this project was useful to you, consider giving it a star on github,
+it's a way to increase evidence and attract more contributors.
 
 ## 🙏 Acknowledgment
 This work would not be possible if it were not for these related projects:
  - [Nostr](https://github.com/nostr-protocol/nostr)
  - [NIPs](https://github.com/nostr-protocol/nips)
  - [Awesome Nostr](https://github.com/aljazceru/awesome-nostr)
+ - [Merlin](https://github.com/marcodpt/merlin)
 
 A huge thank you to all the people who contributed to these projects.
