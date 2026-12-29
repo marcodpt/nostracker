@@ -1,0 +1,32 @@
+{
+  "clients": {
+    "list": "Clients",
+    "item": "Client",
+    "info": "NOSTR network clients.",
+    "icon": "fa-solid fa-users"
+  },
+  "relays": {
+    "list": "Relays",
+    "item": "Relay",
+    "info": "NOSTR network relays.",
+    "icon": "fa-solid fa-tower-broadcast"
+  },
+  "tools": {
+    "list": "Tools",
+    "item": "Tool",
+    "info": "Tools used by the user for their use of the NOSTR network.",
+    "icon": "fa-solid fa-wrench"
+  },
+  "librarys": {
+    "list": "Libraries",
+    "item": "Library",
+    "info": "Libraries used for development on the NOSTR network.",
+    "icon": "fa-solid fa-cubes"
+  },
+  "informations": {
+    "list": "Information",
+    "item": "Information",
+    "info": "Information and standards for the NOSTR network.",
+    "icon": "fa-solid fa-circle-info"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "language": {
+    "path": "languages",
+    "list": "Languages",
+    "item": "Language",
+    "info": "Primary programming language used in the code.",
+    "icon": "fa-solid fa-terminal",
+    "context": "primary"
+  },
+  "license": {
+    "path": "licenses",
+    "list": "Licenses",
+    "item": "License",
+    "info": "Code usage license.",
+    "icon": "fa-solid fa-book",
+    "context": "dark"
+  },
+  "spec": {
+    "path": "spec",
+    "list": "Specifications",
+    "item": "Specification",
+    "info": "NIPs and other specifications to which the code adheres.",
+    "icon": "fa-solid fa-puzzle-piece",
+    "context": "success"
+  },
+  "tags": {
+    "path": "tags",
+    "list": "Tags",
+    "item": "Tag",
+    "info": "Hashtags and topics used by the developer.",
+    "icon": "fa-solid fa-hashtag",
+    "context": "info"
+  }
+}

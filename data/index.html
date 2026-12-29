@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+  <head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="x-ua-compatible" content="ie=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>{{title}}</title>
+    <meta
+      name="description"
+      content="{{description}}"
+    >
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <link id="theme" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/{{theme}}/bootstrap.min.css">
+    <script src="spec.js"></script>
+    <script src="data.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="min-vh-100 d-flex flex-column">
+    <nav class="
+      navbar
+      navbar-expand
+      navbar-dark
+      bg-info
+    ">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#/" title="{{description}}">
+          <i class="{{icon}}"></i>
+          {{title}}
+        </a>
+      </div>
+    </nav>
+    <main
+      class="container mx-auto my-5"
+      style="max-width:600px"
+    ></main>
+    <footer class="text-bg-info mt-auto">
+      <div class="container pt-5 pb-4">
+        <span title="{{date.info}}">
+          <i class="fa-solid fa-clock"></i>
+          {{date.label}}: {{date.value}}
+        </span>
+        <a
+          href="{{repo.link}}"
+          class="text-reset text-decoration-none float-end"
+          target="_blank"
+          title="{{repo.info}}"
+        >
+          <i class="{{repo.icon}}"></i>
+          {{repo.label}}
+          <sup>
+            <i class="small {{blank}}"></i>
+          </sup>
+        </a>
+      </div>
+    </footer>
+    <template id="view-list">
+      <h1 class="title">
+        <i class:="icon"></i>
+        <template text:="title"></template>
+      </h1>
+      <p class="lead" text:="description"></p>
+      <div class="list-group">
+        <a
+          each:="items"
+          href:="href"
+          class="list-group-item list-group-item-action ps-2 py-3 fs-5"
+        >
+          <div>
+            <span class="fw-bold" text:="title"></span>
+            <span
+              class="badge text-bg-dark rounded-pill float-end"
+              text:="count"
+            ></span>
+          </div>
+          <span text:="description"></span>
+        </a>
+      </div>
+    </template>
+    <template id="view-repo">
+      <h1 class="title">
+        <i class:="icon"></i>
+        <template text:="title"></template>
+      </h1>
+      <p class="lead" text:="description"></p>
+      <div class="card my-3" each:="repos">
+        <div class="card-body">
+          <h4 class="card-title">
+            <a
+              href:="url"
+              class="text-reset text-decoration-none"
+              text:="title"
+            ></a>
+            <span class="float-end fs-6">
+              <view-badge
+                if:="language"
+                href="#/language/"
+                href:="language"
+                info:="language"
+                icon="terminal"
+                context="primary"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="stars"
+                icon="star"
+                context="warning"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="forks"
+                icon="code-fork"
+                context="light"
+              ></view-badge>
+              <view-badge
+                href:="repository"
+                info:="issues"
+                icon="circle-exclamation"
+                context="danger"
+              ></view-badge>
+              <view-badge
+                if:="license"
+                href="#/license/"
+                href:="license"
+                info:="license"
+                icon="book"
+                context="dark"
+              ></view-badge>
+            </span>
+          </h4>
+          <p if:="repository" class="card-text">
+            <p text:="description" class="lead"></p>
+            <div>
+              <span
+                if:="since"
+              >{{props.since}}: <template text:="since"></template></span>
+              <span
+                if:="last"
+                class="float-end"
+              >{{props.last}}: <template text:="last"></template></span>
+            </div>
+            <div>
+              <view-badge
+                each:="spec"
+                href="#/spec/"
+                href:=""
+                info:=""
+                icon="puzzle-piece"
+                context="success"
+              ></view-badge>
+            </div>
+            <div>
+              <view-badge
+                each:="tags"
+                href="#/tags/"
+                href:=""
+                info:=""
+                icon="hashtag"
+                context="info"
+              ></view-badge>
+            </div>
+          </p>
+        </div>
+      </div>
+    </template>
+    <template id="view-badge">
+      <a
+        href:="href"
+        class="badge text-decoration-none text-bg-"
+        class:="context"
+      >
+        <i if:="icon" class="fa-solid fa-" class:="icon"></i>
+        <span text:="info"></span>
+      </a>
+    </template>
+  </body>
+</html>

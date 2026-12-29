@@ -1,0 +1,23 @@
+{
+  "lang": "en",
+  "theme": "cyborg",
+  "title": "NosTracker",
+  "description": "A website dedicated to collecting information from the nostr network.",
+  "icon": "fa-solid fa-circle-nodes",
+  "blank": "fa-solid fa-arrow-up-right-from-square",
+  "date": {
+    "label": "Last built",
+    "info": "Date when the site was last generated.",
+    "icon": "fa-solid fa-clock"
+  },
+  "repo": {
+    "label": "Repository",
+    "info": "The repository where this project's code is hosted.",
+    "link": "https://github.com/marcodpt/nostracker",
+    "icon": "fa-solid fa-code-branch"
+  },
+  "props": {
+    "since": "Created At",
+    "last": "Last Commit"
+  }
+}
