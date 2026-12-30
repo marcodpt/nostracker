@@ -118,6 +118,11 @@ list for links that might be relevant for me to expand the
 ./crawler.py | grep github
 ```
 
+### Render
+```
+sudo apt install python3-jinja2
+```
+
 ### SPA
 The [app.js](https://github.com/marcodpt/nostracker/blob/main/docs/app.js) file
 configures the routes for the SPA, which uses a framework I created called

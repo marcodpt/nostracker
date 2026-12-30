@@ -17,7 +17,7 @@
     "info": "Tools used by the user for their use of the NOSTR network.",
     "icon": "fa-solid fa-wrench"
   },
-  "librarys": {
+  "libraries": {
     "list": "Libraries",
     "item": "Library",
     "info": "Libraries used for development on the NOSTR network.",
