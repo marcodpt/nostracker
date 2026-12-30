@@ -1,0 +1,21 @@
+<h1 class="title">
+  <i class:="icon"></i>
+  <template text:="title"></template>
+</h1>
+<p class="lead" text:="description"></p>
+<div class="list-group">
+  <a
+    each:="items"
+    href:="href"
+    class="list-group-item list-group-item-action ps-2 py-3 fs-5"
+  >
+    <div>
+      <span class="fw-bold" text:="title"></span>
+      <span
+        class="badge text-bg-dark rounded-pill float-end"
+        text:="count"
+      ></span>
+    </div>
+    <span text:="description"></span>
+  </a>
+</div>

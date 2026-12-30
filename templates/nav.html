@@ -1,0 +1,36 @@
+<nav class="
+  navbar
+  navbar-expand-lg
+  navbar-dark
+  bg-info
+">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#/">
+      <i class="{{icon.main}}"></i>
+      {{title}}
+    </a>
+    <a
+      class="navbar-toggler border-0"
+      data-bs-toggle="collapse"
+      data-bs-target=".navbar-collapse"
+      role="button"
+    >
+      <i class="{{icon.menu}}"></i>
+    </a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+      {%- for key, item in taxonomies.items() %}
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            href="#/{{item.path}}"
+          >
+            <i class="{{item.icon}}"></i>
+            {{item.list}}
+          </a>
+        </li>
+      {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</nav>

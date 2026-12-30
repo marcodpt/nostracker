@@ -3,7 +3,6 @@
   "theme": "cyborg",
   "title": "NosTracker",
   "description": "A website dedicated to collecting information from the nostr network.",
-  "icon": "",
   "date": {
     "label": "Last built",
     "info": "Date when the site was last generated."
@@ -23,5 +22,71 @@
     "repo": "fa-solid fa-code-branch",
     "external": "fa-solid fa-arrow-up-right-from-square",
     "menu": "fa-solid fa-ellipsis-vertical"
+  },
+  "categories": {
+    "clients": {
+      "list": "Clients",
+      "item": "Client",
+      "info": "NOSTR network clients.",
+      "icon": "fa-solid fa-users"
+    },
+    "relays": {
+      "list": "Relays",
+      "item": "Relay",
+      "info": "NOSTR network relays.",
+      "icon": "fa-solid fa-tower-broadcast"
+    },
+    "tools": {
+      "list": "Tools",
+      "item": "Tool",
+      "info": "Tools used by the user for their use of the NOSTR network.",
+      "icon": "fa-solid fa-wrench"
+    },
+    "libraries": {
+      "list": "Libraries",
+      "item": "Library",
+      "info": "Libraries used for development on the NOSTR network.",
+      "icon": "fa-solid fa-cubes"
+    },
+    "informations": {
+      "list": "Information",
+      "item": "Information",
+      "info": "Information and standards for the NOSTR network.",
+      "icon": "fa-solid fa-circle-info"
+    }
+  },
+  "taxonomies": {
+    "language": {
+      "path": "languages",
+      "list": "Languages",
+      "item": "Language",
+      "info": "Primary programming language used in the code.",
+      "icon": "fa-solid fa-terminal",
+      "context": "primary"
+    },
+    "license": {
+      "path": "licenses",
+      "list": "Licenses",
+      "item": "License",
+      "info": "Code usage license.",
+      "icon": "fa-solid fa-book",
+      "context": "dark"
+    },
+    "spec": {
+      "path": "spec",
+      "list": "NIPs",
+      "item": "NIP",
+      "info": "NIPs and other specifications to which the code adheres.",
+      "icon": "fa-solid fa-puzzle-piece",
+      "context": "success"
+    },
+    "tags": {
+      "path": "tags",
+      "list": "Tags",
+      "item": "Tag",
+      "info": "Hashtags and topics used by the developer.",
+      "icon": "fa-solid fa-hashtag",
+      "context": "info"
+    }
   }
 }
